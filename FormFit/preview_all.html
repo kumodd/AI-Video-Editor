@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FormFit — 15 Exercise GIFs (V3 · Coach Guide)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      background: #0b0f14;
+      color: #f1f5f9;
+    }
+    header {
+      max-width: 1460px;
+      margin: 0 auto 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+    }
+    h1 { margin: 0 0 4px; font-size: 22px; font-weight: 700; }
+    p.sub { margin: 0; color: #94a3b8; font-size: 13px; }
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #22c55e22;
+      color: #4ade80;
+      border: 1px solid #22c55e44;
+    }
+    .grid {
+      max-width: 1460px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 1200px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 720px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .card {
+      background: #141a22;
+      border: 1px solid #293444;
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .stage {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #141a22;
+    }
+    .stage img { width: 100%; height: 100%; display: block; }
+    .row { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .name { font-size: 14px; font-weight: 600; }
+    .badge {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+    }
+    .free { background: #22c55e26; color: #4ade80; }
+    .pro { background: #fbbf2426; color: #fbbf24; }
+    .meta { font-size: 11px; color: #94a3b8; }
+    .thumbs {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 8px;
+      border-top: 1px solid #29344466;
+    }
+    .thumb-pair { display: flex; align-items: center; gap: 8px; }
+    .t64 { width: 48px; height: 48px; border-radius: 6px; overflow: hidden; border: 1px solid #293444; }
+    .t44 { width: 36px; height: 36px; border-radius: 5px; overflow: hidden; border: 1px solid #293444; }
+    .t64 img, .t44 img { width: 100%; height: 100%; display: block; }
+    .lbl { font-size: 10px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>FormFit Exercise Library — 15 GIFs (V3 · Coach Guide)</h1>
+      <p class="sub">512×512 px · 20–24 FPS · Infinite Loop (loop=0) · 100% Offline Bundled Assets · Dark Mode #141A22</p>
+    </div>
+    <div class="pill">5 FREE + 10 PRO · Shared 2D Flat Vector Rig</div>
+  </header>
+  <div class="grid" id="grid"></div>
+  <script>
+    const items = [
+      ["squats",            "Squats",            "FREE", "Side 90°",    "2.60s · 20fps"],
+      ["pushups",           "Push-ups",          "FREE", "Side 90°",    "2.70s · 20fps"],
+      ["lunges",            "Lunges",            "FREE", "Oblique 45°", "4.40s · 20fps"],
+      ["planks",            "Planks",            "FREE", "Side 90°",    "2.40s · hold"],
+      ["jumping_jacks",     "Jumping Jacks",     "FREE", "Front 0°",    "1.50s · 24fps"],
+      ["glute_bridges",     "Glute Bridges",     "PRO",  "Side 90°",    "2.80s · 20fps"],
+      ["wall_sits",         "Wall Sits",         "PRO",  "Side 90°",    "2.40s · hold"],
+      ["high_knees",        "High Knees",        "PRO",  "Oblique 45°", "1.80s · 24fps"],
+      ["burpees",           "Burpees",           "PRO",  "Side 90°",    "3.20s · 24fps"],
+      ["mountain_climbers", "Mountain Climbers", "PRO",  "Side 90°",    "1.80s · 24fps"],
+      ["side_planks",       "Side Planks",       "PRO",  "Front 0°",    "2.40s · hold"],
+      ["pike_pushups",      "Pike Push-ups",     "PRO",  "Side 90°",    "2.80s · 20fps"],
+      ["situps",            "Sit-ups",           "PRO",  "Side 90°",    "2.80s · 20fps"],
+      ["leg_raises",        "Lying Leg Raises",  "PRO",  "Side 90°",    "2.90s · 20fps"],
+      ["jump_squats",       "Jump Squats",       "PRO",  "Side 90°",    "2.30s · 24fps"],
+    ];
+    const grid = document.getElementById("grid");
+    items.forEach(([id, name, tier, angle, timing], i) => {
+      const card = document.createElement("div");
+      card.className = "card";
+      const src = `exercise_gifs/${id}.gif`;
+      card.innerHTML = `
+        <div class="stage"><img src="${src}" alt="${name}" /></div>
+        <div class="row">
+          <span class="name">${i + 1}. ${name}</span>
+          <span class="badge ${tier.toLowerCase()}">${tier}</span>
+        </div>
+        <div class="meta">${angle} · ${timing} · <code>${id}.gif</code></div>
+        <div class="thumbs">
+          <div class="thumb-pair">
+            <div class="t64"><img src="${src}" /></div>
+            <div class="t44"><img src="${src}" /></div>
+          </div>
+          <span class="lbl">48 / 36 dp</span>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FormFit — Rendering Variants Comparison</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      background: #0b0f14;
+      color: #f1f5f9;
+    }
+    h1 { margin: 0 0 6px; font-size: 22px; font-weight: 700; }
+    p.sub { margin: 0 0 24px; color: #94a3b8; font-size: 14px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(272px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+    }
+    .card {
+      background: #141a22;
+      border: 1px solid #293444;
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card.light { background: #ffffff; color: #0f172a; border-color: #e2e8f0; }
+    .card.slate { background: #152b3c; border-color: #2c4a63; }
+    .stage {
+      width: 240px;
+      height: 240px;
+      border-radius: 12px;
+      overflow: hidden;
+      margin: 0 auto;
+    }
+    .stage img { width: 100%; height: 100%; display: block; }
+    .meta { display: flex; justify-content: space-between; align-items: baseline; }
+    .title { font-weight: 600; font-size: 15px; }
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #22c55e22;
+      color: #4ade80;
+    }
+    .card.light .badge { background: #22c55e20; color: #15803d; }
+    .desc { font-size: 12px; color: #94a3b8; line-height: 1.45; }
+    .card.light .desc { color: #475569; }
+    .thumbs {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 8px;
+      border-top: 1px solid #29344466;
+    }
+    .card.light .thumbs { border-top-color: #e2e8f0; }
+    .thumb-wrap { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10px; color: #94a3b8; }
+    .thumb64 { width: 64px; height: 64px; border-radius: 8px; overflow: hidden; }
+    .thumb44 { width: 44px; height: 44px; border-radius: 6px; overflow: hidden; }
+    .thumb64 img, .thumb44 img { width: 100%; height: 100%; display: block; }
+  </style>
+</head>
+<body>
+  <h1>FormFit Exercise GIF — Variant Test Preview</h1>
+  <p class="sub">All assets: 512×512 px · 20 FPS · Infinite Loop (loop=0) · Shared 2D Flat Vector Rig · Tested at 240 dp Detail + 64 dp / 44 dp Card Thumbnails</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="stage"><img src="renders/squat_v1_flat_minimal.gif" alt="V1 Flat Minimal" /></div>
+      <div class="meta"><span class="title">V1 · Flat Minimal</span><span class="badge">155 KB</span></div>
+      <div class="desc">Pure Brief Variant 2 — zero outlines, solid flat fills on #141A22, darkened far-side limbs. Lightest file size.</div>
+      <div class="thumbs">
+        <div class="thumb-wrap"><div class="thumb64"><img src="renders/squat_v1_flat_minimal.gif" /></div>64 dp</div>
+        <div class="thumb-wrap"><div class="thumb44"><img src="renders/squat_v1_flat_minimal.gif" /></div>44 dp</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="stage"><img src="renders/squat_v2_crisp_outline.gif" alt="V2 Crisp Athletic" /></div>
+      <div class="meta"><span class="title">V2 · Crisp Athletic</span><span class="badge">212 KB</span></div>
+      <div class="desc">Added clean outer silhouette rim, shorts contrast rim, ankle socks, cyan sneaker sole & ground shadow pill.</div>
+      <div class="thumbs">
+        <div class="thumb-wrap"><div class="thumb64"><img src="renders/squat_v2_crisp_outline.gif" /></div>64 dp</div>
+        <div class="thumb-wrap"><div class="thumb44"><img src="renders/squat_v2_crisp_outline.gif" /></div>44 dp</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="stage"><img src="renders/squat_v3_coach_guide.gif" alt="V3 Coach Guide" /></div>
+      <div class="meta"><span class="title">V3 · Coach Guide</span><span class="badge">254 KB</span></div>
+      <div class="desc">V2 + dashed spine cue, quad engagement band, and hip–knee–ankle arc (turns Emerald #22C55E at bottom target!).</div>
+      <div class="thumbs">
+        <div class="thumb-wrap"><div class="thumb64"><img src="renders/squat_v3_coach_guide.gif" /></div>64 dp</div>
+        <div class="thumb-wrap"><div class="thumb44"><img src="renders/squat_v3_coach_guide.gif" /></div>44 dp</div>
+      </div>
+    </div>
+
+    <div class="card slate">
+      <div class="stage"><img src="renders/squat_v4_slate_matte.gif" alt="V4 Slate Matte" /></div>
+      <div class="meta"><span class="title">V4 · Slate Matte</span><span class="badge">222 KB</span></div>
+      <div class="desc">Alternate #152B3C slate matte backdrop, brighter shorts with cyan side stripe, green sneaker accent.</div>
+      <div class="thumbs">
+        <div class="thumb-wrap"><div class="thumb64"><img src="renders/squat_v4_slate_matte.gif" /></div>64 dp</div>
+        <div class="thumb-wrap"><div class="thumb44"><img src="renders/squat_v4_slate_matte.gif" /></div>44 dp</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="stage"><img src="renders/plank_v3_coach_guide.gif" alt="Plank V3 Hold" /></div>
+      <div class="meta"><span class="title">Plank · V3 Hold</span><span class="badge">52 KB</span></div>
+      <div class="desc">Isometric template test (2.40s): static rigid posture + subtle breathing + pulsing cyan alignment line & core glow.</div>
+      <div class="thumbs">
+        <div class="thumb-wrap"><div class="thumb64"><img src="renders/plank_v3_coach_guide.gif" /></div>64 dp</div>
+        <div class="thumb-wrap"><div class="thumb44"><img src="renders/plank_v3_coach_guide.gif" /></div>44 dp</div>
+      </div>
+    </div>
+
+    <div class="card light">
+      <div class="stage"><img src="renders/squat_v2_transparent.webp" alt="V2 Transparent WebP on Light Mode" /></div>
+      <div class="meta"><span class="title">V2 · Alpha WebP (Light)</span><span class="badge">378 KB</span></div>
+      <div class="desc">Transparent animated WebP shown on #FFFFFF Light Mode card (works in both Dark & Light themes!).</div>
+      <div class="thumbs">
+        <div class="thumb-wrap"><div class="thumb64"><img src="renders/squat_v2_transparent.webp" /></div>64 dp</div>
+        <div class="thumb-wrap"><div class="thumb44"><img src="renders/squat_v2_transparent.webp" /></div>44 dp</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

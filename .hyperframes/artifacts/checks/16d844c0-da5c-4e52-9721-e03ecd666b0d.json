@@ -1,0 +1,246 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 400 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/compositions/lyrics_part1.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 454 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/compositions/lyrics_part2.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      }
+    ],
+    "filesScanned": 5
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "canvas_content_at_edge",
+        "severity": "warning",
+        "time": 11.589,
+        "selector": "#ember-canvas",
+        "message": "Canvas content touches the frame edge (top, bottom).",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#root",
+        "fixHint": "Keep drawn text inside the visible part of the canvas, or mark intentional full-bleed art with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/background.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 11.589,
+        "lastSeen": 197.011,
+        "occurrences": 6,
+        "heldMs": 0,
+        "times": [
+          11.589,
+          81.122,
+          127.478,
+          150.656,
+          173.833,
+          197.011
+        ]
+      }
+    ],
+    "duration": 208.6,
+    "samples": [
+      11.589,
+      34.767,
+      57.944,
+      81.122,
+      104.3,
+      127.478,
+      150.656,
+      173.833,
+      197.011
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 1.43:1; WCAG AA requires 3:1.",
+        "text": "मेहनत मेरी पहचान है",
+        "fg": "rgb(0,0,0)",
+        "bg": "rgb(54,37,15)",
+        "ratio": 1.43,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(113,113,113)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > h1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/branding.html",
+        "bbox": {
+          "x": 716.9375,
+          "y": 108,
+          "width": 486.109375,
+          "height": 78
+        },
+        "time": 104.3,
+        "times": [
+          11.589,
+          57.944,
+          104.3,
+          150.656,
+          197.011
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      11.589,
+      57.944,
+      104.3,
+      150.656,
+      197.011
+    ],
+    "checked": 52,
+    "passed": 47
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"★ Official Lyric Video ★\" at 13 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "★ Official Lyric Video ★",
+        "selector": "div.kicker-badge",
+        "dataAttributes": {},
+        "sourceFile": "compositions/branding.html",
+        "bbox": {
+          "x": 802,
+          "y": 67,
+          "width": 316,
+          "height": 19
+        },
+        "time": 0,
+        "times": [
+          0,
+          0
+        ],
+        "fontPx": 13,
+        "floorPx": 28,
+        "seconds": 208.6,
+        "elements": [
+          {
+            "selector": "div.kicker-badge",
+            "text": "★ Official Lyric Video ★",
+            "fontPx": 13,
+            "time": 0,
+            "seconds": 208.6
+          },
+          {
+            "selector": "div.subtitle-row > span:nth-of-type(2)",
+            "text": "HINDI MOTIVATIONAL ANTHEM",
+            "fontPx": 13,
+            "time": 0,
+            "seconds": 208.6
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.34799999999999986,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

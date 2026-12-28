@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "historyId": "adeba6ae-6256-44ce-a2eb-9e9129522649",
+  "currentRevision": "5f0d69e0-a305-4b00-8454-55136334c5ad",
+  "pendingChanges": false,
+  "files": {
+    "index.html": {
+      "hash": "c20692d743f74e6c02f8d56ad87e0a8ee1c8618ccf99120a7ac00ed54b1af4e1",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/adeba6ae-6256-44ce-a2eb-9e9129522649/blobs/c2/c20692d743f74e6c02f8d56ad87e0a8ee1c8618ccf99120a7ac00ed54b1af4e1"
+    },
+    "rig.js": {
+      "hash": "8b8e7b0c30e23c8247aef3d8030e0028744bd7dcb627093d11e9f1bfcd4a8e53",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/adeba6ae-6256-44ce-a2eb-9e9129522649/blobs/8b/8b8e7b0c30e23c8247aef3d8030e0028744bd7dcb627093d11e9f1bfcd4a8e53"
+    }
+  },
+  "revisions": {
+    "ad5b87a2-b025-43be-bedd-fb18ac68118a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798097419923,
+      "endedAt": 1798097419924,
+      "files": {
+        "rig.js": {
+          "before": "/Users/kumodyadav/.cache/hyperframes/history/adeba6ae-6256-44ce-a2eb-9e9129522649/blobs/a1/a183c812be677be0da869570afeccc2ee788b2ab67b626dc55bc6cdff8884321",
+          "after": "/Users/kumodyadav/.cache/hyperframes/history/adeba6ae-6256-44ce-a2eb-9e9129522649/blobs/9e/9e5d608455883bff533478831d887ceaf8455b50738e201ad6711dc9c3b49481"
+        }
+      }
+    },
+    "5f0d69e0-a305-4b00-8454-55136334c5ad": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798097451426,
+      "endedAt": 1798097451427,
+      "files": {
+        "rig.js": {
+          "before": "/Users/kumodyadav/.cache/hyperframes/history/adeba6ae-6256-44ce-a2eb-9e9129522649/blobs/9e/9e5d608455883bff533478831d887ceaf8455b50738e201ad6711dc9c3b49481",
+          "after": "/Users/kumodyadav/.cache/hyperframes/history/adeba6ae-6256-44ce-a2eb-9e9129522649/blobs/8b/8b8e7b0c30e23c8247aef3d8030e0028744bd7dcb627093d11e9f1bfcd4a8e53"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "5d28eeda-5398-451d-ba0f-ddff9a113c3d-2"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "c4e9ff5c-fb5a-420b-be1a-00f3a2feaf10-0",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/FormFit/variant_test/.snapshots/v1/frame-00-at-0s.png",
+        "time": 0,
+        "metadata": {
+          "width": 512,
+          "height": 512,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798097363218,
+        "contentHash": "e2f482d6120a0f7dc0ac766d2e81ca1376175df7c81b510e5edf3b76fdf0d30c",
+        "revision": null,
+        "inputFingerprint": "8797192f06cc2c8e6a4afa167cbd843313b1717f36f58325ca7fb2a1c31a5095",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "c4e9ff5c-fb5a-420b-be1a-00f3a2feaf10-1",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/FormFit/variant_test/.snapshots/v1/frame-01-at-0.9s.png",
+        "time": 0.9,
+        "metadata": {
+          "width": 512,
+          "height": 512,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798097363218,
+        "contentHash": "18dce77521ab1ea6b847b004f4301c771c7dee8fb41b2d0f5428a00c33543c11",
+        "revision": null,
+        "inputFingerprint": "8797192f06cc2c8e6a4afa167cbd843313b1717f36f58325ca7fb2a1c31a5095",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "c4e9ff5c-fb5a-420b-be1a-00f3a2feaf10-2",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/FormFit/variant_test/.snapshots/v1/frame-02-at-1.5s.png",
+        "time": 1.5,
+        "metadata": {
+          "width": 512,
+          "height": 512,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798097363218,
+        "contentHash": "f58cf4d3b55741ab9d07876db90a9da9c9981a9973173bbb55dcbb29d780f601",
+        "revision": null,
+        "inputFingerprint": "8797192f06cc2c8e6a4afa167cbd843313b1717f36f58325ca7fb2a1c31a5095",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "c4e9ff5c-fb5a-420b-be1a-00f3a2feaf10-3",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/FormFit/variant_test/.snapshots/v1/frame-03-at-2.1s.png",
+        "time": 2.1,
+        "metadata": {
+          "width": 512,
+          "height": 512,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798097363218,
+        "contentHash": "d886f0be408c8127ac1e19ab7a660a1d3922110dfadffedab3923afd391b9cd2",
+        "revision": null,
+        "inputFingerprint": "8797192f06cc2c8e6a4afa167cbd843313b1717f36f58325ca7fb2a1c31a5095",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "c4e9ff5c-fb5a-420b-be1a-00f3a2feaf10-4",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/FormFit/variant_test/.snapshots/v1/frame-04-at-2.522s.png",
+        "time": 2.522,
+        "metadata": {
+          "width": 512,
+          "height": 512,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798097363218,
+        "contentHash": "e2f482d6120a0f7dc0ac766d2e81ca1376175df7c81b510e5edf3b76fdf0d30c",
+        "revision": null,
+        "inputFingerprint": "8797192f06cc2c8e6a4afa167cbd843313b1717f36f58325ca7fb2a1c31a5095",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5d28eeda-5398-451d-ba0f-ddff9a113c3d-0",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/FormFit/variant_test/.snapshots/v2/frame-00-at-0s.png",
+        "time": 0,
+        "metadata": {
+          "width": 512,
+          "height": 512,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798097421632,
+        "contentHash": "a8f0f6a7df212990d890b2e6db9c5e11c6f7a849cf743bf61fa397ab239a0ecc",
+        "revision": null,
+        "inputFingerprint": "2e828cbe043b36368a33f5b4143382048cfa2a5ccf1ce5a90794696cb85736d9",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5d28eeda-5398-451d-ba0f-ddff9a113c3d-1",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/FormFit/variant_test/.snapshots/v2/frame-01-at-1.5s.png",
+        "time": 1.5,
+        "metadata": {
+          "width": 512,
+          "height": 512,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798097421632,
+        "contentHash": "83bbfd272772fdf1dffa24fd0127f18d26eff7cb149e75fec597f54f57e890e0",
+        "revision": null,
+        "inputFingerprint": "2e828cbe043b36368a33f5b4143382048cfa2a5ccf1ce5a90794696cb85736d9",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5d28eeda-5398-451d-ba0f-ddff9a113c3d-2",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/FormFit/variant_test/.snapshots/v2/frame-02-at-2.522s.png",
+        "time": 2.522,
+        "metadata": {
+          "width": 512,
+          "height": 512,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798097421632,
+        "contentHash": "a8f0f6a7df212990d890b2e6db9c5e11c6f7a849cf743bf61fa397ab239a0ecc",
+        "revision": null,
+        "inputFingerprint": "2e828cbe043b36368a33f5b4143382048cfa2a5ccf1ce5a90794696cb85736d9",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "57d4bf0c-bc6a-4227-8b83-880d60051b82",
+      "completedAt": 1798097484634,
+      "output": "/Users/kumodyadav/Desktop/AI Video Editor/FormFit/variant_test/renders/png_seq",
+      "status": "completed",
+      "revision": "5f0d69e0-a305-4b00-8454-55136334c5ad"
+    },
+    "retainedRevisions": [
+      "5f0d69e0-a305-4b00-8454-55136334c5ad"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
