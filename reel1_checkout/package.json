@@ -1,0 +1,18 @@
+{
+  "name": "reel1-checkout",
+  "version": "1.0.0",
+  "description": "Logistra Reel 1 - Checkout Page Storytelling (Option B Collage Explainer)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "generate-speech": "node --env-file=.env.local generate_speech.js",
+    "build:compositions": "remotion compositions src/index.ts",
+    "render": "mkdir -p out && remotion render src/index.ts Reel1-Checkout-Collage out/reel1-checkout-collage.mp4",
+    "render:preview": "mkdir -p out && remotion render src/index.ts Reel1-Checkout-WithReelsUI out/reel1-checkout-preview.mp4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
