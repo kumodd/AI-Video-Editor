@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"color-ground","type":"color","label":"Studio Ground","default":"#F3F7FB"},
+    {"id":"color-ink","type":"color","label":"Primary Ink","default":"#0D1B2A"},
+    {"id":"color-accent","type":"color","label":"Cobalt Accent","default":"#0077CC"},
+    {"id":"color-mint","type":"color","label":"Mint Status Ink","default":"#0C6B58"},
+    {"id":"color-mint-bg","type":"color","label":"Mint Status Pill","default":"#C2F5E8"},
+    {"id":"color-navy","type":"color","label":"Brand Midnight Navy","default":"#091428"},
+    {"id":"color-cyan","type":"color","label":"Brand Cyan","default":"#20BBE8"},
+    {"id":"font-display","type":"string","label":"Display Font","default":"Outfit"},
+    {"id":"brand-name","type":"string","label":"Product Name","default":"UOAI Provider"},
+    {"id":"brand-tagline","type":"string","label":"Hero Tagline","default":"One Private AI. Powering All Your Apps."},
+    {"id":"brand-subline","type":"string","label":"Closing Subline","default":"Private by design. Offline by default. Built for app integration."},
+    {"id":"api-url","type":"string","label":"Loopback API","default":"127.0.0.1:8765/v1"}
+  ]'
+>
+<head>
+  <meta charset="UTF-8">
+  <title>UOAI Provider — Launch Film</title>
+  <style>
+    :root {
+      --color-ground: #F3F7FB;
+      --color-ink: #0D1B2A;
+      --color-accent: #0077CC;
+      --color-mint: #0C6B58;
+      --color-mint-bg: #C2F5E8;
+      --color-navy: #091428;
+      --color-cyan: #20BBE8;
+      --font-display: 'Outfit', sans-serif;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #F3F7FB;
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+    }
+  </style>
+  <script src="assets/vendor/gsap.min.js"></script>
+</head>
+<body>
+  <div
+    id="root"
+    data-composition-id="main"
+    data-start="0"
+    data-duration="54.4"
+    data-width="1920"
+    data-height="1080"
+    data-fps="30"
+  >
+    <!-- Master Audio Bed: starts on bar downbeat (12.315s), fades cleanly on bar 20 -->
+    <audio
+      id="bgm-main"
+      class="clip"
+      data-start="0"
+      data-duration="54.4"
+      data-media-start="12.315"
+      data-track-index="10"
+      data-volume="0.24"
+      data-fade-in="0.35"
+      data-fade-out="1.8"
+      src="assets/audio/bgm_district_four.mp3"
+    ></audio>
+
+    <!-- Tactile UI SFX (peaks placed 1 frame after visual locks) -->
+    <audio
+      id="sfx-reveal-pill"
+      class="clip"
+      data-start="8.01"
+      data-duration="0.30"
+      data-track-index="11"
+      data-volume="0.30"
+      src="assets/audio/sfx_click.mp3"
+    ></audio>
+
+    <audio
+      id="sfx-model-ready"
+      class="clip"
+      data-start="16.86"
+      data-duration="0.30"
+      data-track-index="11"
+      data-volume="0.32"
+      src="assets/audio/sfx_click.mp3"
+    ></audio>
+
+    <audio
+      id="sfx-voice-transcript"
+      class="clip"
+      data-start="31.22"
+      data-duration="0.30"
+      data-track-index="11"
+      data-volume="0.30"
+      src="assets/audio/sfx_click.mp3"
+    ></audio>
+
+    <audio
+      id="sfx-end-mark"
+      class="clip"
+      data-start="51.18"
+      data-duration="0.42"
+      data-track-index="12"
+      data-volume="0.44"
+      src="assets/audio/sfx_sub.mp3"
+    ></audio>
+
+    <!-- Scene 1: Hook — Airplane Mode Macro Proof (0.00 - 5.44s) -->
+    <div
+      id="hook"
+      class="clip"
+      data-composition-id="hook"
+      data-composition-src="compositions/hook.html"
+      data-start="0"
+      data-duration="5.44"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="z-index: 1;"
+    ></div>
+
+    <!-- Scene 2: Reveal — UOAI Provider & Local AI Server (5.44 - 10.88s) -->
+    <div
+      id="reveal"
+      class="clip"
+      data-composition-id="reveal"
+      data-composition-src="compositions/reveal.html"
+      data-start="5.44"
+      data-duration="5.44"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="z-index: 2;"
+    ></div>
+
+    <!-- Scene 3: Proof 1 — Open Weights & Live Reload (10.88 - 17.68s) -->
+    <div
+      id="models"
+      class="clip"
+      data-composition-id="models"
+      data-composition-src="compositions/models.html"
+      data-start="10.88"
+      data-duration="6.80"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="z-index: 3;"
+    ></div>
+
+    <!-- Scene 4: Proof 2 — Live On-Device LLM Chat & Summary Table (17.68 - 27.20s) -->
+    <div
+      id="chat"
+      class="clip"
+      data-composition-id="chat"
+      data-composition-src="compositions/chat.html"
+      data-start="17.68"
+      data-duration="9.52"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="z-index: 4;"
+    ></div>
+
+    <!-- Scene 5: Proof 3 — Live Offline Speech Recognition (27.20 - 34.00s) -->
+    <div
+      id="voice"
+      class="clip"
+      data-composition-id="voice"
+      data-composition-src="compositions/voice.html"
+      data-start="27.20"
+      data-duration="6.80"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="z-index: 5;"
+    ></div>
+
+    <!-- Scene 6: Proof 4 — Offline Voices & Real Phone Silicon (34.00 - 40.80s) -->
+    <div
+      id="hardware"
+      class="clip"
+      data-composition-id="hardware"
+      data-composition-src="compositions/hardware.html"
+      data-start="34.00"
+      data-duration="6.80"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="z-index: 6;"
+    ></div>
+
+    <!-- Scene 7: Payoff — Shared Local AI Layer, Plugins, Clients & Math (40.80 - 48.96s) -->
+    <div
+      id="layer"
+      class="clip"
+      data-composition-id="layer"
+      data-composition-src="compositions/layer.html"
+      data-start="40.80"
+      data-duration="8.16"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="z-index: 7;"
+    ></div>
+
+    <!-- Scene 8: Claim & End Card (48.96 - 54.40s) -->
+    <div
+      id="endcard"
+      class="clip"
+      data-composition-id="endcard"
+      data-composition-src="compositions/endcard.html"
+      data-start="48.96"
+      data-duration="5.44"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="z-index: 8;"
+    ></div>
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    window.__timelines["main"] = gsap.timeline({ paused: true });
+  </script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .lay-bg {
+      position: absolute;
+      inset: 0;
+      background: var(--color-ground, #F3F7FB);
+    }
+    .lay-rail {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 18px;
+      height: 1080px;
+      background: var(--color-accent, #0077CC);
+      z-index: 3;
+    }
+    .lay-stage-left {
+      position: absolute;
+      left: 192px;
+      top: 0;
+      width: 660px;
+      height: 1080px;
+      overflow: hidden;
+      z-index: 4;
+    }
+    .lay-rig {
+      position: absolute;
+      left: 96px;
+      top: 104px;
+      width: 420px;
+      height: 882px;
+      transform-origin: 50% 56%;
+    }
+    .lay-bezel {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      padding: 10px;
+      border-radius: 44px;
+      background: #16202E;
+      box-shadow: 0 28px 64px rgba(13, 27, 42, 0.16), 0 4px 12px rgba(13, 27, 42, 0.08);
+    }
+    .lay-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 34px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .lay-video {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .lay-right {
+      position: absolute;
+      left: 900px;
+      top: 230px;
+      width: 828px;
+      z-index: 4;
+    }
+    .lay-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--color-accent, #0077CC);
+      margin-bottom: 18px;
+    }
+    .lay-title {
+      font-family: var(--font-display, 'Outfit'), sans-serif;
+      font-size: 82px;
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+      color: #0D1B2A;
+    }
+    .lay-rule {
+      margin-top: 38px;
+      margin-bottom: 38px;
+      width: 720px;
+      height: 2px;
+      background: #D0DFEE;
+    }
+    .lay-proof-slot {
+      position: relative;
+      height: 280px;
+    }
+    .lay-proof {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 760px;
+    }
+    .lay-proof-pill {
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: var(--color-mint-bg, #C2F5E8);
+      color: var(--color-mint, #0C6B58);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .lay-proof-head {
+      font-family: var(--font-display, 'Outfit'), sans-serif;
+      font-size: 52px;
+      font-weight: 800;
+      line-height: 1.12;
+      color: #0D1B2A;
+      margin-bottom: 14px;
+    }
+    .lay-proof-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.38;
+      color: #48607A;
+    }
+    .lay-navy-flood {
+      position: absolute;
+      inset: 0;
+      background: var(--color-navy, #091428);
+      z-index: 10;
+    }
+  </style>
+
+  <div id="root" data-composition-id="layer" data-width="1920" data-height="1080">
+    <div class="lay-bg" data-layout-ignore></div>
+    <div id="lay-rail" class="lay-rail" data-layout-ignore></div>
+
+    <div class="lay-stage-left" data-layout-allow-overflow>
+      <div id="lay-rig" class="lay-rig" data-layout-allow-overflow>
+        <div class="lay-bezel">
+          <div class="lay-screen" data-layout-allow-overflow>
+            <video
+              id="lay-video"
+              class="clip lay-video"
+              data-start="0"
+              data-duration="8.16"
+              src="assets/clips/clip08_shared_layer.mp4"
+              muted
+              playsinline
+            ></video>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="lay-right" class="lay-right" data-beat="true">
+      <div id="lay-kicker" class="lay-kicker">MORE THAN A CHAT APP</div>
+      <div id="lay-title" class="lay-title">One shared<br>local AI layer.</div>
+      <div id="lay-rule" class="lay-rule" data-layout-ignore></div>
+
+      <div class="lay-proof-slot">
+        <!-- Proof 1 (0.0 - 1.8s): Overview loopback API -->
+        <div id="lay-p1" class="lay-proof">
+          <div class="lay-proof-pill">127.0.0.1:8765/v1</div>
+          <div class="lay-proof-head">Local OpenAI API</div>
+          <div class="lay-proof-desc">Loopback HTTP &amp; SSE only.</div>
+        </div>
+
+        <!-- Proof 2 (1.8 - 3.8s): Plugins -->
+        <div id="lay-p2" class="lay-proof" data-layout-allow-overlap>
+          <div class="lay-proof-pill">PLUGINS · LOCAL KOTLIN</div>
+          <div class="lay-proof-head">Offline Tools &amp; Logs</div>
+          <div class="lay-proof-desc">Calculator, device_info &amp; audit trail.</div>
+        </div>
+
+        <!-- Proof 3 (3.8 - 5.8s): Clients Governance -->
+        <div id="lay-p3" class="lay-proof" data-layout-allow-overlap>
+          <div class="lay-proof-pill">CLIENT GOVERNANCE</div>
+          <div class="lay-proof-head">Per-App Permissions</div>
+          <div class="lay-proof-desc">Approve or revoke anytime.</div>
+        </div>
+
+        <!-- Proof 4 (5.8 - 8.16s): Native LaTeX Math -->
+        <div id="lay-p4" class="lay-proof" data-layout-allow-overlap>
+          <div class="lay-proof-pill">NATIVE MATH</div>
+          <div class="lay-proof-head">Offline LaTeX</div>
+          <div class="lay-proof-desc">Rendered cleanly on-device.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Midnight Navy flood transition into End Card -->
+    <div id="lay-flood" class="lay-navy-flood" data-layout-ignore></div>
+  </div>
+
+  <script>
+    // Immediate initial hidden states outside timeline (prevents frame-0 flash)
+    gsap.set(["#lay-p2", "#lay-p3", "#lay-p4"], { opacity: 0 });
+    gsap.set("#lay-flood", { clipPath: "circle(0% at 50% 50%)" });
+
+    const tl = gsap.timeline({ paused: true });
+
+    // Entrance (phone visible at t=0, zero blank seam flash)
+    tl.fromTo("#lay-rail", { scaleY: 0.2, transformOrigin: "50% 0%" }, { scaleY: 1, duration: 0.38, ease: "expo.out" }, 0);
+    tl.fromTo("#lay-rig", { x: -42, scale: 1, y: 0 }, { x: 0, scale: 1, y: 0, duration: 0.40, ease: "expo.out" }, 0);
+    tl.fromTo("#lay-kicker", { opacity: 0 }, { opacity: 1, duration: 0.20, ease: "power2.out" }, 0.08);
+    tl.fromTo("#lay-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power4.out" }, 0.12);
+    tl.fromTo("#lay-rule", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.34, ease: "power3.out" }, 0.18);
+    tl.fromTo("#lay-p1", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.20, ease: "power4.out" }, 0.16);
+
+    // Synced blur swap -> Proof 2: Plugins (1.80s)
+    tl.to("#lay-p1", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 1.72);
+    tl.fromTo("#lay-p2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 1.86);
+
+    // Synced blur swap -> Proof 3: Clients (3.80s)
+    tl.to("#lay-p2", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 3.72);
+    tl.fromTo("#lay-p3", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 3.86);
+
+    // Synced blur swap -> Proof 4: Native LaTeX Math (5.80s) + clean punch-in onto x³ + y³ = z³ + w³!
+    tl.to("#lay-p3", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 5.72);
+    tl.fromTo("#lay-p4", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 5.86);
+    tl.to("#lay-rig", { scale: 1.56, x: 24, y: -24, duration: 0.56, ease: "power2.inOut" }, 5.95);
+
+    // Midnight Navy iris flood into End Card (last 0.42s)
+    tl.to("#lay-flood", { clipPath: "circle(125% at 50% 50%)", duration: 0.42, ease: "power2.inOut" }, 7.72);
+
+    window.__timelines["layer"] = tl;
+  </script>
+</template>

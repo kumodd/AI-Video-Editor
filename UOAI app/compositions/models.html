@@ -1,0 +1,192 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .mod-bg {
+      position: absolute;
+      inset: 0;
+      background: #EDF4FA;
+    }
+    .mod-copy {
+      position: absolute;
+      left: 192px;
+      top: 150px;
+      width: 720px;
+      z-index: 3;
+    }
+    .mod-headline {
+      font-family: var(--font-display, 'Outfit'), sans-serif;
+      font-size: 76px;
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #0D1B2A;
+    }
+    .mod-w {
+      display: inline-block;
+    }
+    .mod-accent {
+      color: var(--color-accent, #0077CC);
+    }
+    .mod-sub {
+      margin-top: 22px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #48607A;
+    }
+    .mod-rig {
+      position: absolute;
+      left: 1180px;
+      top: 108px;
+      width: 416px;
+      height: 874px;
+      z-index: 4;
+    }
+    .mod-bezel {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      padding: 10px;
+      border-radius: 44px;
+      background: #16202E;
+      box-shadow: 0 28px 64px rgba(13, 27, 42, 0.16), 0 4px 12px rgba(13, 27, 42, 0.08);
+    }
+    .mod-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 34px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .mod-video {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    /* Magnified live-UI loupe showing the real Loading -> Ready reload card */
+    .mod-loupe-wrap {
+      position: absolute;
+      left: 192px;
+      top: 470px;
+      width: 760px;
+      z-index: 6;
+    }
+    .mod-loupe-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--color-mint, #0C6B58);
+      margin-bottom: 14px;
+    }
+    .mod-loupe {
+      position: relative;
+      width: 740px;
+      height: 360px;
+      border-radius: 24px;
+      overflow: hidden;
+      background: #FFFFFF;
+      border: 3px solid var(--color-accent, #0077CC);
+      box-shadow: 0 24px 56px rgba(0, 119, 204, 0.16);
+    }
+    .mod-loupe-video {
+      position: absolute;
+      left: 0;
+      top: -315px;
+      width: 740px;
+      height: 1603px;
+      object-fit: cover;
+    }
+  </style>
+
+  <div id="root" data-composition-id="models" data-width="1920" data-height="1080">
+    <div class="mod-bg" data-layout-ignore></div>
+
+    <div id="mod-copy" class="mod-copy">
+      <div class="mod-headline">
+        <span id="mod-w1" class="mod-w">Open</span>
+        <span id="mod-w2" class="mod-w mod-accent">weights.</span><br>
+        <span id="mod-w3" class="mod-w">No</span>
+        <span id="mod-w4" class="mod-w">token</span>
+        <span id="mod-w5" class="mod-w">needed.</span>
+      </div>
+      <div id="mod-sub" class="mod-sub">Gemma 4 · Qwen · Local .litertlm import</div>
+    </div>
+
+    <div id="mod-loupe-wrap" class="mod-loupe-wrap" data-beat="true">
+      <div class="mod-loupe-label">LIVE ON-DEVICE MODEL LOAD</div>
+      <div class="mod-loupe" data-layout-allow-overflow>
+        <video
+          id="mod-loupe-video"
+          class="clip mod-loupe-video"
+          data-start="2.70"
+          data-duration="4.10"
+          data-media-start="2.70"
+          src="assets/clips/clip03_models_reload.mp4"
+          muted
+          playsinline
+        ></video>
+      </div>
+    </div>
+
+    <div id="mod-rig" class="mod-rig">
+      <div class="mod-bezel">
+        <div class="mod-screen" data-layout-allow-overflow>
+          <video
+            id="mod-video"
+            class="clip mod-video"
+            data-start="0"
+            data-duration="6.80"
+            src="assets/clips/clip03_models_reload.mp4"
+            muted
+            playsinline
+          ></video>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Device arrives crisply from left handoff (visible at t=0, zero blank flash)
+    tl.fromTo(
+      "#mod-rig",
+      { x: -120 },
+      { x: 0, duration: 0.42, ease: "expo.out" },
+      0
+    );
+
+    // Distinct title entrance: per-word ink darkening with zero position movement
+    tl.fromTo("#mod-w1", { color: "#A9BDD0" }, { color: "#0D1B2A", duration: 0.22, ease: "power2.out" }, 0.14);
+    tl.fromTo("#mod-w2", { color: "#A9BDD0" }, { color: "#0077CC", duration: 0.24, ease: "power2.out" }, 0.26);
+    tl.fromTo("#mod-w3", { color: "#A9BDD0" }, { color: "#0D1B2A", duration: 0.20, ease: "power2.out" }, 0.44);
+    tl.fromTo("#mod-w4", { color: "#A9BDD0" }, { color: "#0D1B2A", duration: 0.20, ease: "power2.out" }, 0.56);
+    tl.fromTo("#mod-w5", { color: "#A9BDD0" }, { color: "#0D1B2A", duration: 0.22, ease: "power2.out" }, 0.68);
+    tl.fromTo("#mod-sub", { opacity: 0 }, { opacity: 1, duration: 0.30, ease: "power2.out" }, 0.92);
+
+    // Magnified live reload loupe enters right as live Loading... starts (t=2.85s)
+    tl.fromTo(
+      "#mod-loupe-wrap",
+      { opacity: 0, scale: 0.92, y: 18 },
+      { opacity: 1, scale: 1, y: 0, duration: 0.42, ease: "expo.out" },
+      2.85
+    );
+
+    // Border turns mint-teal when model locks to ● Ready at t=6.05s
+    tl.to(".mod-loupe", { borderColor: "#0C6B58", duration: 0.22, ease: "power2.out" }, 6.05);
+
+    // Crisp dip exit into Chat scene
+    tl.to(["#mod-copy", "#mod-loupe-wrap", "#mod-rig"], { opacity: 0, duration: 0.22, ease: "power3.in" }, 6.55);
+
+    window.__timelines["models"] = tl;
+  </script>
+</template>

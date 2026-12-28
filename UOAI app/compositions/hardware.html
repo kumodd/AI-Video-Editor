@@ -1,0 +1,211 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .hw-bg {
+      position: absolute;
+      inset: 0;
+      background: #FFFFFF;
+    }
+    .hw-top-rule {
+      position: absolute;
+      left: 192px;
+      top: 196px;
+      width: 1536px;
+      height: 2px;
+      background: #D8E3EE;
+    }
+    .hw-header {
+      position: absolute;
+      left: 192px;
+      top: 100px;
+      width: 1536px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      z-index: 4;
+    }
+    .hw-title {
+      font-family: var(--font-display, 'Outfit'), sans-serif;
+      font-size: 66px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #0D1B2A;
+    }
+    .hw-accent {
+      color: var(--color-accent, #0077CC);
+    }
+    .hw-spec {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #48607A;
+    }
+    .hw-col {
+      position: absolute;
+      top: 232px;
+      width: 720px;
+      height: 750px;
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      z-index: 4;
+    }
+    .hw-col-left {
+      left: 192px;
+    }
+    .hw-col-right {
+      left: 1008px;
+    }
+    .hw-phone {
+      width: 332px;
+      height: 698px;
+      padding: 8px;
+      border-radius: 36px;
+      background: #16202E;
+      box-shadow: 0 22px 48px rgba(13, 27, 42, 0.14);
+      flex-shrink: 0;
+    }
+    .hw-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .hw-video {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hw-meta {
+      width: 340px;
+    }
+    .hw-meta-tag {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hw-tag-mint {
+      background: var(--color-mint-bg, #C2F5E8);
+      color: var(--color-mint, #0C6B58);
+    }
+    .hw-tag-blue {
+      background: #E2F0FB;
+      color: var(--color-accent, #0077CC);
+    }
+    .hw-meta-head {
+      font-family: var(--font-display, 'Outfit'), sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: #0D1B2A;
+      margin-bottom: 18px;
+    }
+    .hw-meta-body {
+      font-family: 'Inter', sans-serif;
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.38;
+      color: #48607A;
+    }
+    .hw-divider-v {
+      position: absolute;
+      left: 960px;
+      top: 244px;
+      width: 2px;
+      height: 708px;
+      background: #D8E3EE;
+    }
+  </style>
+
+  <div id="root" data-composition-id="hardware" data-width="1920" data-height="1080">
+    <div class="hw-bg" data-layout-ignore></div>
+    <div id="hw-rule-h" class="hw-top-rule" data-layout-ignore></div>
+    <div id="hw-rule-v" class="hw-divider-v" data-layout-ignore></div>
+
+    <div id="hw-header" class="hw-header">
+      <div class="hw-title">Built for real <span class="hw-accent">phone silicon.</span></div>
+      <div class="hw-spec">5.30 GB RAM · Vulkan Mali</div>
+    </div>
+
+    <!-- Left Proof: Offline Neural Voices + RAM Compatibility (no fake playback) -->
+    <div id="hw-left" class="hw-col hw-col-left">
+      <div class="hw-phone">
+        <div class="hw-screen" data-layout-allow-overflow>
+          <video
+            id="hw-tts-video"
+            class="clip hw-video"
+            data-start="0"
+            data-duration="6.80"
+            src="assets/clips/clip06_tts_voices.mp4"
+            muted
+            playsinline
+          ></video>
+        </div>
+      </div>
+      <div class="hw-meta">
+        <div class="hw-meta-tag hw-tag-mint">RAM VERIFIED</div>
+        <div class="hw-meta-head">Offline Neural Voices</div>
+        <div class="hw-meta-body">Piper Hindi &amp; English plus Kokoro multilingual — checked against live available RAM before download.</div>
+      </div>
+    </div>
+
+    <!-- Right Proof: Accelerator Backend + Hardware Diagnostics -->
+    <div id="hw-right" class="hw-col hw-col-right" data-beat="true">
+      <div class="hw-phone">
+        <div class="hw-screen" data-layout-allow-overflow>
+          <video
+            id="hw-cfg-video"
+            class="clip hw-video"
+            data-start="0"
+            data-duration="6.80"
+            data-media-start="0.4"
+            src="assets/clips/clip07_hw_settings.mp4"
+            muted
+            playsinline
+          ></video>
+        </div>
+      </div>
+      <div class="hw-meta">
+        <div class="hw-meta-tag hw-tag-blue">FULL CONTROL</div>
+        <div class="hw-meta-head">Inference &amp; Telemetry</div>
+        <div class="hw-meta-body">Switch AUTO, CPU, GPU, or NPU with 1K–32K context and inspect real SoC memory live.</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Header wipes cleanly from top hairline
+    tl.fromTo("#hw-rule-h", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.44, ease: "expo.out" }, 0);
+    tl.fromTo("#hw-header", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.48, ease: "expo.out" }, 0.12);
+
+    // Left column (Voices & RAM matrix) visible at t=0 (zero blank seam flash) and settles in
+    tl.fromTo("#hw-left", { x: -32 }, { x: 0, duration: 0.42, ease: "expo.out" }, 0);
+
+    // Center divider draws, then Right column (Hardware & Inference Tuning) enters at t=1.65s
+    tl.fromTo("#hw-rule-v", { scaleY: 0, transformOrigin: "50% 0%" }, { scaleY: 1, duration: 0.36, ease: "power3.out" }, 1.50);
+    tl.fromTo("#hw-right", { opacity: 0, x: 44 }, { opacity: 1, x: 0, duration: 0.48, ease: "expo.out" }, 1.65);
+
+    // Crisp exit into Shared Layer payoff
+    tl.to(["#hw-header", "#hw-left", "#hw-right", "#hw-rule-h", "#hw-rule-v"], { opacity: 0, duration: 0.22, ease: "power3.in" }, 6.56);
+
+    window.__timelines["hardware"] = tl;
+  </script>
+</template>

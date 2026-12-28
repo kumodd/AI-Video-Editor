@@ -1,0 +1,209 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .rev-bg {
+      position: absolute;
+      inset: 0;
+      background: #FFFFFF;
+    }
+    .rev-rule-v {
+      position: absolute;
+      left: 790px;
+      top: 108px;
+      width: 2px;
+      height: 864px;
+      background: #D8E3EE;
+    }
+    .rev-rig {
+      position: absolute;
+      left: 260px;
+      top: 108px;
+      width: 416px;
+      height: 874px;
+      z-index: 4;
+    }
+    .rev-bezel {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      padding: 10px;
+      border-radius: 44px;
+      background: #16202E;
+      box-shadow: 0 28px 64px rgba(13, 27, 42, 0.15), 0 4px 14px rgba(13, 27, 42, 0.08);
+    }
+    .rev-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 34px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .rev-video {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .rev-stage {
+      position: absolute;
+      left: 870px;
+      top: 260px;
+      width: 850px;
+      z-index: 3;
+    }
+    .rev-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--color-accent, #0077CC);
+      margin-bottom: 18px;
+    }
+    .rev-title {
+      font-family: var(--font-display, 'Outfit'), sans-serif;
+      font-size: 94px;
+      font-weight: 800;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      color: var(--color-ink, #0D1B2A);
+    }
+    .rev-desc {
+      margin-top: 28px;
+      font-family: 'Inter', sans-serif;
+      font-size: 38px;
+      font-weight: 500;
+      line-height: 1.32;
+      color: #48607A;
+      max-width: 740px;
+    }
+    .rev-api-card {
+      margin-top: 52px;
+      display: inline-flex;
+      align-items: center;
+      gap: 18px;
+      padding: 20px 32px;
+      border-radius: 20px;
+      background: #F3F7FB;
+      border: 2px solid #C2F5E8;
+    }
+    .rev-live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: var(--color-mint-bg, #C2F5E8);
+      color: var(--color-mint, #0C6B58);
+      font-family: 'Inter', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    .rev-live-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #0C6B58;
+    }
+    .rev-url {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 32px;
+      font-weight: 600;
+      color: var(--color-accent, #0077CC);
+    }
+  </style>
+
+  <div id="root" data-composition-id="reveal" data-width="1920" data-height="1080">
+    <div class="rev-bg" data-layout-ignore></div>
+    <div id="rev-rule" class="rev-rule-v" data-layout-ignore></div>
+
+    <div id="rev-rig" class="rev-rig">
+      <div class="rev-bezel">
+        <div class="rev-screen" data-layout-allow-overflow>
+          <video
+            id="rev-video"
+            class="clip rev-video"
+            data-start="0"
+            data-duration="5.44"
+            src="assets/clips/clip02_intro_overview.mp4"
+            muted
+            playsinline
+          ></video>
+        </div>
+      </div>
+    </div>
+
+    <div id="rev-stage" class="rev-stage" data-beat="true">
+      <div id="rev-kicker" class="rev-kicker">LOCAL AI RUNTIME FOR ANDROID</div>
+      <div id="rev-title" class="rev-title" data-var-text="brand-name">UOAI Provider</div>
+      <div id="rev-desc" class="rev-desc">One local AI engine shared across your approved apps — zero cloud dependency.</div>
+      <div id="rev-api" class="rev-api-card">
+        <span class="rev-live-pill">
+          <span class="rev-live-dot" data-layout-ignore></span>
+          <span>Live</span>
+        </span>
+        <span class="rev-url" data-var-text="api-url">127.0.0.1:8765/v1</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Device catches the horizontal whip from Scene 1 and settles sharp
+    tl.fromTo(
+      "#rev-rig",
+      { x: 260, filter: "blur(10px)" },
+      { x: 0, filter: "blur(0px)", duration: 0.36, ease: "expo.out" },
+      0
+    );
+
+    // Structural hairline draws down
+    tl.fromTo(
+      "#rev-rule",
+      { scaleY: 0, transformOrigin: "50% 0%" },
+      { scaleY: 1, duration: 0.45, ease: "power3.out" },
+      0.12
+    );
+
+    // Horizontal clip-path reveal from the structural rule (distinct from Scene 1)
+    tl.fromTo(
+      "#rev-kicker",
+      { clipPath: "inset(0 100% 0 0)" },
+      { clipPath: "inset(0 0% 0 0)", duration: 0.42, ease: "power3.out" },
+      0.24
+    );
+    tl.fromTo(
+      "#rev-title",
+      { clipPath: "inset(0 100% 0 0)" },
+      { clipPath: "inset(0 0% 0 0)", duration: 0.50, ease: "expo.out" },
+      0.34
+    );
+    tl.fromTo(
+      "#rev-desc",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.38, ease: "power2.out" },
+      0.78
+    );
+
+    // Synced to the exact moment Overview opens in clip02 (t=2.65s)
+    tl.fromTo(
+      "#rev-api",
+      { opacity: 0, scale: 0.92 },
+      { opacity: 1, scale: 1, duration: 0.36, ease: "expo.out" },
+      2.65
+    );
+
+    // Clean exit push right into Models
+    tl.to("#rev-stage", { opacity: 0, filter: "blur(8px)", duration: 0.24, ease: "power3.in" }, 5.14);
+    tl.to("#rev-rig", { x: 420, opacity: 0, duration: 0.26, ease: "power3.in" }, 5.16);
+
+    window.__timelines["reveal"] = tl;
+  </script>
+</template>
