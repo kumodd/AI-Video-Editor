@@ -1,0 +1,212 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .yi-bg {
+      position: absolute;
+      inset: 0;
+      background: #EDF4FA;
+    }
+    .yi-header {
+      position: absolute;
+      left: 192px;
+      top: 96px;
+      width: 1536px;
+      z-index: 4;
+    }
+    .yi-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--color-accent, #0077CC);
+      margin-bottom: 10px;
+    }
+    .yi-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 72px;
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+      color: #0D1B2A;
+    }
+    .yi-accent {
+      color: var(--color-accent, #0077CC);
+    }
+
+    /* Native 16:9 Left-to-Right Shared Architecture Diagram */
+    .yi-diagram {
+      position: absolute;
+      left: 192px;
+      top: 280px;
+      width: 1536px;
+      height: 440px;
+      z-index: 5;
+    }
+    .yi-lines {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1536px;
+      height: 440px;
+    }
+    .yi-hub {
+      position: absolute;
+      left: 0;
+      top: 86px;
+      width: 540px;
+      padding: 36px 40px;
+      border-radius: 28px;
+      background: #091428;
+      border: 3px solid #20BBE8;
+      box-shadow: 0 24px 56px rgba(9, 20, 40, 0.20);
+    }
+    .yi-hub-badge {
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: var(--color-mint-bg, #C2F5E8);
+      color: var(--color-mint, #0C6B58);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .yi-hub-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 52px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .yi-hub-sub {
+      margin-top: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #20BBE8;
+    }
+    .yi-clients {
+      position: absolute;
+      right: 0;
+      top: 10px;
+      width: 520px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .yi-client {
+      padding: 20px 32px;
+      border-radius: 20px;
+      background: #FFFFFF;
+      border: 2px solid #CBDCEB;
+      box-shadow: 0 12px 28px rgba(13, 27, 42, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .yi-client-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      color: #0D1B2A;
+    }
+    .yi-client-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #0C6B58;
+    }
+
+    /* 3 synced summary pills cleanly above captions */
+    .yi-beats {
+      position: absolute;
+      left: 192px;
+      top: 766px;
+      width: 1536px;
+      display: flex;
+      gap: 24px;
+      z-index: 6;
+    }
+    .yi-pill {
+      padding: 16px 32px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 2px solid #0077CC;
+      font-family: 'Outfit', sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      color: #0D1B2A;
+      white-space: nowrap;
+    }
+    .yi-pill-mint {
+      background: var(--color-mint-bg, #C2F5E8);
+      border-color: #0C6B58;
+      color: #0C6B58;
+    }
+  </style>
+
+  <div id="root" data-composition-id="yt_idea" data-width="1920" data-height="1080">
+    <div class="yi-bg" data-layout-ignore></div>
+
+    <div id="yi-header" class="yi-header">
+      <div class="yi-kicker">THE SHARED ARCHITECTURE</div>
+      <div class="yi-title">Load once. <span class="yi-accent">Share across every app.</span></div>
+    </div>
+
+    <div class="yi-diagram">
+      <svg class="yi-lines" viewBox="0 0 1536 440" fill="none" data-layout-ignore>
+        <path id="yi-l1" d="M540 220 L780 220 L780 54 L1016 54" stroke="#0077CC" stroke-width="5" stroke-linecap="round" />
+        <path id="yi-l2" d="M540 220 L780 220 L780 164 L1016 164" stroke="#0077CC" stroke-width="5" stroke-linecap="round" />
+        <path id="yi-l3" d="M540 220 L780 220 L780 274 L1016 274" stroke="#0077CC" stroke-width="5" stroke-linecap="round" />
+        <path id="yi-l4" d="M540 220 L780 220 L780 384 L1016 384" stroke="#0077CC" stroke-width="5" stroke-linecap="round" />
+      </svg>
+
+      <div id="yi-hub" class="yi-hub">
+        <div class="yi-hub-badge">1 LOCAL MODEL</div>
+        <div class="yi-hub-name">Shared AI Engine</div>
+        <div class="yi-hub-sub">2.41 GB · Loaded Once</div>
+      </div>
+
+      <div class="yi-clients">
+        <div id="yi-c1" class="yi-client"><span class="yi-client-name">Notes App</span><span class="yi-client-tag">0 MB model</span></div>
+        <div id="yi-c2" class="yi-client"><span class="yi-client-name">Chat Client</span><span class="yi-client-tag">0 MB model</span></div>
+        <div id="yi-c3" class="yi-client"><span class="yi-client-name">AI Keyboard</span><span class="yi-client-tag">0 MB model</span></div>
+        <div id="yi-c4" class="yi-client"><span class="yi-client-name">Developer Tools</span><span class="yi-client-tag">0 MB model</span></div>
+      </div>
+    </div>
+
+    <div class="yi-beats">
+      <div id="yi-b1" class="yi-pill">One model.</div>
+      <div id="yi-b2" class="yi-pill">Multiple apps.</div>
+      <div id="yi-b3" class="yi-pill yi-pill-mint">Truly local AI.</div>
+    </div>
+  </div>
+
+  <script>
+    gsap.set(["#yi-c1", "#yi-c2", "#yi-c3", "#yi-c4", "#yi-b1", "#yi-b2", "#yi-b3"], { opacity: 0, x: 24 });
+    gsap.set(["#yi-l1", "#yi-l2", "#yi-l3", "#yi-l4"], { strokeDasharray: 800, strokeDashoffset: 800 });
+
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#yi-header", { opacity: 0.9, y: 10 }, { opacity: 1, y: 0, duration: 0.40, ease: "expo.out" }, 0);
+    tl.fromTo("#yi-hub", { scale: 0.90 }, { scale: 1, duration: 0.48, ease: "expo.out" }, 0);
+
+    // Pulse lock on "ONE AI model" (global 28.34s -> local 3.14s)
+    tl.to("#yi-hub", { scale: 1.04, duration: 0.22, ease: "power2.out" }, 3.10);
+    tl.to("#yi-hub", { scale: 1.0, duration: 0.28, ease: "power2.inOut" }, 3.32);
+
+    // Horizontal bus fans out right on "let multiple apps share it" (local 5.60s)
+    tl.to(["#yi-l1", "#yi-l2", "#yi-l3", "#yi-l4"], { strokeDashoffset: 0, duration: 0.55, stagger: 0.06, ease: "power2.inOut" }, 5.60);
+    tl.to(["#yi-c1", "#yi-c2", "#yi-c3", "#yi-c4"], { opacity: 1, x: 0, duration: 0.34, stagger: 0.08, ease: "expo.out" }, 5.95);
+
+    // Exact 3-beat hits: 33.21s -> 8.01s, 34.20s -> 9.00s, 35.40s -> 10.20s
+    tl.to("#yi-b1", { opacity: 1, x: 0, duration: 0.26, ease: "expo.out" }, 8.01);
+    tl.to("#yi-b2", { opacity: 1, x: 0, duration: 0.26, ease: "expo.out" }, 9.00);
+    tl.to("#yi-b3", { opacity: 1, x: 0, duration: 0.28, ease: "expo.out" }, 10.20);
+
+    window.__timelines["yt_idea"] = tl;
+  </script>
+</template>

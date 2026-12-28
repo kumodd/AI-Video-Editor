@@ -1,0 +1,126 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .ye-bg {
+      position: absolute;
+      inset: 0;
+      background: var(--color-navy, #091428);
+    }
+    .ye-aura {
+      position: absolute;
+      left: 550px;
+      top: 130px;
+      width: 820px;
+      height: 820px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(32, 187, 232, 0.22) 0%, rgba(9, 20, 40, 0) 68%);
+    }
+    .ye-lockup {
+      position: absolute;
+      left: 192px;
+      top: 290px;
+      width: 1536px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      z-index: 5;
+    }
+    .ye-row {
+      display: flex;
+      align-items: center;
+      gap: 44px;
+    }
+    .ye-icon-wrap {
+      width: 172px;
+      height: 172px;
+      border-radius: 40px;
+      overflow: hidden;
+      border: 3px solid rgba(32, 187, 232, 0.55);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+      flex-shrink: 0;
+    }
+    .ye-icon {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    .ye-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 98px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: #FFFFFF;
+      line-height: 1;
+    }
+    .ye-sub {
+      margin-top: 38px;
+      font-family: 'Inter', sans-serif;
+      font-size: 42px;
+      font-weight: 500;
+      color: #C7D9EC;
+    }
+    .ye-cta-row {
+      margin-top: 48px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .ye-play {
+      padding: 18px 40px;
+      border-radius: 999px;
+      background: #20BBE8;
+      color: #091428;
+      font-family: 'Outfit', sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .ye-api {
+      padding: 18px 34px;
+      border-radius: 999px;
+      border: 2px solid rgba(32, 187, 232, 0.48);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 30px;
+      font-weight: 600;
+      color: #20BBE8;
+    }
+  </style>
+
+  <div id="root" data-composition-id="yt_end" data-width="1920" data-height="1080">
+    <div class="ye-bg" data-layout-ignore></div>
+    <div class="ye-aura" data-layout-ignore></div>
+
+    <div id="ye-lockup" class="ye-lockup" data-hold="true">
+      <div class="ye-row">
+        <div id="ye-icon-wrap" class="ye-icon-wrap">
+          <img id="ye-icon" class="ye-icon" src="assets/brand/icon-512x512.png" alt="UOAI Provider icon" />
+        </div>
+        <div id="ye-name" class="ye-name">UOAI PROVIDER</div>
+      </div>
+      <div id="ye-sub" class="ye-sub" data-var-text="end-subline">Private. Local. On-Device AI.</div>
+      <div id="ye-cta" class="ye-cta-row">
+        <span class="ye-play" data-var-text="end-store">Available on Google Play.</span>
+        <span class="ye-api" data-var-text="api-url">127.0.0.1:8765/v1</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Precision settle on 0..0.48s, then dead still through 3.80s (3.32s hold!)
+    tl.fromTo("#ye-icon-wrap", { scale: 0.88 }, { scale: 1, duration: 0.42, ease: "expo.out" }, 0);
+    tl.fromTo("#ye-name", { opacity: 0.2, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.28, ease: "power4.out" }, 0.06);
+    tl.fromTo("#ye-sub", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power2.out" }, 0.22);
+    tl.fromTo("#ye-cta", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.30, ease: "expo.out" }, 0.36);
+
+    window.__timelines["yt_end"] = tl;
+  </script>
+</template>

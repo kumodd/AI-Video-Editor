@@ -1,0 +1,193 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .yv-bg {
+      position: absolute;
+      inset: 0;
+      background: #EFFAF6;
+    }
+    .yv-top-bar {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1920px;
+      height: 10px;
+      background: #0C6B58;
+    }
+    .yv-left {
+      position: absolute;
+      left: 192px;
+      top: 230px;
+      width: 720px;
+      height: 520px;
+      z-index: 4;
+    }
+    .yv-slot {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 720px;
+    }
+    .yv-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #0C6B58;
+      margin-bottom: 18px;
+    }
+    .yv-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 78px;
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: #0D1B2A;
+    }
+    .yv-mint {
+      color: #0C6B58;
+    }
+    .yv-desc {
+      margin-top: 24px;
+      font-family: 'Inter', sans-serif;
+      font-size: 34px;
+      font-weight: 500;
+      line-height: 1.36;
+      color: #35564D;
+    }
+    .yv-pill {
+      display: inline-block;
+      margin-top: 34px;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: #091428;
+      color: #20BBE8;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+    }
+    /* Dual live-proof phones on the right side of the 16:9 canvas */
+    .yv-phones {
+      position: absolute;
+      left: 990px;
+      top: 96px;
+      width: 740px;
+      height: 760px;
+      display: flex;
+      gap: 36px;
+      align-items: center;
+      z-index: 5;
+    }
+    .yv-phone {
+      width: 344px;
+      height: 722px;
+      padding: 8px;
+      border-radius: 36px;
+      background: #16202E;
+      box-shadow: 0 24px 56px rgba(12, 107, 88, 0.16);
+      flex-shrink: 0;
+    }
+    .yv-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .yv-vid {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .yv-flood {
+      position: absolute;
+      inset: 0;
+      background: var(--color-navy, #091428);
+      z-index: 12;
+    }
+  </style>
+
+  <div id="root" data-composition-id="yt_vision" data-width="1920" data-height="1080">
+    <div class="yv-bg" data-layout-ignore></div>
+    <div id="yv-bar" class="yv-top-bar" data-layout-ignore></div>
+
+    <div class="yv-left">
+      <!-- Beat 1 (0.0 - 6.3s local / 57.2 - 63.5s global) -->
+      <div id="yv-s1" class="yv-slot">
+        <div class="yv-kicker">THE VISION</div>
+        <div class="yv-title">Built for<br><span class="yv-mint">Android Devs.</span></div>
+        <div class="yv-desc">Full accelerator tuning &amp; SoC telemetry without shipping a runtime.</div>
+        <div class="yv-pill">AUTO · CPU · GPU · NPU · 32K</div>
+      </div>
+
+      <!-- Beat 2 (6.3 - 13.5s local / 63.5 - 70.7s global) -->
+      <div id="yv-s2" class="yv-slot" data-layout-allow-overlap>
+        <div class="yv-kicker">FOCUS ON YOUR PRODUCT</div>
+        <div class="yv-title">Build Apps.<br><span class="yv-mint">Skip Plumbing.</span></div>
+        <div class="yv-desc">Call local chat, voice &amp; tools over one standard HTTP endpoint.</div>
+        <div class="yv-pill">POST /v1/chat/completions</div>
+      </div>
+    </div>
+
+    <div class="yv-phones">
+      <div id="yv-p1" class="yv-phone">
+        <div class="yv-screen" data-layout-allow-overflow>
+          <video
+            id="yv-v1"
+            class="clip yv-vid"
+            data-start="0"
+            data-duration="13.50"
+            data-playback-rate="0.54"
+            src="assets/clips/clip07_hw_settings.mp4"
+            muted
+            playsinline
+          ></video>
+        </div>
+      </div>
+      <div id="yv-p2" class="yv-phone">
+        <div class="yv-screen" data-layout-allow-overflow>
+          <video
+            id="yv-v2"
+            class="clip yv-vid"
+            data-start="6.10"
+            data-duration="7.40"
+            src="assets/clips/clip05_asr_voice.mp4"
+            muted
+            playsinline
+          ></video>
+        </div>
+      </div>
+    </div>
+
+    <div id="yv-flood" class="yv-flood" data-layout-ignore></div>
+  </div>
+
+  <script>
+    gsap.set(["#yv-s2", "#yv-p2"], { opacity: 0 });
+    gsap.set("#yv-flood", { clipPath: "circle(0% at 50% 50%)" });
+
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#yv-bar", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.42, ease: "expo.out" }, 0);
+    tl.fromTo("#yv-p1", { x: 40 }, { x: 0, duration: 0.44, ease: "expo.out" }, 0);
+    tl.fromTo("#yv-s1", { opacity: 0.85, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" }, 0);
+
+    // Beat 2 @ 6.20s ("focus on building great AI-powered applications") -> second phone enters alongside!
+    tl.to("#yv-s1", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 6.08);
+    tl.fromTo("#yv-s2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.20, ease: "power4.out" }, 6.22);
+    tl.fromTo("#yv-p2", { opacity: 0, x: 44 }, { opacity: 1, x: 0, duration: 0.46, ease: "expo.out" }, 6.18);
+
+    // Midnight Navy iris flood into CTA
+    tl.to("#yv-flood", { clipPath: "circle(130% at 50% 50%)", duration: 0.40, ease: "power2.inOut" }, 13.08);
+
+    window.__timelines["yt_vision"] = tl;
+  </script>
+</template>

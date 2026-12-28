@@ -1,0 +1,329 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .yp-bg-light {
+      position: absolute;
+      inset: 0;
+      background: #FFFFFF;
+    }
+    .yp-bg-dark {
+      position: absolute;
+      inset: 0;
+      background: #0F172A;
+      z-index: 2;
+    }
+
+    /* Part A (0.0 - 4.95s local / 6.80 - 11.75s global): Private & Offline first */
+    .yp-part-a {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+    }
+    .yp-phone {
+      position: absolute;
+      left: 260px;
+      top: 86px;
+      width: 374px;
+      height: 786px;
+      padding: 9px;
+      border-radius: 40px;
+      background: #16202E;
+      box-shadow: 0 26px 60px rgba(13, 27, 42, 0.14);
+    }
+    .yp-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 31px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .yp-video {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .yp-a-right {
+      position: absolute;
+      left: 790px;
+      top: 290px;
+      width: 920px;
+    }
+    .yp-a-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #0C6B58;
+      margin-bottom: 18px;
+    }
+    .yp-a-head {
+      font-family: 'Outfit', sans-serif;
+      font-size: 86px;
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+      color: #0D1B2A;
+    }
+    .yp-a-mint {
+      color: #0C6B58;
+    }
+    .yp-a-sub {
+      margin-top: 26px;
+      font-family: 'Inter', sans-serif;
+      font-size: 36px;
+      font-weight: 500;
+      color: #48607A;
+    }
+
+    /* Part B (5.0 - 13.55s local): Widescreen 3-Column Duplication Schematic */
+    .yp-part-b {
+      position: absolute;
+      left: 192px;
+      top: 104px;
+      width: 1536px;
+      z-index: 5;
+    }
+    .yp-b-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 44px;
+    }
+    .yp-b-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #F87171;
+      margin-bottom: 10px;
+    }
+    .yp-b-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 72px;
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+    }
+    .yp-total-badge {
+      padding: 18px 32px;
+      border-radius: 20px;
+      background: rgba(239, 68, 68, 0.16);
+      border: 2px solid #EF4444;
+      text-align: right;
+    }
+    .yp-total-lbl {
+      font-family: 'Inter', sans-serif;
+      font-size: 28px;
+      font-weight: 600;
+      color: #FECACA;
+    }
+    .yp-total-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 46px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .yp-grid {
+      display: flex;
+      gap: 32px;
+    }
+    .yp-col {
+      flex: 1;
+      padding: 36px 34px;
+      border-radius: 26px;
+      background: #1E293B;
+      border: 2px solid #334155;
+    }
+    .yp-col-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 42px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+    .yp-col-size {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 30px;
+      font-weight: 600;
+      color: #FCA5A5;
+      margin-bottom: 34px;
+    }
+    .yp-bar-track {
+      width: 100%;
+      height: 24px;
+      border-radius: 999px;
+      background: #0F172A;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+    .yp-bar-fill {
+      width: 100%;
+      height: 100%;
+      border-radius: 999px;
+      background: #EF4444;
+      transform-origin: 0% 50%;
+    }
+    .yp-col-note {
+      font-family: 'Inter', sans-serif;
+      font-size: 28px;
+      font-weight: 500;
+      color: #94A3B8;
+    }
+
+    /* Part C (13.69 - 18.40s local): Three Widescreen Pain Rows */
+    .yp-part-c {
+      position: absolute;
+      left: 260px;
+      top: 170px;
+      width: 1400px;
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+    }
+    .yp-pain {
+      padding: 38px 48px;
+      border-radius: 26px;
+      background: #1E293B;
+      border-left: 12px solid #EF4444;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .yp-pain-text {
+      font-family: 'Outfit', sans-serif;
+      font-size: 62px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+    }
+    .yp-pain-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 32px;
+      font-weight: 600;
+      color: #FCA5A5;
+    }
+  </style>
+
+  <div id="root" data-composition-id="yt_problem" data-width="1920" data-height="1080">
+    <div class="yp-bg-light" data-layout-ignore></div>
+    <div id="yp-bg-dark" class="yp-bg-dark" data-layout-ignore></div>
+
+    <!-- Part A: Privacy & Offline Access (0.0 - 4.95s local) -->
+    <div id="yp-part-a" class="yp-part-a">
+      <div class="yp-phone">
+        <div class="yp-screen" data-layout-allow-overflow>
+          <video
+            id="yp-video"
+            class="clip yp-video"
+            data-start="0"
+            data-duration="5.10"
+            src="assets/clips/clip02_intro_overview.mp4"
+            muted
+            playsinline
+          ></video>
+        </div>
+      </div>
+      <div class="yp-a-right">
+        <div class="yp-a-kicker">PRIVACY &amp; OFFLINE ACCESS</div>
+        <div class="yp-a-head">Private &amp;<br><span class="yp-a-mint">offline first.</span></div>
+        <div class="yp-a-sub">On-Device AI keeps data on your phone — no cloud needed.</div>
+      </div>
+    </div>
+
+    <!-- Part B: 3-Column Widescreen Duplication Schematic -->
+    <div id="yp-part-b" class="yp-part-b" data-layout-allow-overlap>
+      <div class="yp-b-header">
+        <div>
+          <div class="yp-b-kicker">THE DUPLICATION PROBLEM</div>
+          <div class="yp-b-title">Same model. Downloaded 3×.</div>
+        </div>
+        <div id="yp-total" class="yp-total-badge">
+          <div class="yp-total-lbl">Redundant Storage</div>
+          <div class="yp-total-val">7.2 GB</div>
+        </div>
+      </div>
+      <div class="yp-grid">
+        <div id="yp-c1" class="yp-col">
+          <div class="yp-col-name">Notes App</div>
+          <div class="yp-col-size">+2.4 GB weights</div>
+          <div class="yp-bar-track"><div id="yp-f1" class="yp-bar-fill"></div></div>
+          <div class="yp-col-note">Bundled copy #1</div>
+        </div>
+        <div id="yp-c2" class="yp-col">
+          <div class="yp-col-name">AI Keyboard</div>
+          <div class="yp-col-size">+2.4 GB weights</div>
+          <div class="yp-bar-track"><div id="yp-f2" class="yp-bar-fill"></div></div>
+          <div class="yp-col-note">Bundled copy #2</div>
+        </div>
+        <div id="yp-c3" class="yp-col">
+          <div class="yp-col-name">Chat App</div>
+          <div class="yp-col-size">+2.4 GB weights</div>
+          <div class="yp-bar-track"><div id="yp-f3" class="yp-bar-fill"></div></div>
+          <div class="yp-col-note">Bundled copy #3</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Part C: Three Voice-Synced Pain Beats -->
+    <div id="yp-part-c" class="yp-part-c" data-layout-allow-overlap>
+      <div id="yp-p1" class="yp-pain">
+        <span class="yp-pain-text">More storage.</span>
+        <span class="yp-pain-tag">Gigabytes × every app</span>
+      </div>
+      <div id="yp-p2" class="yp-pain">
+        <span class="yp-pain-text">More RAM usage.</span>
+        <span class="yp-pain-tag">Competing memory loads</span>
+      </div>
+      <div id="yp-p3" class="yp-pain">
+        <span class="yp-pain-text">Unnecessary duplication.</span>
+        <span class="yp-pain-tag">Same weights repeated</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    gsap.set("#yp-bg-dark", { clipPath: "inset(0 100% 0 0)" });
+    gsap.set(["#yp-part-b", "#yp-c1", "#yp-c2", "#yp-c3", "#yp-total", "#yp-part-c", "#yp-p1", "#yp-p2", "#yp-p3"], { opacity: 0 });
+    gsap.set(["#yp-f1", "#yp-f2", "#yp-f3"], { scaleX: 0 });
+
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#yp-part-a", { x: 24 }, { x: 0, duration: 0.40, ease: "expo.out" }, 0);
+
+    // Local 4.92s (global 11.72s: "But there's a problem.") -> Slate horizontal wipe!
+    tl.to("#yp-bg-dark", { clipPath: "inset(0 0% 0 0)", duration: 0.38, ease: "power2.inOut" }, 4.92);
+    tl.to("#yp-part-a", { opacity: 0, duration: 0.24, ease: "power2.in" }, 4.92);
+    tl.fromTo("#yp-part-b", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" }, 5.10);
+
+    // 3 columns stack in and fill on "downloading the same gigabytes..." (6.55 -> 11.4s)
+    tl.fromTo("#yp-c1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.34, ease: "expo.out" }, 6.55);
+    tl.to("#yp-f1", { scaleX: 1, duration: 1.10, ease: "power2.out" }, 6.80);
+
+    tl.fromTo("#yp-c2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.34, ease: "expo.out" }, 8.10);
+    tl.to("#yp-f2", { scaleX: 1, duration: 1.10, ease: "power2.out" }, 8.35);
+
+    tl.fromTo("#yp-c3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.34, ease: "expo.out" }, 9.65);
+    tl.to("#yp-f3", { scaleX: 1, duration: 1.10, ease: "power2.out" }, 9.90);
+
+    tl.fromTo("#yp-total", { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.34, ease: "expo.out" }, 11.40);
+
+    // Local 13.55s: Swap cleanly to 3 voice-locked pain bars
+    tl.to("#yp-part-b", { opacity: 0, filter: "blur(8px)", duration: 0.20, ease: "power3.in" }, 13.45);
+    tl.set("#yp-part-c", { opacity: 1 }, 13.65);
+
+    tl.fromTo("#yp-p1", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.30, ease: "expo.out" }, 13.69);
+    tl.fromTo("#yp-p2", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.30, ease: "expo.out" }, 14.72);
+    tl.fromTo("#yp-p3", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.30, ease: "expo.out" }, 16.16);
+
+    window.__timelines["yt_problem"] = tl;
+  </script>
+</template>

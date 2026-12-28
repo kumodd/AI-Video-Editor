@@ -1,0 +1,221 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .yr-bg {
+      position: absolute;
+      inset: 0;
+      background: #FFFFFF;
+    }
+    .yr-rule {
+      position: absolute;
+      left: 720px;
+      top: 90px;
+      width: 2px;
+      height: 780px;
+      background: #D8E3EE;
+    }
+    .yr-phone {
+      position: absolute;
+      left: 240px;
+      top: 86px;
+      width: 374px;
+      height: 786px;
+      padding: 9px;
+      border-radius: 40px;
+      background: #16202E;
+      box-shadow: 0 28px 64px rgba(13, 27, 42, 0.16);
+      z-index: 5;
+    }
+    .yr-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 31px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .yr-vid {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .yr-right {
+      position: absolute;
+      left: 800px;
+      top: 230px;
+      width: 920px;
+      height: 520px;
+      z-index: 4;
+    }
+    .yr-slot {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 920px;
+    }
+    .yr-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--color-accent, #0077CC);
+      margin-bottom: 18px;
+    }
+    .yr-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 86px;
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+      color: #0D1B2A;
+    }
+    .yr-accent {
+      color: var(--color-accent, #0077CC);
+    }
+    .yr-desc {
+      margin-top: 26px;
+      font-family: 'Inter', sans-serif;
+      font-size: 36px;
+      font-weight: 500;
+      line-height: 1.34;
+      color: #48607A;
+      max-width: 780px;
+    }
+    .yr-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 38px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      background: var(--color-mint-bg, #C2F5E8);
+      color: var(--color-mint, #0C6B58);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 30px;
+      font-weight: 700;
+    }
+    .yr-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #0C6B58;
+    }
+  </style>
+
+  <div id="root" data-composition-id="yt_reveal" data-width="1920" data-height="1080">
+    <div class="yr-bg" data-layout-ignore></div>
+    <div id="yr-rule" class="yr-rule" data-layout-ignore></div>
+
+    <div id="yr-phone" class="yr-phone">
+      <div class="yr-screen" data-layout-allow-overflow>
+        <video
+          id="yr-v1"
+          class="clip yr-vid"
+          data-start="0"
+          data-duration="5.0"
+          data-media-start="0.8"
+          src="assets/clips/clip02_intro_overview.mp4"
+          muted
+          playsinline
+        ></video>
+        <video
+          id="yr-v2"
+          class="clip yr-vid"
+          data-start="5.0"
+          data-duration="5.8"
+          data-media-start="1.0"
+          src="assets/clips/clip03_models_reload.mp4"
+          muted
+          playsinline
+        ></video>
+        <video
+          id="yr-v3"
+          class="clip yr-vid"
+          data-start="10.8"
+          data-duration="4.9"
+          data-media-start="1.4"
+          src="assets/clips/clip08_shared_layer.mp4"
+          muted
+          playsinline
+        ></video>
+        <video
+          id="yr-v4"
+          class="clip yr-vid"
+          data-start="15.7"
+          data-duration="4.2"
+          data-media-start="4.2"
+          src="assets/clips/clip04_chat_ramp.mp4"
+          muted
+          playsinline
+        ></video>
+      </div>
+    </div>
+
+    <div class="yr-right">
+      <!-- Beat 1 (0.0 - 5.0s local / 37.3 - 42.3s global) -->
+      <div id="yr-s1" class="yr-slot">
+        <div class="yr-kicker">THE SOLUTION</div>
+        <div class="yr-title" data-var-text="brand-name">UOAI Provider</div>
+        <div class="yr-desc">Android local AI runtime serving open-weight models on-device.</div>
+        <div class="yr-pill"><span class="yr-dot" data-layout-ignore></span><span>Live on Galaxy M35 · 6 GB RAM</span></div>
+      </div>
+
+      <!-- Beat 2 (5.0 - 10.8s local / 42.3 - 48.1s global) -->
+      <div id="yr-s2" class="yr-slot" data-layout-allow-overlap>
+        <div class="yr-kicker">OPEN WEIGHTS + LOOPBACK API</div>
+        <div class="yr-title">OpenAI-Compatible<br><span class="yr-accent">Local API.</span></div>
+        <div class="yr-desc">Gemma 4 &amp; Qwen LiteRT-LM loaded once, exposed locally.</div>
+        <div id="yr-api-pill" class="yr-pill"><span class="yr-dot" data-layout-ignore></span><span data-var-text="api-url">127.0.0.1:8765/v1</span></div>
+      </div>
+
+      <!-- Beat 3 (10.8 - 15.7s local / 48.1 - 53.0s global) -->
+      <div id="yr-s3" class="yr-slot" data-layout-allow-overlap>
+        <div class="yr-kicker">SHARED ENGINE &amp; GOVERNANCE</div>
+        <div class="yr-title">Shared <span class="yr-accent">AI Layer.</span></div>
+        <div class="yr-desc">OS-verified app approvals, offline Kotlin tools &amp; audit logs.</div>
+        <div class="yr-pill"><span class="yr-dot" data-layout-ignore></span><span>Plugins · Client Approvals</span></div>
+      </div>
+
+      <!-- Beat 4 (15.7 - 19.9s local / 53.0 - 57.2s global) -->
+      <div id="yr-s4" class="yr-slot" data-layout-allow-overlap>
+        <div class="yr-kicker">100% OFFLINE PROOF</div>
+        <div class="yr-title">Zero Cloud.<br><span class="yr-accent">Zero Duplicates.</span></div>
+        <div class="yr-desc">Full streaming responses and tables in Airplane Mode.</div>
+        <div class="yr-pill"><span class="yr-dot" data-layout-ignore></span><span>Airplane Mode · Live Stream</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    gsap.set(["#yr-s2", "#yr-s3", "#yr-s4"], { opacity: 0 });
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#yr-phone", { x: -32 }, { x: 0, duration: 0.44, ease: "expo.out" }, 0);
+    tl.fromTo("#yr-rule", { scaleY: 0.2, transformOrigin: "50% 0%" }, { scaleY: 1, duration: 0.40, ease: "power3.out" }, 0);
+    tl.fromTo("#yr-s1", { opacity: 0.85, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" }, 0);
+
+    // Beat 2 @ 5.0s
+    tl.to("#yr-s1", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 4.86);
+    tl.fromTo("#yr-s2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.20, ease: "power4.out" }, 5.00);
+    // Subtle pop on exact spoken "OpenAI-compatible API" (global 46.14s -> local 8.84s)
+    tl.to("#yr-api-pill", { scale: 1.06, duration: 0.16, ease: "power2.out" }, 8.80);
+    tl.to("#yr-api-pill", { scale: 1.0, duration: 0.22, ease: "power2.inOut" }, 8.96);
+
+    // Beat 3 @ 10.8s
+    tl.to("#yr-s2", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 10.66);
+    tl.fromTo("#yr-s3", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.20, ease: "power4.out" }, 10.80);
+
+    // Beat 4 @ 15.7s
+    tl.to("#yr-s3", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 15.56);
+    tl.fromTo("#yr-s4", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.20, ease: "power4.out" }, 15.70);
+
+    window.__timelines["yt_reveal"] = tl;
+  </script>
+</template>

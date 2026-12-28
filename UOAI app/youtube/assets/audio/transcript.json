@@ -1,0 +1,1160 @@
+[
+  {
+    "text": "What",
+    "start": 0.2,
+    "end": 0.31,
+    "id": "w0"
+  },
+  {
+    "text": "if",
+    "start": 0.31,
+    "end": 0.46,
+    "id": "w1"
+  },
+  {
+    "text": "every",
+    "start": 0.46,
+    "end": 0.84,
+    "id": "w2"
+  },
+  {
+    "text": "app",
+    "start": 0.84,
+    "end": 1.01,
+    "id": "w3"
+  },
+  {
+    "text": "on",
+    "start": 1.07,
+    "end": 1.22,
+    "id": "w4"
+  },
+  {
+    "text": "your",
+    "start": 1.22,
+    "end": 1.53,
+    "id": "w5"
+  },
+  {
+    "text": "Android",
+    "start": 1.53,
+    "end": 2.06,
+    "id": "w6"
+  },
+  {
+    "text": "phone",
+    "start": 2.06,
+    "end": 2.47,
+    "id": "w7"
+  },
+  {
+    "text": "could",
+    "start": 2.48,
+    "end": 2.63,
+    "id": "w8"
+  },
+  {
+    "text": "use",
+    "start": 2.63,
+    "end": 2.87,
+    "id": "w9"
+  },
+  {
+    "text": "on-device",
+    "start": 2.99,
+    "end": 3.55,
+    "id": "w10"
+  },
+  {
+    "text": "AI",
+    "start": 3.63,
+    "end": 4.12,
+    "id": "w11"
+  },
+  {
+    "text": "without",
+    "start": 4.48,
+    "end": 4.79,
+    "id": "w12"
+  },
+  {
+    "text": "downloading",
+    "start": 4.8,
+    "end": 5.4,
+    "id": "w13"
+  },
+  {
+    "text": "its",
+    "start": 5.4,
+    "end": 5.55,
+    "id": "w14"
+  },
+  {
+    "text": "own",
+    "start": 5.66,
+    "end": 5.84,
+    "id": "w15"
+  },
+  {
+    "text": "AI",
+    "start": 5.84,
+    "end": 6.03,
+    "id": "w16"
+  },
+  {
+    "text": "model?",
+    "start": 6.03,
+    "end": 6.53,
+    "id": "w17"
+  },
+  {
+    "text": "On-device",
+    "start": 6.98,
+    "end": 7.61,
+    "id": "w18"
+  },
+  {
+    "text": "AI",
+    "start": 7.61,
+    "end": 7.79,
+    "id": "w19"
+  },
+  {
+    "text": "is",
+    "start": 7.79,
+    "end": 7.97,
+    "id": "w20"
+  },
+  {
+    "text": "growing,",
+    "start": 7.97,
+    "end": 8.8,
+    "id": "w21"
+  },
+  {
+    "text": "and",
+    "start": 8.8,
+    "end": 8.89,
+    "id": "w22"
+  },
+  {
+    "text": "that's",
+    "start": 9.01,
+    "end": 9.42,
+    "id": "w23"
+  },
+  {
+    "text": "great",
+    "start": 9.42,
+    "end": 9.67,
+    "id": "w24"
+  },
+  {
+    "text": "for",
+    "start": 9.79,
+    "end": 9.98,
+    "id": "w25"
+  },
+  {
+    "text": "privacy",
+    "start": 9.98,
+    "end": 10.46,
+    "id": "w26"
+  },
+  {
+    "text": "and",
+    "start": 10.46,
+    "end": 10.67,
+    "id": "w27"
+  },
+  {
+    "text": "offline",
+    "start": 10.67,
+    "end": 10.92,
+    "id": "w28"
+  },
+  {
+    "text": "access.",
+    "start": 11.28,
+    "end": 11.6,
+    "id": "w29"
+  },
+  {
+    "text": "But",
+    "start": 11.8,
+    "end": 11.84,
+    "id": "w30"
+  },
+  {
+    "text": "there's",
+    "start": 11.84,
+    "end": 12.4,
+    "id": "w31"
+  },
+  {
+    "text": "a",
+    "start": 12.4,
+    "end": 12.48,
+    "id": "w32"
+  },
+  {
+    "text": "problem.",
+    "start": 12.48,
+    "end": 13.32,
+    "id": "w33"
+  },
+  {
+    "text": "If",
+    "start": 13.32,
+    "end": 13.52,
+    "id": "w34"
+  },
+  {
+    "text": "every",
+    "start": 13.52,
+    "end": 13.91,
+    "id": "w35"
+  },
+  {
+    "text": "app",
+    "start": 14.03,
+    "end": 14.18,
+    "id": "w36"
+  },
+  {
+    "text": "bundles",
+    "start": 14.18,
+    "end": 14.79,
+    "id": "w37"
+  },
+  {
+    "text": "its",
+    "start": 14.79,
+    "end": 15.05,
+    "id": "w38"
+  },
+  {
+    "text": "own",
+    "start": 15.05,
+    "end": 15.31,
+    "id": "w39"
+  },
+  {
+    "text": "AI",
+    "start": 15.31,
+    "end": 15.41,
+    "id": "w40"
+  },
+  {
+    "text": "model,",
+    "start": 15.53,
+    "end": 16.12,
+    "id": "w41"
+  },
+  {
+    "text": "we're",
+    "start": 16.12,
+    "end": 16.4,
+    "id": "w42"
+  },
+  {
+    "text": "downloading",
+    "start": 16.4,
+    "end": 17.03,
+    "id": "w43"
+  },
+  {
+    "text": "the",
+    "start": 17.03,
+    "end": 17.2,
+    "id": "w44"
+  },
+  {
+    "text": "same",
+    "start": 17.2,
+    "end": 17.43,
+    "id": "w45"
+  },
+  {
+    "text": "gigabytes",
+    "start": 17.43,
+    "end": 17.96,
+    "id": "w46"
+  },
+  {
+    "text": "of",
+    "start": 17.96,
+    "end": 18.08,
+    "id": "w47"
+  },
+  {
+    "text": "model",
+    "start": 18.08,
+    "end": 18.37,
+    "id": "w48"
+  },
+  {
+    "text": "weights",
+    "start": 18.37,
+    "end": 18.79,
+    "id": "w49"
+  },
+  {
+    "text": "again",
+    "start": 18.8,
+    "end": 19.36,
+    "id": "w50"
+  },
+  {
+    "text": "and",
+    "start": 19.36,
+    "end": 19.68,
+    "id": "w51"
+  },
+  {
+    "text": "again.",
+    "start": 19.68,
+    "end": 20.28,
+    "id": "w52"
+  },
+  {
+    "text": "More",
+    "start": 20.49,
+    "end": 20.63,
+    "id": "w53"
+  },
+  {
+    "text": "storage.",
+    "start": 20.63,
+    "end": 21.52,
+    "id": "w54"
+  },
+  {
+    "text": "More",
+    "start": 21.52,
+    "end": 21.83,
+    "id": "w55"
+  },
+  {
+    "text": "RAM",
+    "start": 21.91,
+    "end": 22.18,
+    "id": "w56"
+  },
+  {
+    "text": "usage.",
+    "start": 22.18,
+    "end": 22.96,
+    "id": "w57"
+  },
+  {
+    "text": "More",
+    "start": 22.96,
+    "end": 23.13,
+    "id": "w58"
+  },
+  {
+    "text": "unnecessary",
+    "start": 23.27,
+    "end": 24.1,
+    "id": "w59"
+  },
+  {
+    "text": "duplication.",
+    "start": 24.1,
+    "end": 25.2,
+    "id": "w60"
+  },
+  {
+    "text": "So",
+    "start": 25.2,
+    "end": 25.4,
+    "id": "w61"
+  },
+  {
+    "text": "I",
+    "start": 25.4,
+    "end": 25.45,
+    "id": "w62"
+  },
+  {
+    "text": "started",
+    "start": 25.45,
+    "end": 26.07,
+    "id": "w63"
+  },
+  {
+    "text": "thinking,",
+    "start": 26.07,
+    "end": 26.95,
+    "id": "w64"
+  },
+  {
+    "text": "what",
+    "start": 26.95,
+    "end": 27.29,
+    "id": "w65"
+  },
+  {
+    "text": "if",
+    "start": 27.41,
+    "end": 27.47,
+    "id": "w66"
+  },
+  {
+    "text": "we",
+    "start": 27.47,
+    "end": 27.64,
+    "id": "w67"
+  },
+  {
+    "text": "could",
+    "start": 27.64,
+    "end": 28.07,
+    "id": "w68"
+  },
+  {
+    "text": "run",
+    "start": 28.19,
+    "end": 28.34,
+    "id": "w69"
+  },
+  {
+    "text": "one",
+    "start": 28.34,
+    "end": 28.59,
+    "id": "w70"
+  },
+  {
+    "text": "AI",
+    "start": 28.59,
+    "end": 28.76,
+    "id": "w71"
+  },
+  {
+    "text": "model",
+    "start": 28.77,
+    "end": 29.21,
+    "id": "w72"
+  },
+  {
+    "text": "directly",
+    "start": 29.21,
+    "end": 29.92,
+    "id": "w73"
+  },
+  {
+    "text": "on",
+    "start": 29.92,
+    "end": 30.06,
+    "id": "w74"
+  },
+  {
+    "text": "the",
+    "start": 30.11,
+    "end": 30.35,
+    "id": "w75"
+  },
+  {
+    "text": "device",
+    "start": 30.35,
+    "end": 31,
+    "id": "w76"
+  },
+  {
+    "text": "and",
+    "start": 31,
+    "end": 31.21,
+    "id": "w77"
+  },
+  {
+    "text": "let",
+    "start": 31.21,
+    "end": 31.41,
+    "id": "w78"
+  },
+  {
+    "text": "multiple",
+    "start": 31.41,
+    "end": 31.69,
+    "id": "w79"
+  },
+  {
+    "text": "apps",
+    "start": 31.69,
+    "end": 32.31,
+    "id": "w80"
+  },
+  {
+    "text": "share",
+    "start": 32.31,
+    "end": 32.62,
+    "id": "w81"
+  },
+  {
+    "text": "it?",
+    "start": 32.62,
+    "end": 33,
+    "id": "w82"
+  },
+  {
+    "text": "One",
+    "start": 33.21,
+    "end": 33.32,
+    "id": "w83"
+  },
+  {
+    "text": "model.",
+    "start": 33.32,
+    "end": 34.2,
+    "id": "w84"
+  },
+  {
+    "text": "Multiple",
+    "start": 34.2,
+    "end": 34.82,
+    "id": "w85"
+  },
+  {
+    "text": "apps.",
+    "start": 34.83,
+    "end": 35.4,
+    "id": "w86"
+  },
+  {
+    "text": "Truly",
+    "start": 35.4,
+    "end": 36,
+    "id": "w87"
+  },
+  {
+    "text": "local",
+    "start": 36,
+    "end": 36.58,
+    "id": "w88"
+  },
+  {
+    "text": "AI.",
+    "start": 36.63,
+    "end": 37.12,
+    "id": "w89"
+  },
+  {
+    "text": "That's",
+    "start": 37.41,
+    "end": 37.71,
+    "id": "w90"
+  },
+  {
+    "text": "why",
+    "start": 37.79,
+    "end": 38.03,
+    "id": "w91"
+  },
+  {
+    "text": "I",
+    "start": 38.03,
+    "end": 38.12,
+    "id": "w92"
+  },
+  {
+    "text": "built",
+    "start": 38.12,
+    "end": 38.58,
+    "id": "w93"
+  },
+  {
+    "text": "UO",
+    "start": 38.58,
+    "end": 38.75,
+    "id": "w94"
+  },
+  {
+    "text": "AI",
+    "start": 38.83,
+    "end": 38.94,
+    "id": "w95"
+  },
+  {
+    "text": "Provider.",
+    "start": 38.94,
+    "end": 40,
+    "id": "w96"
+  },
+  {
+    "text": "It's",
+    "start": 40.14,
+    "end": 40.28,
+    "id": "w97"
+  },
+  {
+    "text": "an",
+    "start": 40.28,
+    "end": 40.42,
+    "id": "w98"
+  },
+  {
+    "text": "Android",
+    "start": 40.42,
+    "end": 40.94,
+    "id": "w99"
+  },
+  {
+    "text": "application",
+    "start": 40.94,
+    "end": 41.75,
+    "id": "w100"
+  },
+  {
+    "text": "that",
+    "start": 41.75,
+    "end": 42.03,
+    "id": "w101"
+  },
+  {
+    "text": "runs",
+    "start": 42.03,
+    "end": 42.32,
+    "id": "w102"
+  },
+  {
+    "text": "open-weight",
+    "start": 42.33,
+    "end": 43.13,
+    "id": "w103"
+  },
+  {
+    "text": "AI",
+    "start": 43.13,
+    "end": 43.27,
+    "id": "w104"
+  },
+  {
+    "text": "models",
+    "start": 43.27,
+    "end": 43.71,
+    "id": "w105"
+  },
+  {
+    "text": "locally",
+    "start": 43.71,
+    "end": 44.12,
+    "id": "w106"
+  },
+  {
+    "text": "and",
+    "start": 44.48,
+    "end": 44.56,
+    "id": "w107"
+  },
+  {
+    "text": "exposes",
+    "start": 44.56,
+    "end": 45.11,
+    "id": "w108"
+  },
+  {
+    "text": "them",
+    "start": 45.11,
+    "end": 45.43,
+    "id": "w109"
+  },
+  {
+    "text": "through",
+    "start": 45.43,
+    "end": 45.98,
+    "id": "w110"
+  },
+  {
+    "text": "an",
+    "start": 45.98,
+    "end": 46.14,
+    "id": "w111"
+  },
+  {
+    "text": "open-AI",
+    "start": 46.14,
+    "end": 46.53,
+    "id": "w112"
+  },
+  {
+    "text": "compatible",
+    "start": 47.11,
+    "end": 47.47,
+    "id": "w113"
+  },
+  {
+    "text": "API.",
+    "start": 47.47,
+    "end": 48,
+    "id": "w114"
+  },
+  {
+    "text": "This",
+    "start": 48.2,
+    "end": 48.31,
+    "id": "w115"
+  },
+  {
+    "text": "allows",
+    "start": 48.31,
+    "end": 48.78,
+    "id": "w116"
+  },
+  {
+    "text": "compatible",
+    "start": 48.78,
+    "end": 49.55,
+    "id": "w117"
+  },
+  {
+    "text": "Android",
+    "start": 49.63,
+    "end": 50.09,
+    "id": "w118"
+  },
+  {
+    "text": "apps",
+    "start": 50.21,
+    "end": 50.43,
+    "id": "w119"
+  },
+  {
+    "text": "to",
+    "start": 50.43,
+    "end": 50.58,
+    "id": "w120"
+  },
+  {
+    "text": "access",
+    "start": 50.58,
+    "end": 51.05,
+    "id": "w121"
+  },
+  {
+    "text": "the",
+    "start": 51.05,
+    "end": 51.27,
+    "id": "w122"
+  },
+  {
+    "text": "same",
+    "start": 51.27,
+    "end": 51.58,
+    "id": "w123"
+  },
+  {
+    "text": "on-device",
+    "start": 51.63,
+    "end": 52.12,
+    "id": "w124"
+  },
+  {
+    "text": "AI",
+    "start": 52.12,
+    "end": 52.48,
+    "id": "w125"
+  },
+  {
+    "text": "engine.",
+    "start": 52.48,
+    "end": 53,
+    "id": "w126"
+  },
+  {
+    "text": "No",
+    "start": 53,
+    "end": 53.21,
+    "id": "w127"
+  },
+  {
+    "text": "cloud",
+    "start": 53.21,
+    "end": 53.51,
+    "id": "w128"
+  },
+  {
+    "text": "dependency.",
+    "start": 53.59,
+    "end": 54.53,
+    "id": "w129"
+  },
+  {
+    "text": "No",
+    "start": 54.53,
+    "end": 54.68,
+    "id": "w130"
+  },
+  {
+    "text": "separate",
+    "start": 54.68,
+    "end": 55.29,
+    "id": "w131"
+  },
+  {
+    "text": "model",
+    "start": 55.29,
+    "end": 55.67,
+    "id": "w132"
+  },
+  {
+    "text": "download",
+    "start": 55.67,
+    "end": 56.27,
+    "id": "w133"
+  },
+  {
+    "text": "for",
+    "start": 56.27,
+    "end": 56.51,
+    "id": "w134"
+  },
+  {
+    "text": "every",
+    "start": 56.51,
+    "end": 56.89,
+    "id": "w135"
+  },
+  {
+    "text": "app.",
+    "start": 56.89,
+    "end": 57.13,
+    "id": "w136"
+  },
+  {
+    "text": "My",
+    "start": 57.13,
+    "end": 57.61,
+    "id": "w137"
+  },
+  {
+    "text": "goal",
+    "start": 57.61,
+    "end": 57.85,
+    "id": "w138"
+  },
+  {
+    "text": "is",
+    "start": 57.85,
+    "end": 57.99,
+    "id": "w139"
+  },
+  {
+    "text": "to",
+    "start": 58,
+    "end": 58.15,
+    "id": "w140"
+  },
+  {
+    "text": "make",
+    "start": 58.15,
+    "end": 58.41,
+    "id": "w141"
+  },
+  {
+    "text": "on-device",
+    "start": 58.45,
+    "end": 59.12,
+    "id": "w142"
+  },
+  {
+    "text": "AI",
+    "start": 59.12,
+    "end": 59.27,
+    "id": "w143"
+  },
+  {
+    "text": "more",
+    "start": 59.27,
+    "end": 59.49,
+    "id": "w144"
+  },
+  {
+    "text": "accessible",
+    "start": 59.61,
+    "end": 60.27,
+    "id": "w145"
+  },
+  {
+    "text": "to",
+    "start": 60.39,
+    "end": 60.47,
+    "id": "w146"
+  },
+  {
+    "text": "Android",
+    "start": 60.47,
+    "end": 60.98,
+    "id": "w147"
+  },
+  {
+    "text": "developers.",
+    "start": 61,
+    "end": 62,
+    "id": "w148"
+  },
+  {
+    "text": "I",
+    "start": 62.02,
+    "end": 62.07,
+    "id": "w149"
+  },
+  {
+    "text": "want",
+    "start": 62.21,
+    "end": 62.36,
+    "id": "w150"
+  },
+  {
+    "text": "developers",
+    "start": 62.36,
+    "end": 63.1,
+    "id": "w151"
+  },
+  {
+    "text": "to",
+    "start": 63.1,
+    "end": 63.24,
+    "id": "w152"
+  },
+  {
+    "text": "focus",
+    "start": 63.24,
+    "end": 63.55,
+    "id": "w153"
+  },
+  {
+    "text": "on",
+    "start": 63.63,
+    "end": 63.75,
+    "id": "w154"
+  },
+  {
+    "text": "building",
+    "start": 63.75,
+    "end": 64.34,
+    "id": "w155"
+  },
+  {
+    "text": "great",
+    "start": 64.34,
+    "end": 64.71,
+    "id": "w156"
+  },
+  {
+    "text": "AI-powered",
+    "start": 64.71,
+    "end": 65.44,
+    "id": "w157"
+  },
+  {
+    "text": "applications",
+    "start": 65.44,
+    "end": 66.11,
+    "id": "w158"
+  },
+  {
+    "text": "instead",
+    "start": 66.48,
+    "end": 66.83,
+    "id": "w159"
+  },
+  {
+    "text": "of",
+    "start": 66.86,
+    "end": 66.98,
+    "id": "w160"
+  },
+  {
+    "text": "solving",
+    "start": 66.98,
+    "end": 67.43,
+    "id": "w161"
+  },
+  {
+    "text": "the",
+    "start": 67.43,
+    "end": 67.55,
+    "id": "w162"
+  },
+  {
+    "text": "same",
+    "start": 67.66,
+    "end": 67.88,
+    "id": "w163"
+  },
+  {
+    "text": "model",
+    "start": 67.88,
+    "end": 68.19,
+    "id": "w164"
+  },
+  {
+    "text": "deployment",
+    "start": 68.19,
+    "end": 68.49,
+    "id": "w165"
+  },
+  {
+    "text": "problem",
+    "start": 69.11,
+    "end": 69.3,
+    "id": "w166"
+  },
+  {
+    "text": "over",
+    "start": 69.3,
+    "end": 69.56,
+    "id": "w167"
+  },
+  {
+    "text": "and",
+    "start": 69.56,
+    "end": 69.75,
+    "id": "w168"
+  },
+  {
+    "text": "over",
+    "start": 69.75,
+    "end": 70.01,
+    "id": "w169"
+  },
+  {
+    "text": "again.",
+    "start": 70.01,
+    "end": 70.59,
+    "id": "w170"
+  },
+  {
+    "text": "This",
+    "start": 70.81,
+    "end": 71.01,
+    "id": "w171"
+  },
+  {
+    "text": "is",
+    "start": 71.01,
+    "end": 71.19,
+    "id": "w172"
+  },
+  {
+    "text": "UO",
+    "start": 71.31,
+    "end": 71.42,
+    "id": "w173"
+  },
+  {
+    "text": "AI",
+    "start": 71.42,
+    "end": 71.61,
+    "id": "w174"
+  },
+  {
+    "text": "Provider.",
+    "start": 71.65,
+    "end": 72.69,
+    "id": "w175"
+  },
+  {
+    "text": "One",
+    "start": 72.81,
+    "end": 73.09,
+    "id": "w176"
+  },
+  {
+    "text": "private",
+    "start": 73.14,
+    "end": 73.79,
+    "id": "w177"
+  },
+  {
+    "text": "AI",
+    "start": 73.79,
+    "end": 73.99,
+    "id": "w178"
+  },
+  {
+    "text": "powering",
+    "start": 73.99,
+    "end": 74.71,
+    "id": "w179"
+  },
+  {
+    "text": "all",
+    "start": 74.71,
+    "end": 75.08,
+    "id": "w180"
+  },
+  {
+    "text": "your",
+    "start": 75.08,
+    "end": 75.46,
+    "id": "w181"
+  },
+  {
+    "text": "apps.",
+    "start": 75.51,
+    "end": 76.14,
+    "id": "w182"
+  },
+  {
+    "text": "Android",
+    "start": 76.4,
+    "end": 76.71,
+    "id": "w183"
+  },
+  {
+    "text": "developers,",
+    "start": 76.71,
+    "end": 77.58,
+    "id": "w184"
+  },
+  {
+    "text": "what",
+    "start": 77.58,
+    "end": 77.87,
+    "id": "w185"
+  },
+  {
+    "text": "would",
+    "start": 77.87,
+    "end": 78.23,
+    "id": "w186"
+  },
+  {
+    "text": "you",
+    "start": 78.23,
+    "end": 78.45,
+    "id": "w187"
+  },
+  {
+    "text": "build",
+    "start": 78.45,
+    "end": 78.81,
+    "id": "w188"
+  },
+  {
+    "text": "with",
+    "start": 78.81,
+    "end": 79.07,
+    "id": "w189"
+  },
+  {
+    "text": "shared",
+    "start": 79.19,
+    "end": 79.54,
+    "id": "w190"
+  },
+  {
+    "text": "on-device",
+    "start": 79.54,
+    "end": 80.18,
+    "id": "w191"
+  },
+  {
+    "text": "AI?",
+    "start": 80.18,
+    "end": 80.33,
+    "id": "w192"
+  }
+]
