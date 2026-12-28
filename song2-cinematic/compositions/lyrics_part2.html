@@ -1,0 +1,676 @@
+<template>
+  <style>
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 400;
+      src: url('assets/fonts/Poppins-Regular.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 600;
+      src: url('assets/fonts/Poppins-SemiBold.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 700;
+      src: url('assets/fonts/Poppins-Bold.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 900;
+      src: url('assets/fonts/Poppins-Black.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Devanagari MT';
+      src: local('Devanagari MT');
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      pointer-events: none;
+      font-family: 'Poppins', sans-serif;
+    }
+    .lyric-slot {
+      position: absolute;
+      left: 0;
+      top: 480px;
+      width: 1920px;
+      height: 480px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lyric-inner {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      opacity: 0;
+    }
+    .section-tag {
+      font-size: 14px;
+      letter-spacing: 5px;
+      font-weight: 700;
+      color: #ffd166;
+      background: rgba(255, 177, 66, 0.12);
+      border: 1px solid rgba(255, 209, 102, 0.35);
+      border-radius: 20px;
+      padding: 4px 18px;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+    }
+    .primary-text {
+      font-size: 64px;
+      font-weight: 900;
+      line-height: 1.35;
+      color: #ffffff;
+      text-align: center;
+      max-width: 1600px;
+      margin: 0 auto;
+      letter-spacing: 0.5px;
+    }
+    .word {
+      display: inline-block;
+      margin: 0 10px;
+      transition: none;
+      color: rgba(255, 240, 200, 0.6);
+      transform-origin: center bottom;
+    }
+    .upcoming-preview {
+      margin-top: 32px;
+      font-size: 26px;
+      font-weight: 600;
+      color: rgba(255, 220, 160, 0.45);
+      font-style: italic;
+      letter-spacing: 0.5px;
+    }
+  </style>
+  <div id="root" data-composition-id="lyrics_part2" data-width="1920" data-height="1080">
+    <div class="lyric-slot" id="lyrics_part2-slot-0">
+      <div class="lyric-inner" id="lyrics_part2-inner-0">
+        <div class="section-tag" data-layout-ignore>VERSE 2</div>
+        <div class="primary-text" id="lyrics_part2-text-0"><span class="word" id="lyrics_part2-w-0-0">माँ</span> <span class="word" id="lyrics_part2-w-0-1">की</span> <span class="word" id="lyrics_part2-w-0-2">आँखों</span> <span class="word" id="lyrics_part2-w-0-3">में</span> <span class="word" id="lyrics_part2-w-0-4">सपने</span> <span class="word" id="lyrics_part2-w-0-5">हैं,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>पापा के कुछ अरमान हैं,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-1">
+      <div class="lyric-inner" id="lyrics_part2-inner-1">
+        <div class="section-tag" data-layout-ignore>VERSE 2</div>
+        <div class="primary-text" id="lyrics_part2-text-1"><span class="word" id="lyrics_part2-w-1-0">पापा</span> <span class="word" id="lyrics_part2-w-1-1">के</span> <span class="word" id="lyrics_part2-w-1-2">कुछ</span> <span class="word" id="lyrics_part2-w-1-3">अरमान</span> <span class="word" id="lyrics_part2-w-1-4">हैं,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>मेरी छोटी सी कोशिश में,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-2">
+      <div class="lyric-inner" id="lyrics_part2-inner-2">
+        <div class="section-tag" data-layout-ignore>VERSE 2</div>
+        <div class="primary-text" id="lyrics_part2-text-2"><span class="word" id="lyrics_part2-w-2-0">मेरी</span> <span class="word" id="lyrics_part2-w-2-1">छोटी</span> <span class="word" id="lyrics_part2-w-2-2">सी</span> <span class="word" id="lyrics_part2-w-2-3">कोशिश</span> <span class="word" id="lyrics_part2-w-2-4">में,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>उनके भी कुछ एहसान हैं।</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-3">
+      <div class="lyric-inner" id="lyrics_part2-inner-3">
+        <div class="section-tag" data-layout-ignore>VERSE 2</div>
+        <div class="primary-text" id="lyrics_part2-text-3"><span class="word" id="lyrics_part2-w-3-0">उनके</span> <span class="word" id="lyrics_part2-w-3-1">भी</span> <span class="word" id="lyrics_part2-w-3-2">कुछ</span> <span class="word" id="lyrics_part2-w-3-3">एहसान</span> <span class="word" id="lyrics_part2-w-3-4">हैं।</span></div>
+        <div class="upcoming-preview" data-layout-ignore>कभी सुबह जल्दी उठना है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-4">
+      <div class="lyric-inner" id="lyrics_part2-inner-4">
+        <div class="section-tag" data-layout-ignore>VERSE 2</div>
+        <div class="primary-text" id="lyrics_part2-text-4"><span class="word" id="lyrics_part2-w-4-0">कभी</span> <span class="word" id="lyrics_part2-w-4-1">सुबह</span> <span class="word" id="lyrics_part2-w-4-2">जल्दी</span> <span class="word" id="lyrics_part2-w-4-3">उठना</span> <span class="word" id="lyrics_part2-w-4-4">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>कभी रातों को पढ़ना है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-5">
+      <div class="lyric-inner" id="lyrics_part2-inner-5">
+        <div class="section-tag" data-layout-ignore>VERSE 2</div>
+        <div class="primary-text" id="lyrics_part2-text-5"><span class="word" id="lyrics_part2-w-5-0">कभी</span> <span class="word" id="lyrics_part2-w-5-1">रातों</span> <span class="word" id="lyrics_part2-w-5-2">को</span> <span class="word" id="lyrics_part2-w-5-3">पढ़ना</span> <span class="word" id="lyrics_part2-w-5-4">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>कल की अपनी खुशियों के लिए,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-6">
+      <div class="lyric-inner" id="lyrics_part2-inner-6">
+        <div class="section-tag" data-layout-ignore>VERSE 2</div>
+        <div class="primary-text" id="lyrics_part2-text-6"><span class="word" id="lyrics_part2-w-6-0">कल</span> <span class="word" id="lyrics_part2-w-6-1">की</span> <span class="word" id="lyrics_part2-w-6-2">अपनी</span> <span class="word" id="lyrics_part2-w-6-3">खुशियों</span> <span class="word" id="lyrics_part2-w-6-4">के</span> <span class="word" id="lyrics_part2-w-6-5">लिए,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>आज थोड़ा और लड़ना है।</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-7">
+      <div class="lyric-inner" id="lyrics_part2-inner-7">
+        <div class="section-tag" data-layout-ignore>VERSE 2</div>
+        <div class="primary-text" id="lyrics_part2-text-7"><span class="word" id="lyrics_part2-w-7-0">आज</span> <span class="word" id="lyrics_part2-w-7-1">थोड़ा</span> <span class="word" id="lyrics_part2-w-7-2">और</span> <span class="word" id="lyrics_part2-w-7-3">लड़ना</span> <span class="word" id="lyrics_part2-w-7-4">है।</span></div>
+        <div class="upcoming-preview" data-layout-ignore>थक गया हूँ, रुका नहीं,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-8">
+      <div class="lyric-inner" id="lyrics_part2-inner-8">
+        <div class="section-tag" data-layout-ignore>PRE-CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-8"><span class="word" id="lyrics_part2-w-8-0">थक</span> <span class="word" id="lyrics_part2-w-8-1">गया</span> <span class="word" id="lyrics_part2-w-8-2">हूँ,</span> <span class="word" id="lyrics_part2-w-8-3">रुका</span> <span class="word" id="lyrics_part2-w-8-4">नहीं,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>टूटा हूँ, झुका नहीं,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-9">
+      <div class="lyric-inner" id="lyrics_part2-inner-9">
+        <div class="section-tag" data-layout-ignore>PRE-CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-9"><span class="word" id="lyrics_part2-w-9-0">टूटा</span> <span class="word" id="lyrics_part2-w-9-1">हूँ,</span> <span class="word" id="lyrics_part2-w-9-2">झुका</span> <span class="word" id="lyrics_part2-w-9-3">नहीं,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>मंजिल अभी दूर सही,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-10">
+      <div class="lyric-inner" id="lyrics_part2-inner-10">
+        <div class="section-tag" data-layout-ignore>PRE-CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-10"><span class="word" id="lyrics_part2-w-10-0">मंजिल</span> <span class="word" id="lyrics_part2-w-10-1">अभी</span> <span class="word" id="lyrics_part2-w-10-2">दूर</span> <span class="word" id="lyrics_part2-w-10-3">सही,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>मैंने उम्मीद छोड़ी नहीं।</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-11">
+      <div class="lyric-inner" id="lyrics_part2-inner-11">
+        <div class="section-tag" data-layout-ignore>PRE-CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-11"><span class="word" id="lyrics_part2-w-11-0">मैंने</span> <span class="word" id="lyrics_part2-w-11-1">उम्मीद</span> <span class="word" id="lyrics_part2-w-11-2">छोड़ी</span> <span class="word" id="lyrics_part2-w-11-3">नहीं।</span></div>
+        <div class="upcoming-preview" data-layout-ignore>अभी हारना नहीं है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-12">
+      <div class="lyric-inner" id="lyrics_part2-inner-12">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-12"><span class="word" id="lyrics_part2-w-12-0">अभी</span> <span class="word" id="lyrics_part2-w-12-1">हारना</span> <span class="word" id="lyrics_part2-w-12-2">नहीं</span> <span class="word" id="lyrics_part2-w-12-3">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>अभी रुकना नहीं है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-13">
+      <div class="lyric-inner" id="lyrics_part2-inner-13">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-13"><span class="word" id="lyrics_part2-w-13-0">अभी</span> <span class="word" id="lyrics_part2-w-13-1">रुकना</span> <span class="word" id="lyrics_part2-w-13-2">नहीं</span> <span class="word" id="lyrics_part2-w-13-3">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>जो सपना देखा है दिल ने,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-14">
+      <div class="lyric-inner" id="lyrics_part2-inner-14">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-14"><span class="word" id="lyrics_part2-w-14-0">जो</span> <span class="word" id="lyrics_part2-w-14-1">सपना</span> <span class="word" id="lyrics_part2-w-14-2">देखा</span> <span class="word" id="lyrics_part2-w-14-3">है</span> <span class="word" id="lyrics_part2-w-14-4">दिल</span> <span class="word" id="lyrics_part2-w-14-5">ने,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>उसे खोना नहीं है।</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-15">
+      <div class="lyric-inner" id="lyrics_part2-inner-15">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-15"><span class="word" id="lyrics_part2-w-15-0">उसे</span> <span class="word" id="lyrics_part2-w-15-1">खोना</span> <span class="word" id="lyrics_part2-w-15-2">नहीं</span> <span class="word" id="lyrics_part2-w-15-3">है।</span></div>
+        <div class="upcoming-preview" data-layout-ignore>✦ GUITAR RIFF ✦</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-16">
+      <div class="lyric-inner" id="lyrics_part2-inner-16">
+        <div class="section-tag" data-layout-ignore>INTERLUDE</div>
+        <div class="primary-text" id="lyrics_part2-text-16"><span class="word" id="lyrics_part2-w-16-0">✦</span> <span class="word" id="lyrics_part2-w-16-1">GUITAR</span> <span class="word" id="lyrics_part2-w-16-2">RIFF</span> <span class="word" id="lyrics_part2-w-16-3">✦</span></div>
+        <div class="upcoming-preview" data-layout-ignore>अभी हारना नहीं है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-17">
+      <div class="lyric-inner" id="lyrics_part2-inner-17">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-17"><span class="word" id="lyrics_part2-w-17-0">अभी</span> <span class="word" id="lyrics_part2-w-17-1">हारना</span> <span class="word" id="lyrics_part2-w-17-2">नहीं</span> <span class="word" id="lyrics_part2-w-17-3">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>अभी थकना नहीं है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-18">
+      <div class="lyric-inner" id="lyrics_part2-inner-18">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-18"><span class="word" id="lyrics_part2-w-18-0">अभी</span> <span class="word" id="lyrics_part2-w-18-1">थकना</span> <span class="word" id="lyrics_part2-w-18-2">नहीं</span> <span class="word" id="lyrics_part2-w-18-3">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>चाहे वक्त लगे कितना,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-19">
+      <div class="lyric-inner" id="lyrics_part2-inner-19">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-19"><span class="word" id="lyrics_part2-w-19-0">चाहे</span> <span class="word" id="lyrics_part2-w-19-1">वक्त</span> <span class="word" id="lyrics_part2-w-19-2">लगे</span> <span class="word" id="lyrics_part2-w-19-3">कितना,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>पीछे मुड़ना नहीं है।</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-20">
+      <div class="lyric-inner" id="lyrics_part2-inner-20">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-20"><span class="word" id="lyrics_part2-w-20-0">पीछे</span> <span class="word" id="lyrics_part2-w-20-1">मुड़ना</span> <span class="word" id="lyrics_part2-w-20-2">नहीं</span> <span class="word" id="lyrics_part2-w-20-3">है।</span></div>
+        <div class="upcoming-preview" data-layout-ignore>✦ BUILD-UP ✦</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-21">
+      <div class="lyric-inner" id="lyrics_part2-inner-21">
+        <div class="section-tag" data-layout-ignore>BRIDGE</div>
+        <div class="primary-text" id="lyrics_part2-text-21"><span class="word" id="lyrics_part2-w-21-0">✦</span> <span class="word" id="lyrics_part2-w-21-1">BUILD-UP</span> <span class="word" id="lyrics_part2-w-21-2">✦</span></div>
+        <div class="upcoming-preview" data-layout-ignore>एक दिन वो सुबह भी आएगी,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-22">
+      <div class="lyric-inner" id="lyrics_part2-inner-22">
+        <div class="section-tag" data-layout-ignore>BRIDGE</div>
+        <div class="primary-text" id="lyrics_part2-text-22"><span class="word" id="lyrics_part2-w-22-0">एक</span> <span class="word" id="lyrics_part2-w-22-1">दिन</span> <span class="word" id="lyrics_part2-w-22-2">वो</span> <span class="word" id="lyrics_part2-w-22-3">सुबह</span> <span class="word" id="lyrics_part2-w-22-4">भी</span> <span class="word" id="lyrics_part2-w-22-5">आएगी,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>मेहनत रंग ले आएगी,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-23">
+      <div class="lyric-inner" id="lyrics_part2-inner-23">
+        <div class="section-tag" data-layout-ignore>BRIDGE</div>
+        <div class="primary-text" id="lyrics_part2-text-23"><span class="word" id="lyrics_part2-w-23-0">मेहनत</span> <span class="word" id="lyrics_part2-w-23-1">रंग</span> <span class="word" id="lyrics_part2-w-23-2">ले</span> <span class="word" id="lyrics_part2-w-23-3">आएगी,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>जिन आँखों में चिंता है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-24">
+      <div class="lyric-inner" id="lyrics_part2-inner-24">
+        <div class="section-tag" data-layout-ignore>BRIDGE</div>
+        <div class="primary-text" id="lyrics_part2-text-24"><span class="word" id="lyrics_part2-w-24-0">जिन</span> <span class="word" id="lyrics_part2-w-24-1">आँखों</span> <span class="word" id="lyrics_part2-w-24-2">में</span> <span class="word" id="lyrics_part2-w-24-3">चिंता</span> <span class="word" id="lyrics_part2-w-24-4">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>उनमें खुशी मुस्कुराएगी।</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-25">
+      <div class="lyric-inner" id="lyrics_part2-inner-25">
+        <div class="section-tag" data-layout-ignore>BRIDGE</div>
+        <div class="primary-text" id="lyrics_part2-text-25"><span class="word" id="lyrics_part2-w-25-0">उनमें</span> <span class="word" id="lyrics_part2-w-25-1">खुशी</span> <span class="word" id="lyrics_part2-w-25-2">मुस्कुराएगी।</span></div>
+        <div class="upcoming-preview" data-layout-ignore>अभी हारना नहीं है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-26">
+      <div class="lyric-inner" id="lyrics_part2-inner-26">
+        <div class="section-tag" data-layout-ignore>FINAL CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-26"><span class="word" id="lyrics_part2-w-26-0">अभी</span> <span class="word" id="lyrics_part2-w-26-1">हारना</span> <span class="word" id="lyrics_part2-w-26-2">नहीं</span> <span class="word" id="lyrics_part2-w-26-3">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>अभी रुकना नहीं है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-27">
+      <div class="lyric-inner" id="lyrics_part2-inner-27">
+        <div class="section-tag" data-layout-ignore>FINAL CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-27"><span class="word" id="lyrics_part2-w-27-0">अभी</span> <span class="word" id="lyrics_part2-w-27-1">रुकना</span> <span class="word" id="lyrics_part2-w-27-2">नहीं</span> <span class="word" id="lyrics_part2-w-27-3">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>मुझे अपनी मंजिल तक,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-28">
+      <div class="lyric-inner" id="lyrics_part2-inner-28">
+        <div class="section-tag" data-layout-ignore>FINAL CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-28"><span class="word" id="lyrics_part2-w-28-0">मुझे</span> <span class="word" id="lyrics_part2-w-28-1">अपनी</span> <span class="word" id="lyrics_part2-w-28-2">मंजिल</span> <span class="word" id="lyrics_part2-w-28-3">तक,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>हर हाल में पहुँचना है।</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-29">
+      <div class="lyric-inner" id="lyrics_part2-inner-29">
+        <div class="section-tag" data-layout-ignore>FINAL CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-29"><span class="word" id="lyrics_part2-w-29-0">हर</span> <span class="word" id="lyrics_part2-w-29-1">हाल</span> <span class="word" id="lyrics_part2-w-29-2">में</span> <span class="word" id="lyrics_part2-w-29-3">पहुँचना</span> <span class="word" id="lyrics_part2-w-29-4">है।</span></div>
+        <div class="upcoming-preview" data-layout-ignore>अभी हारना नहीं है...</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-30">
+      <div class="lyric-inner" id="lyrics_part2-inner-30">
+        <div class="section-tag" data-layout-ignore>FINAL CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-30"><span class="word" id="lyrics_part2-w-30-0">अभी</span> <span class="word" id="lyrics_part2-w-30-1">हारना</span> <span class="word" id="lyrics_part2-w-30-2">नहीं</span> <span class="word" id="lyrics_part2-w-30-3">है...</span></div>
+        <div class="upcoming-preview" data-layout-ignore>अभी हारना नहीं है...</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-31">
+      <div class="lyric-inner" id="lyrics_part2-inner-31">
+        <div class="section-tag" data-layout-ignore>FINAL CHORUS</div>
+        <div class="primary-text" id="lyrics_part2-text-31"><span class="word" id="lyrics_part2-w-31-0">अभी</span> <span class="word" id="lyrics_part2-w-31-1">हारना</span> <span class="word" id="lyrics_part2-w-31-2">नहीं</span> <span class="word" id="lyrics_part2-w-31-3">है...</span></div>
+        <div class="upcoming-preview" data-layout-ignore>रातें थोड़ी लंबी हैं,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-32">
+      <div class="lyric-inner" id="lyrics_part2-inner-32">
+        <div class="section-tag" data-layout-ignore>OUTRO</div>
+        <div class="primary-text" id="lyrics_part2-text-32"><span class="word" id="lyrics_part2-w-32-0">रातें</span> <span class="word" id="lyrics_part2-w-32-1">थोड़ी</span> <span class="word" id="lyrics_part2-w-32-2">लंबी</span> <span class="word" id="lyrics_part2-w-32-3">हैं,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>सपने मगर बड़े हैं...</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-33">
+      <div class="lyric-inner" id="lyrics_part2-inner-33">
+        <div class="section-tag" data-layout-ignore>OUTRO</div>
+        <div class="primary-text" id="lyrics_part2-text-33"><span class="word" id="lyrics_part2-w-33-0">सपने</span> <span class="word" id="lyrics_part2-w-33-1">मगर</span> <span class="word" id="lyrics_part2-w-33-2">बड़े</span> <span class="word" id="lyrics_part2-w-33-3">हैं...</span></div>
+        <div class="upcoming-preview" data-layout-ignore>✦ GENTLE GUITAR FADE ✦</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="lyrics_part2-slot-34">
+      <div class="lyric-inner" id="lyrics_part2-inner-34">
+        <div class="section-tag" data-layout-ignore>OUTRO</div>
+        <div class="primary-text" id="lyrics_part2-text-34"><span class="word" id="lyrics_part2-w-34-0">✦</span> <span class="word" id="lyrics_part2-w-34-1">GENTLE</span> <span class="word" id="lyrics_part2-w-34-2">GUITAR</span> <span class="word" id="lyrics_part2-w-34-3">FADE</span> <span class="word" id="lyrics_part2-w-34-4">✦</span></div>
+        <div class="upcoming-preview" data-layout-ignore></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // VERSE 2: माँ की आँखों में सपने हैं,
+    tl.fromTo("#lyrics_part2-inner-0", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 0.0);
+    tl.fromTo("#lyrics_part2-w-0-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 0.1);
+    tl.fromTo("#lyrics_part2-w-0-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 0.67);
+    tl.fromTo("#lyrics_part2-w-0-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 1.24);
+    tl.fromTo("#lyrics_part2-w-0-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 1.81);
+    tl.fromTo("#lyrics_part2-w-0-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 2.38);
+    tl.fromTo("#lyrics_part2-w-0-5", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 2.95);
+    tl.to("#lyrics_part2-inner-0", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 3.6199999999999997);
+    tl.set("#lyrics_part2-inner-0", { opacity: 0 }, 3.8);
+
+    // VERSE 2: पापा के कुछ अरमान हैं,
+    tl.fromTo("#lyrics_part2-inner-1", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 3.8);
+    tl.fromTo("#lyrics_part2-w-1-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 3.9);
+    tl.fromTo("#lyrics_part2-w-1-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 4.564);
+    tl.fromTo("#lyrics_part2-w-1-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 5.228);
+    tl.fromTo("#lyrics_part2-w-1-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 5.892);
+    tl.fromTo("#lyrics_part2-w-1-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 6.556);
+    tl.to("#lyrics_part2-inner-1", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 7.32);
+    tl.set("#lyrics_part2-inner-1", { opacity: 0 }, 7.5);
+
+    // VERSE 2: मेरी छोटी सी कोशिश में,
+    tl.fromTo("#lyrics_part2-inner-2", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 7.5);
+    tl.fromTo("#lyrics_part2-w-2-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 7.6);
+    tl.fromTo("#lyrics_part2-w-2-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 8.264);
+    tl.fromTo("#lyrics_part2-w-2-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 8.928);
+    tl.fromTo("#lyrics_part2-w-2-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 9.592);
+    tl.fromTo("#lyrics_part2-w-2-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 10.256);
+    tl.to("#lyrics_part2-inner-2", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 11.02);
+    tl.set("#lyrics_part2-inner-2", { opacity: 0 }, 11.2);
+
+    // VERSE 2: उनके भी कुछ एहसान हैं।
+    tl.fromTo("#lyrics_part2-inner-3", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 11.2);
+    tl.fromTo("#lyrics_part2-w-3-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 11.3);
+    tl.fromTo("#lyrics_part2-w-3-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 11.984);
+    tl.fromTo("#lyrics_part2-w-3-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 12.668);
+    tl.fromTo("#lyrics_part2-w-3-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 13.352);
+    tl.fromTo("#lyrics_part2-w-3-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 14.036);
+    tl.to("#lyrics_part2-inner-3", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 14.82);
+    tl.set("#lyrics_part2-inner-3", { opacity: 0 }, 15.0);
+
+    // VERSE 2: कभी सुबह जल्दी उठना है,
+    tl.fromTo("#lyrics_part2-inner-4", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 15.0);
+    tl.fromTo("#lyrics_part2-w-4-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 15.1);
+    tl.fromTo("#lyrics_part2-w-4-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 15.724);
+    tl.fromTo("#lyrics_part2-w-4-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 16.348);
+    tl.fromTo("#lyrics_part2-w-4-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 16.972);
+    tl.fromTo("#lyrics_part2-w-4-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 17.596);
+    tl.to("#lyrics_part2-inner-4", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 18.32);
+    tl.set("#lyrics_part2-inner-4", { opacity: 0 }, 18.5);
+
+    // VERSE 2: कभी रातों को पढ़ना है,
+    tl.fromTo("#lyrics_part2-inner-5", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 18.5);
+    tl.fromTo("#lyrics_part2-w-5-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 18.6);
+    tl.fromTo("#lyrics_part2-w-5-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 19.124);
+    tl.fromTo("#lyrics_part2-w-5-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 19.648);
+    tl.fromTo("#lyrics_part2-w-5-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 20.172);
+    tl.fromTo("#lyrics_part2-w-5-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 20.696);
+    tl.to("#lyrics_part2-inner-5", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 21.32);
+    tl.set("#lyrics_part2-inner-5", { opacity: 0 }, 21.5);
+
+    // VERSE 2: कल की अपनी खुशियों के लिए,
+    tl.fromTo("#lyrics_part2-inner-6", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 21.5);
+    tl.fromTo("#lyrics_part2-w-6-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 21.6);
+    tl.fromTo("#lyrics_part2-w-6-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 22.203);
+    tl.fromTo("#lyrics_part2-w-6-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 22.807);
+    tl.fromTo("#lyrics_part2-w-6-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 23.41);
+    tl.fromTo("#lyrics_part2-w-6-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 24.013);
+    tl.fromTo("#lyrics_part2-w-6-5", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 24.617);
+    tl.to("#lyrics_part2-inner-6", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 25.32);
+    tl.set("#lyrics_part2-inner-6", { opacity: 0 }, 25.5);
+
+    // VERSE 2: आज थोड़ा और लड़ना है।
+    tl.fromTo("#lyrics_part2-inner-7", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 25.5);
+    tl.fromTo("#lyrics_part2-w-7-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 25.6);
+    tl.fromTo("#lyrics_part2-w-7-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 26.224);
+    tl.fromTo("#lyrics_part2-w-7-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 26.848);
+    tl.fromTo("#lyrics_part2-w-7-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 27.472);
+    tl.fromTo("#lyrics_part2-w-7-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 28.096);
+    tl.to("#lyrics_part2-inner-7", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 28.82);
+    tl.set("#lyrics_part2-inner-7", { opacity: 0 }, 29.0);
+
+    // PRE-CHORUS: थक गया हूँ, रुका नहीं,
+    tl.fromTo("#lyrics_part2-inner-8", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 29.0);
+    tl.fromTo("#lyrics_part2-w-8-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 29.1);
+    tl.fromTo("#lyrics_part2-w-8-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 29.524);
+    tl.fromTo("#lyrics_part2-w-8-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 29.948);
+    tl.fromTo("#lyrics_part2-w-8-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 30.372);
+    tl.fromTo("#lyrics_part2-w-8-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 30.796);
+    tl.to("#lyrics_part2-inner-8", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 31.32);
+    tl.set("#lyrics_part2-inner-8", { opacity: 0 }, 31.5);
+
+    // PRE-CHORUS: टूटा हूँ, झुका नहीं,
+    tl.fromTo("#lyrics_part2-inner-9", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 31.5);
+    tl.fromTo("#lyrics_part2-w-9-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 31.6);
+    tl.fromTo("#lyrics_part2-w-9-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 32.13);
+    tl.fromTo("#lyrics_part2-w-9-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 32.66);
+    tl.fromTo("#lyrics_part2-w-9-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 33.19);
+    tl.to("#lyrics_part2-inner-9", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 33.82);
+    tl.set("#lyrics_part2-inner-9", { opacity: 0 }, 34.0);
+
+    // PRE-CHORUS: मंजिल अभी दूर सही,
+    tl.fromTo("#lyrics_part2-inner-10", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 34.0);
+    tl.fromTo("#lyrics_part2-w-10-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 34.1);
+    tl.fromTo("#lyrics_part2-w-10-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 34.63);
+    tl.fromTo("#lyrics_part2-w-10-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 35.16);
+    tl.fromTo("#lyrics_part2-w-10-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 35.69);
+    tl.to("#lyrics_part2-inner-10", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 36.32);
+    tl.set("#lyrics_part2-inner-10", { opacity: 0 }, 36.5);
+
+    // PRE-CHORUS: मैंने उम्मीद छोड़ी नहीं।
+    tl.fromTo("#lyrics_part2-inner-11", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 36.5);
+    tl.fromTo("#lyrics_part2-w-11-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 36.6);
+    tl.fromTo("#lyrics_part2-w-11-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 37.16);
+    tl.fromTo("#lyrics_part2-w-11-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 37.72);
+    tl.fromTo("#lyrics_part2-w-11-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 38.28);
+    tl.to("#lyrics_part2-inner-11", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 38.94);
+    tl.set("#lyrics_part2-inner-11", { opacity: 0 }, 39.12);
+
+    // CHORUS: अभी हारना नहीं है,
+    tl.fromTo("#lyrics_part2-inner-12", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 39.12);
+    tl.fromTo("#lyrics_part2-w-12-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 39.22);
+    tl.fromTo("#lyrics_part2-w-12-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 39.57);
+    tl.fromTo("#lyrics_part2-w-12-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 39.92);
+    tl.fromTo("#lyrics_part2-w-12-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 40.27);
+    tl.to("#lyrics_part2-inner-12", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 40.72);
+    tl.set("#lyrics_part2-inner-12", { opacity: 0 }, 40.9);
+
+    // CHORUS: अभी रुकना नहीं है,
+    tl.fromTo("#lyrics_part2-inner-13", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 40.9);
+    tl.fromTo("#lyrics_part2-w-13-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 41.0);
+    tl.fromTo("#lyrics_part2-w-13-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 41.415);
+    tl.fromTo("#lyrics_part2-w-13-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 41.83);
+    tl.fromTo("#lyrics_part2-w-13-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 42.245);
+    tl.to("#lyrics_part2-inner-13", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 42.76);
+    tl.set("#lyrics_part2-inner-13", { opacity: 0 }, 42.94);
+
+    // CHORUS: जो सपना देखा है दिल ने,
+    tl.fromTo("#lyrics_part2-inner-14", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 42.94);
+    tl.fromTo("#lyrics_part2-w-14-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 43.04);
+    tl.fromTo("#lyrics_part2-w-14-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 43.707);
+    tl.fromTo("#lyrics_part2-w-14-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 44.373);
+    tl.fromTo("#lyrics_part2-w-14-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 45.04);
+    tl.fromTo("#lyrics_part2-w-14-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 45.707);
+    tl.fromTo("#lyrics_part2-w-14-5", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 46.373);
+    tl.to("#lyrics_part2-inner-14", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 47.14);
+    tl.set("#lyrics_part2-inner-14", { opacity: 0 }, 47.32);
+
+    // CHORUS: उसे खोना नहीं है।
+    tl.fromTo("#lyrics_part2-inner-15", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 47.32);
+    tl.fromTo("#lyrics_part2-w-15-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 47.42);
+    tl.fromTo("#lyrics_part2-w-15-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 47.845);
+    tl.fromTo("#lyrics_part2-w-15-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 48.27);
+    tl.fromTo("#lyrics_part2-w-15-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 48.695);
+    tl.to("#lyrics_part2-inner-15", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 49.22);
+    tl.set("#lyrics_part2-inner-15", { opacity: 0 }, 49.4);
+
+    // INTERLUDE: ✦ GUITAR RIFF ✦
+    tl.fromTo("#lyrics_part2-inner-16", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 49.4);
+    tl.fromTo("#lyrics_part2-w-16-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 49.5);
+    tl.fromTo("#lyrics_part2-w-16-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 50.485);
+    tl.fromTo("#lyrics_part2-w-16-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 51.47);
+    tl.fromTo("#lyrics_part2-w-16-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 52.455);
+    tl.to("#lyrics_part2-inner-16", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 53.54);
+    tl.set("#lyrics_part2-inner-16", { opacity: 0 }, 53.72);
+
+    // CHORUS: अभी हारना नहीं है,
+    tl.fromTo("#lyrics_part2-inner-17", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 53.72);
+    tl.fromTo("#lyrics_part2-w-17-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 53.82);
+    tl.fromTo("#lyrics_part2-w-17-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 54.245);
+    tl.fromTo("#lyrics_part2-w-17-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 54.67);
+    tl.fromTo("#lyrics_part2-w-17-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 55.095);
+    tl.to("#lyrics_part2-inner-17", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 55.62);
+    tl.set("#lyrics_part2-inner-17", { opacity: 0 }, 55.8);
+
+    // CHORUS: अभी थकना नहीं है,
+    tl.fromTo("#lyrics_part2-inner-18", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 55.8);
+    tl.fromTo("#lyrics_part2-w-18-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 55.9);
+    tl.fromTo("#lyrics_part2-w-18-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 56.255);
+    tl.fromTo("#lyrics_part2-w-18-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 56.61);
+    tl.fromTo("#lyrics_part2-w-18-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 56.965);
+    tl.to("#lyrics_part2-inner-18", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 57.419999999999995);
+    tl.set("#lyrics_part2-inner-18", { opacity: 0 }, 57.6);
+
+    // CHORUS: चाहे वक्त लगे कितना,
+    tl.fromTo("#lyrics_part2-inner-19", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 57.6);
+    tl.fromTo("#lyrics_part2-w-19-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 57.7);
+    tl.fromTo("#lyrics_part2-w-19-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 58.335);
+    tl.fromTo("#lyrics_part2-w-19-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 58.97);
+    tl.fromTo("#lyrics_part2-w-19-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 59.605);
+    tl.to("#lyrics_part2-inner-19", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 60.34);
+    tl.set("#lyrics_part2-inner-19", { opacity: 0 }, 60.52);
+
+    // CHORUS: पीछे मुड़ना नहीं है।
+    tl.fromTo("#lyrics_part2-inner-20", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 60.52);
+    tl.fromTo("#lyrics_part2-w-20-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 60.62);
+    tl.fromTo("#lyrics_part2-w-20-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 61.77);
+    tl.fromTo("#lyrics_part2-w-20-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 62.92);
+    tl.fromTo("#lyrics_part2-w-20-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 64.07);
+    tl.to("#lyrics_part2-inner-20", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 65.32);
+    tl.set("#lyrics_part2-inner-20", { opacity: 0 }, 65.5);
+
+    // BRIDGE: ✦ BUILD-UP ✦
+    tl.fromTo("#lyrics_part2-inner-21", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 65.5);
+    tl.fromTo("#lyrics_part2-w-21-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 65.6);
+    tl.fromTo("#lyrics_part2-w-21-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 66.807);
+    tl.fromTo("#lyrics_part2-w-21-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 68.013);
+    tl.to("#lyrics_part2-inner-21", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 69.32);
+    tl.set("#lyrics_part2-inner-21", { opacity: 0 }, 69.5);
+
+    // BRIDGE: एक दिन वो सुबह भी आएगी,
+    tl.fromTo("#lyrics_part2-inner-22", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 69.5);
+    tl.fromTo("#lyrics_part2-w-22-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 69.6);
+    tl.fromTo("#lyrics_part2-w-22-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 70.203);
+    tl.fromTo("#lyrics_part2-w-22-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 70.807);
+    tl.fromTo("#lyrics_part2-w-22-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 71.41);
+    tl.fromTo("#lyrics_part2-w-22-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 72.013);
+    tl.fromTo("#lyrics_part2-w-22-5", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 72.617);
+    tl.to("#lyrics_part2-inner-22", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 73.32);
+    tl.set("#lyrics_part2-inner-22", { opacity: 0 }, 73.5);
+
+    // BRIDGE: मेहनत रंग ले आएगी,
+    tl.fromTo("#lyrics_part2-inner-23", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 73.5);
+    tl.fromTo("#lyrics_part2-w-23-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 73.6);
+    tl.fromTo("#lyrics_part2-w-23-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 74.505);
+    tl.fromTo("#lyrics_part2-w-23-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 75.41);
+    tl.fromTo("#lyrics_part2-w-23-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 76.315);
+    tl.to("#lyrics_part2-inner-23", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 77.32);
+    tl.set("#lyrics_part2-inner-23", { opacity: 0 }, 77.5);
+
+    // BRIDGE: जिन आँखों में चिंता है,
+    tl.fromTo("#lyrics_part2-inner-24", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 77.5);
+    tl.fromTo("#lyrics_part2-w-24-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 77.6);
+    tl.fromTo("#lyrics_part2-w-24-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 78.324);
+    tl.fromTo("#lyrics_part2-w-24-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 79.048);
+    tl.fromTo("#lyrics_part2-w-24-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 79.772);
+    tl.fromTo("#lyrics_part2-w-24-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 80.496);
+    tl.to("#lyrics_part2-inner-24", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 81.32);
+    tl.set("#lyrics_part2-inner-24", { opacity: 0 }, 81.5);
+
+    // BRIDGE: उनमें खुशी मुस्कुराएगी।
+    tl.fromTo("#lyrics_part2-inner-25", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 81.5);
+    tl.fromTo("#lyrics_part2-w-25-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 81.6);
+    tl.fromTo("#lyrics_part2-w-25-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 82.607);
+    tl.fromTo("#lyrics_part2-w-25-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 83.613);
+    tl.to("#lyrics_part2-inner-25", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 84.72);
+    tl.set("#lyrics_part2-inner-25", { opacity: 0 }, 84.9);
+
+    // FINAL CHORUS: अभी हारना नहीं है,
+    tl.fromTo("#lyrics_part2-inner-26", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 84.9);
+    tl.fromTo("#lyrics_part2-w-26-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 85.0);
+    tl.fromTo("#lyrics_part2-w-26-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 85.42);
+    tl.fromTo("#lyrics_part2-w-26-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 85.84);
+    tl.fromTo("#lyrics_part2-w-26-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 86.26);
+    tl.to("#lyrics_part2-inner-26", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 86.78);
+    tl.set("#lyrics_part2-inner-26", { opacity: 0 }, 86.96);
+
+    // FINAL CHORUS: अभी रुकना नहीं है,
+    tl.fromTo("#lyrics_part2-inner-27", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 86.96);
+    tl.fromTo("#lyrics_part2-w-27-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 87.06);
+    tl.fromTo("#lyrics_part2-w-27-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 87.35);
+    tl.fromTo("#lyrics_part2-w-27-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 87.64);
+    tl.fromTo("#lyrics_part2-w-27-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 87.93);
+    tl.to("#lyrics_part2-inner-27", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 88.32);
+    tl.set("#lyrics_part2-inner-27", { opacity: 0 }, 88.5);
+
+    // FINAL CHORUS: मुझे अपनी मंजिल तक,
+    tl.fromTo("#lyrics_part2-inner-28", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 88.5);
+    tl.fromTo("#lyrics_part2-w-28-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 88.6);
+    tl.fromTo("#lyrics_part2-w-28-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 89.385);
+    tl.fromTo("#lyrics_part2-w-28-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 90.17);
+    tl.fromTo("#lyrics_part2-w-28-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 90.955);
+    tl.to("#lyrics_part2-inner-28", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 91.83999999999999);
+    tl.set("#lyrics_part2-inner-28", { opacity: 0 }, 92.02);
+
+    // FINAL CHORUS: हर हाल में पहुँचना है।
+    tl.fromTo("#lyrics_part2-inner-29", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 92.02);
+    tl.fromTo("#lyrics_part2-w-29-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 92.12);
+    tl.fromTo("#lyrics_part2-w-29-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 93.576);
+    tl.fromTo("#lyrics_part2-w-29-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 95.032);
+    tl.fromTo("#lyrics_part2-w-29-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 96.488);
+    tl.fromTo("#lyrics_part2-w-29-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 97.944);
+    tl.to("#lyrics_part2-inner-29", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 99.49999999999999);
+    tl.set("#lyrics_part2-inner-29", { opacity: 0 }, 99.68);
+
+    // FINAL CHORUS: अभी हारना नहीं है...
+    tl.fromTo("#lyrics_part2-inner-30", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 99.68);
+    tl.fromTo("#lyrics_part2-w-30-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 99.78);
+    tl.fromTo("#lyrics_part2-w-30-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 100.58);
+    tl.fromTo("#lyrics_part2-w-30-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 101.38);
+    tl.fromTo("#lyrics_part2-w-30-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 102.18);
+    tl.to("#lyrics_part2-inner-30", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 103.08);
+    tl.set("#lyrics_part2-inner-30", { opacity: 0 }, 103.26);
+
+    // FINAL CHORUS: अभी हारना नहीं है...
+    tl.fromTo("#lyrics_part2-inner-31", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 103.26);
+    tl.fromTo("#lyrics_part2-w-31-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 103.36);
+    tl.fromTo("#lyrics_part2-w-31-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 104.45);
+    tl.fromTo("#lyrics_part2-w-31-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 105.54);
+    tl.fromTo("#lyrics_part2-w-31-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 106.63);
+    tl.to("#lyrics_part2-inner-31", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 107.82);
+    tl.set("#lyrics_part2-inner-31", { opacity: 0 }, 108.0);
+
+    // OUTRO: रातें थोड़ी लंबी हैं,
+    tl.fromTo("#lyrics_part2-inner-32", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 108.0);
+    tl.fromTo("#lyrics_part2-w-32-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 108.1);
+    tl.fromTo("#lyrics_part2-w-32-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 109.005);
+    tl.fromTo("#lyrics_part2-w-32-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 109.91);
+    tl.fromTo("#lyrics_part2-w-32-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 110.815);
+    tl.to("#lyrics_part2-inner-32", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 111.82);
+    tl.set("#lyrics_part2-inner-32", { opacity: 0 }, 112.0);
+
+    // OUTRO: सपने मगर बड़े हैं...
+    tl.fromTo("#lyrics_part2-inner-33", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 112.0);
+    tl.fromTo("#lyrics_part2-w-33-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 112.1);
+    tl.fromTo("#lyrics_part2-w-33-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 113.255);
+    tl.fromTo("#lyrics_part2-w-33-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 114.41);
+    tl.fromTo("#lyrics_part2-w-33-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 115.565);
+    tl.to("#lyrics_part2-inner-33", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 116.82);
+    tl.set("#lyrics_part2-inner-33", { opacity: 0 }, 117.0);
+
+    // OUTRO: ✦ GENTLE GUITAR FADE ✦
+    tl.fromTo("#lyrics_part2-inner-34", { opacity: 0, y: 35 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 117.0);
+    tl.fromTo("#lyrics_part2-w-34-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 117.1);
+    tl.fromTo("#lyrics_part2-w-34-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 118.464);
+    tl.fromTo("#lyrics_part2-w-34-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 119.828);
+    tl.fromTo("#lyrics_part2-w-34-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 121.192);
+    tl.fromTo("#lyrics_part2-w-34-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 35px #ffb142, 0 0 70px #ff9f1c, 0 0 100px #ff5252", scale: 1.14, duration: 0.15, ease: "power2.out" }, 122.556);
+    tl.to("#lyrics_part2-inner-34", { opacity: 0, y: -25, duration: 0.18, ease: "power2.in" }, 124.02);
+    tl.set("#lyrics_part2-inner-34", { opacity: 0 }, 124.2);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["lyrics_part2"] = tl;
+  </script>
+</template>
