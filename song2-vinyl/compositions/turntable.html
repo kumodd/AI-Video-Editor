@@ -1,0 +1,340 @@
+<template>
+  <style>
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 400;
+      src: url('assets/fonts/Poppins-Regular.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 700;
+      src: url('assets/fonts/Poppins-Bold.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 900;
+      src: url('assets/fonts/Poppins-Black.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Devanagari MT';
+      src: local('Devanagari MT');
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      background: radial-gradient(circle at 30% 50%, #221c17 0%, #14110e 55%, #080706 100%);
+      overflow: hidden;
+      font-family: 'Poppins', sans-serif;
+    }
+    .ambient-light {
+      position: absolute;
+      left: 28%;
+      top: 50%;
+      width: 900px;
+      height: 900px;
+      transform: translate(-50%, -50%);
+      background: radial-gradient(circle, rgba(230, 160, 70, 0.14) 0%, rgba(200, 120, 40, 0.05) 50%, transparent 75%);
+      filter: blur(50px);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .edge-vignette {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center, transparent 45%, rgba(0, 0, 0, 0.75) 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Album Sleeve */
+    .album-sleeve {
+      position: absolute;
+      left: 60px;
+      top: 190px;
+      width: 680px;
+      height: 680px;
+      background: linear-gradient(135deg, #1c1815 0%, #120f0d 100%);
+      border: 1px solid rgba(255, 230, 200, 0.08);
+      border-radius: 8px;
+      box-shadow: -15px 25px 60px rgba(0, 0, 0, 0.9), inset 0 0 100px rgba(0, 0, 0, 0.8);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 40px;
+      opacity: 0.85;
+      z-index: 2;
+    }
+    .sleeve-kicker {
+      font-size: 13px;
+      letter-spacing: 5px;
+      font-weight: 700;
+      color: #d8a25e;
+      text-transform: uppercase;
+    }
+    .sleeve-title {
+      font-size: 38px;
+      font-weight: 900;
+      color: #f7eedf;
+      text-shadow: 0 4px 15px rgba(0, 0, 0, 0.9);
+      line-height: 1.25;
+    }
+    .sleeve-footer {
+      font-size: 12px;
+      letter-spacing: 4px;
+      color: rgba(247, 238, 223, 0.45);
+      text-transform: uppercase;
+    }
+
+    /* Turntable Platter & Vinyl Disc */
+    .turntable-deck {
+      position: absolute;
+      left: 170px;
+      top: 170px;
+      width: 720px;
+      height: 720px;
+      border-radius: 50%;
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.95);
+      z-index: 3;
+    }
+    .vinyl-disc {
+      position: absolute;
+      inset: 0;
+      width: 720px;
+      height: 720px;
+      border-radius: 50%;
+      background:
+        repeating-radial-gradient(
+          circle at center,
+          #0e0d0c 0px,
+          #161413 1px,
+          #0e0d0c 2px,
+          #0a0908 3px
+        );
+      box-shadow:
+        inset 0 0 100px rgba(0, 0, 0, 0.9),
+        0 20px 60px rgba(0, 0, 0, 0.9),
+        0 0 0 1px rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Vinyl Conic Reflection Sheen */
+    .vinyl-sheen {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: conic-gradient(
+        from 45deg at 50% 50%,
+        rgba(255, 255, 255, 0.05) 0deg,
+        rgba(255, 255, 255, 0) 35deg,
+        rgba(255, 255, 255, 0.08) 90deg,
+        rgba(255, 255, 255, 0) 130deg,
+        rgba(255, 255, 255, 0.05) 180deg,
+        rgba(255, 255, 255, 0) 215deg,
+        rgba(255, 255, 255, 0.08) 270deg,
+        rgba(255, 255, 255, 0) 310deg,
+        rgba(255, 255, 255, 0.05) 360deg
+      );
+      pointer-events: none;
+    }
+
+    /* Spindle Paper Label */
+    .vinyl-label {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 40% 40%, #e2b372 0%, #bd8642 70%, #996429 100%);
+      border: 3px solid #6b441a;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #261608;
+      position: relative;
+    }
+    .label-header {
+      font-size: 10px;
+      letter-spacing: 3px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #4a2d10;
+      margin-bottom: 6px;
+    }
+    .label-track {
+      font-size: 20px;
+      font-weight: 900;
+      color: #1f1105;
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+    .label-sub {
+      font-size: 9px;
+      letter-spacing: 2px;
+      font-weight: 700;
+      color: #4a2d10;
+      text-transform: uppercase;
+    }
+    .spindle-hole {
+      position: absolute;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #080706;
+      border: 3px solid #d4af37;
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.9);
+    }
+
+    /* Minimalist Tonearm */
+    .tonearm-assembly {
+      position: absolute;
+      left: 770px;
+      top: 140px;
+      width: 170px;
+      height: 480px;
+      pointer-events: none;
+      z-index: 4;
+    }
+    .tonearm-base {
+      position: absolute;
+      right: 20px;
+      top: 10px;
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #555 0%, #222 75%, #111 100%);
+      border: 2px solid #888;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+    }
+    .tonearm-wand {
+      position: absolute;
+      right: 48px;
+      top: 45px;
+      width: 8px;
+      height: 380px;
+      background: linear-gradient(90deg, #aaa 0%, #eee 50%, #888 100%);
+      border-radius: 4px;
+      transform-origin: top center;
+      transform: rotate(26deg);
+      box-shadow: 10px 15px 30px rgba(0, 0, 0, 0.85);
+    }
+    .tonearm-cartridge {
+      position: absolute;
+      bottom: -15px;
+      left: -8px;
+      width: 24px;
+      height: 42px;
+      background: #c89656;
+      border-radius: 2px 2px 5px 5px;
+      border: 1px solid #754f24;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Right Header Details */
+    .edition-header {
+      position: absolute;
+      left: 1020px;
+      top: 140px;
+      width: 780px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 5;
+    }
+    .meta-tagline {
+      font-size: 13px;
+      letter-spacing: 5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #d8a25e;
+    }
+    .main-artist-title {
+      font-size: 42px;
+      font-weight: 800;
+      color: #f7eedf;
+      letter-spacing: 1px;
+    }
+    .hairline-rule {
+      width: 100%;
+      height: 1px;
+      background: rgba(216, 162, 94, 0.25);
+      margin-top: 6px;
+    }
+  </style>
+  <div id="root" data-composition-id="turntable" data-width="1920" data-height="1080">
+    <div class="ambient-light"></div>
+    <div class="edge-vignette" data-layout-allow-occlusion></div>
+
+    <!-- Album Jacket Sleeve -->
+    <div class="album-sleeve" data-layout-ignore>
+      <div class="sleeve-kicker">✦ Limited Edition Vinyl ✦</div>
+      <div class="sleeve-title">अभी हारना<br>नहीं है</div>
+      <div class="sleeve-footer">STEREO • 48 KHZ • UNPLUGGED</div>
+    </div>
+
+    <!-- Spinning Turntable Record -->
+    <div class="turntable-deck">
+      <div id="vinyl-disc" class="vinyl-disc">
+        <div class="vinyl-sheen"></div>
+        <div class="vinyl-label" data-layout-ignore>
+          <div class="label-header">SIDE A • 33⅓ RPM</div>
+          <div class="label-track">अभी हारना नहीं है</div>
+          <div class="label-sub">ACOUSTIC GUITAR & VOCALS</div>
+          <div class="spindle-hole"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tonearm Assembly -->
+    <div class="tonearm-assembly" data-layout-ignore>
+      <div class="tonearm-base"></div>
+      <div id="tonearm-wand" class="tonearm-wand">
+        <div class="tonearm-cartridge"></div>
+      </div>
+    </div>
+
+    <!-- Right Header Lockup -->
+    <div class="edition-header">
+      <div class="meta-tagline" data-layout-ignore>✦ Acoustic Vinyl Edition • 33⅓ RPM ✦</div>
+      <h2 class="main-artist-title">अभी हारना नहीं है</h2>
+      <div class="hairline-rule"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // 33 1/3 RPM = 33.3333 revolutions per minute = 0.5555 rev/sec = 200 deg/sec
+    const totalRotation = 232.2 * (33.33333 / 60) * 360;
+    tl.to("#vinyl-disc", {
+      rotation: totalRotation,
+      duration: 232.2,
+      ease: "none"
+    }, 0);
+
+    const tracker = { t: 0 };
+    tl.to(tracker, {
+      t: 232.2,
+      duration: 232.2,
+      ease: "none",
+      onUpdate: () => {
+        const frames = window.__AUDIO_FRAMES || (window.parent && window.parent.__AUDIO_FRAMES) || null;
+        if (!frames) return;
+        const idx = Math.min(Math.floor(tracker.t * 30), frames.length - 1);
+        const f = frames[idx];
+        const rms = f ? f.rms : 0.05;
+        const wand = document.getElementById("tonearm-wand");
+        if (wand) {
+          const rot = 26 + rms * 0.45;
+          wand.style.transform = "rotate(" + rot + "deg)";
+        }
+      }
+    }, 0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["turntable"] = tl;
+  </script>
+</template>

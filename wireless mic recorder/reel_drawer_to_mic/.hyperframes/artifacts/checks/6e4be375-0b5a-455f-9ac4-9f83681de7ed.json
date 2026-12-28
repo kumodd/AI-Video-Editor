@@ -1,0 +1,548 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 14,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s1-phone-hero\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s1-phone-hero",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-drawer.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.14s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "4 tl.fromTo() calls target \"#s1-zz\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s1-zz",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-drawer.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.25s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s1-burst\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s1-burst",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-drawer.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 2.96s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#s5-cursor\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s5-cursor",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-endcard.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 1.95s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#s2-cam-rig\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s2-cam-rig",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-morph.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.42s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "4 tl.fromTo() calls target \"#s2-rec-dot\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s2-rec-dot",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-morph.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 2.2s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s2-link-line\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s2-link-line",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-morph.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 5.96s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s3-tab-open\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s3-tab-open",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-steps.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.22s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s3-left-phone\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s3-left-phone",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-steps.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.14s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s3-right-phone\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s3-right-phone",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-steps.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.18s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s3-tap-l\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s3-tap-l",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-steps.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.45s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s3-tap-r\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s3-tap-r",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-steps.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.49s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s3-tab-pair\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s3-tab-pair",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-steps.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.96s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s3-rec-btn\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s3-rec-btn",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_drawer_to_mic/compositions/scene-steps.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 2.11s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      }
+    ],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#s1-title-1",
+        "dataAttributes": {
+          "data-beat": "hook"
+        },
+        "sourceFile": "compositions/scene-drawer.html",
+        "bbox": {
+          "x": 202.2,
+          "y": 227.48,
+          "width": 652.6,
+          "height": 83
+        },
+        "time": 1.294,
+        "rect": {
+          "left": 202.2,
+          "top": 227.48,
+          "right": 854.8,
+          "bottom": 310.48,
+          "width": 652.6,
+          "height": 83
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "SPARE PHONE?",
+        "message": "<div> \"SPARE PHONE?\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.294,
+        "lastSeen": 1.294,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.294
+        ]
+      },
+      {
+        "selector": "#captions",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-track-index": "2",
+          "data-track-kind": "captions",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-hf-authored-duration": "23.3"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 256.59,
+          "y": 1235.09,
+          "width": 566.8,
+          "height": 55
+        },
+        "time": 1.294,
+        "rect": {
+          "left": 256.59,
+          "top": 1235.09,
+          "right": 823.39,
+          "bottom": 1290.09,
+          "width": 566.8,
+          "height": 55
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Have an old Android phone",
+        "message": "<div> \"Have an old Android phone\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.294,
+        "lastSeen": 19.417,
+        "occurrences": 8,
+        "heldMs": 0,
+        "times": [
+          1.294,
+          3.883,
+          6.472,
+          9.061,
+          11.65,
+          14.239,
+          16.828,
+          19.417
+        ]
+      },
+      {
+        "selector": "#s1-title-2",
+        "dataAttributes": {
+          "data-beat": "wake"
+        },
+        "sourceFile": "compositions/scene-drawer.html",
+        "bbox": {
+          "x": 102.08,
+          "y": 231.64,
+          "width": 852.83,
+          "height": 74
+        },
+        "time": 3.883,
+        "rect": {
+          "left": 102.08,
+          "top": 231.64,
+          "right": 954.91,
+          "bottom": 305.64,
+          "width": 852.83,
+          "height": 74
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "GIVE IT ANOTHER JOB",
+        "message": "<div> \"GIVE IT ANOTHER JOB\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.883,
+        "lastSeen": 3.883,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.883
+        ]
+      },
+      {
+        "selector": "#s2-title",
+        "dataAttributes": {
+          "data-beat": "two-phones"
+        },
+        "sourceFile": "compositions/scene-morph.html",
+        "bbox": {
+          "x": 66.47,
+          "y": 225.69,
+          "width": 947.05,
+          "height": 72
+        },
+        "time": 6.472,
+        "rect": {
+          "left": 66.47,
+          "top": 225.69,
+          "right": 1013.52,
+          "bottom": 297.69,
+          "width": 947.05,
+          "height": 72
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "TWO PHONES. ONE SETUP.",
+        "message": "<div> \"TWO PHONES. ONE SETUP.\" is outside the safe area: TikTok (left and top and right edges), Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.472,
+        "lastSeen": 11.65,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          6.472,
+          9.061,
+          11.65
+        ]
+      },
+      {
+        "selector": "#s4-title",
+        "dataAttributes": {
+          "data-beat": "payoff"
+        },
+        "sourceFile": "compositions/scene-payoff.html",
+        "bbox": {
+          "x": 171.86,
+          "y": 282,
+          "width": 736.28,
+          "height": 138.11
+        },
+        "time": 16.828,
+        "rect": {
+          "left": 171.86,
+          "top": 282,
+          "right": 908.14,
+          "bottom": 420.11,
+          "width": 736.28,
+          "height": 138.11
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "TWO PHONES. ONE SETUP. SIMPLER",
+        "message": "<div> \"TWO PHONES. ONE SETUP. SIMPLER\" is outside the safe area: YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.828,
+        "lastSeen": 16.828,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.828
+        ]
+      },
+      {
+        "selector": "#s5-cta-text",
+        "dataAttributes": {
+          "data-var-text": "cta-text"
+        },
+        "sourceFile": "compositions/scene-endcard.html",
+        "bbox": {
+          "x": 186.67,
+          "y": 861.59,
+          "width": 706.66,
+          "height": 88.19
+        },
+        "time": 22.006,
+        "rect": {
+          "left": 186.67,
+          "top": 861.59,
+          "right": 893.33,
+          "bottom": 949.78,
+          "width": 706.66,
+          "height": 88.19
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Search \"Wireless Mic Recorder\" on Google Play",
+        "message": "<div> \"Search \"Wireless Mic Recorder\" on Google Play\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.006,
+        "lastSeen": 22.006,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.006
+        ]
+      }
+    ],
+    "duration": 23.3,
+    "samples": [
+      1.294,
+      3.883,
+      6.472,
+      9.061,
+      11.65,
+      14.239,
+      16.828,
+      19.417,
+      22.006
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 6,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.294,
+      6.472,
+      11.65,
+      16.828,
+      22.006
+    ],
+    "checked": 30,
+    "passed": 30
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 187
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
