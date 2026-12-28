@@ -1,0 +1,190 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F1F5F9);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    .s3-headline {
+      position: absolute;
+      left: 60px;
+      right: 60px;
+      top: 198px;
+      text-align: center;
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 62px;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--color-ink, #0F172A);
+      text-transform: uppercase;
+      z-index: 3;
+    }
+    .s3-hl {
+      display: inline-block;
+      background: var(--color-link, #14B8A6);
+      color: #0F172A;
+      padding: 4px 18px 8px 18px;
+      border: 5px solid #0F172A;
+      border-radius: 14px;
+      box-shadow: 7px 7px 0 #0F172A;
+      margin-top: 8px;
+    }
+    #s3-svg {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      z-index: 2;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-placement" data-width="1080" data-height="1920">
+    <div id="s3-title" class="s3-headline">
+      MIC CLOSER.<br><span class="s3-hl">BETTER SETUP.</span>
+    </div>
+
+    <svg id="s3-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+      <!-- Same Room Schematic Panel Card (Direct Before/After of Scene 1!) -->
+      <rect x="86" y="424" width="920" height="630" rx="30" fill="#CBD5E1" />
+      <rect x="74" y="412" width="920" height="630" rx="30" fill="#ECFDF5" stroke="#0F172A" stroke-width="6" />
+
+      <!-- Strong Input Level Meter (top-left, clear of Phone 1 & Phone 2 labels!) -->
+      <g transform="translate(114, 444)">
+        <rect x="8" y="8" width="256" height="84" rx="16" fill="#0F172A" />
+        <rect x="0" y="0" width="256" height="84" rx="16" fill="#FFFFFF" stroke="#0F172A" stroke-width="5" />
+        <text x="20" y="34" font-family="JetBrains Mono, monospace" font-weight="700" font-size="22" fill="#0F172A">INPUT</text>
+        <text id="s3-meter-low" x="236" y="34" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="22" fill="#DC2626">LOW</text>
+        <text id="s3-meter-strong" x="236" y="34" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="22" fill="#0D9488" opacity="0">STRONG</text>
+        <rect x="20" y="48" width="216" height="20" rx="10" fill="#E2E8F0" stroke="#0F172A" stroke-width="3" />
+        <rect id="s3-meter-fill" x="23" y="51" width="174" height="14" rx="7" fill="#14B8A6" />
+      </g>
+
+      <!-- Architectural Floor Line (exact same y=882 as Scene 1!) -->
+      <line x1="118" y1="882" x2="950" y2="882" stroke="#0F172A" stroke-width="7" stroke-linecap="round" />
+      <g stroke="#94A3B8" stroke-width="4" stroke-linecap="round">
+        <line x1="210" y1="882" x2="210" y2="900" />
+        <line x1="362" y1="882" x2="362" y2="900" />
+        <line x1="585" y1="882" x2="585" y2="896" />
+        <line x1="835" y1="882" x2="835" y2="900" />
+      </g>
+
+      <!-- Creator Figure (Left, exact match to Scene 1) -->
+      <g transform="translate(210, 740)">
+        <ellipse cx="0" cy="142" rx="54" ry="11" fill="#A7F3D0" />
+        <rect x="-32" y="28" width="24" height="114" rx="12" fill="#0F172A" />
+        <rect x="8" y="28" width="24" height="114" rx="12" fill="#334155" />
+        <rect x="-46" y="-88" width="92" height="132" rx="34" fill="#F97316" stroke="#0F172A" stroke-width="6" />
+        <circle cx="0" cy="-148" r="46" fill="#FDE68A" stroke="#0F172A" stroke-width="6" />
+        <circle cx="18" cy="-156" r="6" fill="#0F172A" />
+        <path d="M22,-130 Q36,-130 34,-118 Q24,-112 20,-122 Z" fill="#0F172A" />
+        <path d="M-46,-152 A46,46 0 0,1 38,-178 Q12,-162 -46,-152 Z" fill="#0F172A" />
+      </g>
+
+      <!-- Strong Close-Range Waves hitting Phone 2 -->
+      <g transform="translate(268, 608)">
+        <g id="s3-near-waves" opacity="0">
+          <path d="M0,-28 A34,34 0 0,1 0,28" fill="none" stroke="#F97316" stroke-width="11" stroke-linecap="round" />
+          <path d="M30,-44 A52,52 0 0,1 30,44" fill="none" stroke="#14B8A6" stroke-width="9" stroke-linecap="round" />
+        </g>
+      </g>
+
+      <!-- PHONE 2 MIC on Desk Stand Close to Speaker (x=368, drops in!) -->
+      <g transform="translate(368, 704)">
+        <g id="s3-mic-drop" opacity="0">
+          <!-- Compact stand grounded at y=178 local -> 882 global -->
+          <rect x="-12" y="106" width="24" height="72" fill="#0F172A" />
+          <rect x="-46" y="164" width="92" height="16" rx="8" fill="#0F172A" />
+          <!-- Phone 2 Orange Frame with Forest-Green Mic Screen -->
+          <rect x="-42" y="-110" width="92" height="220" rx="20" fill="#0F172A" />
+          <rect x="-48" y="-118" width="92" height="220" rx="20" fill="#F97316" stroke="#0F172A" stroke-width="6" />
+          <rect x="-34" y="-98" width="64" height="180" rx="12" fill="#243E26" stroke="#0F172A" stroke-width="4" />
+          <!-- Mic icon inside screen -->
+          <g transform="translate(-2, -16)">
+            <rect x="-14" y="-32" width="28" height="44" rx="14" fill="#F4F3EA" />
+            <circle cx="12" cy="-22" r="7" fill="#EF4444" stroke="#243E26" stroke-width="3" />
+            <path d="M-22,-2 A22,22 0 0,0 22,-2" fill="none" stroke="#F4F3EA" stroke-width="5.5" stroke-linecap="round" />
+            <line x1="0" y1="20" x2="0" y2="34" stroke="#F4F3EA" stroke-width="5.5" stroke-linecap="round" />
+          </g>
+          <text x="-2" y="64" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="20" fill="#2DD4BF">MIC</text>
+          <!-- Top label badge (clean gap below top-left INPUT card) -->
+          <rect x="-78" y="-158" width="156" height="38" rx="12" fill="#F97316" stroke="#0F172A" stroke-width="4" />
+          <text x="0" y="-131" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="25" fill="#0F172A">PHONE 2</text>
+        </g>
+      </g>
+
+      <!-- Overhead Wireless Link Arc from Phone 2 → Phone 1 (clean air above both badges!) -->
+      <g id="s3-link-wrap" opacity="0">
+        <path id="s3-arc" d="M422,630 Q606,540 788,630" fill="none" stroke="#14B8A6" stroke-width="11" stroke-dasharray="18 14" stroke-linecap="round" />
+        <!-- Arrowhead landing at Phone 1 -->
+        <polygon points="776,608 800,636 762,636" fill="#0F172A" />
+        <!-- WIRELESS Badge centered cleanly above arc crest -->
+        <rect x="498" y="498" width="214" height="46" rx="14" fill="#14B8A6" stroke="#0F172A" stroke-width="5" />
+        <text x="605" y="530" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="24" fill="#0F172A">WIRELESS</text>
+      </g>
+
+      <!-- PHONE 1 CAMERA on Tripod (Right, matches Scene 1!) -->
+      <g transform="translate(835, 650)">
+        <g id="s3-tripod">
+          <line x1="-10" y1="74" x2="-78" y2="230" stroke="#0F172A" stroke-width="15" stroke-linecap="round" />
+          <line x1="10" y1="74" x2="78" y2="230" stroke="#0F172A" stroke-width="15" stroke-linecap="round" />
+          <line x1="0" y1="74" x2="0" y2="226" stroke="#334155" stroke-width="12" stroke-linecap="round" />
+          <rect x="-24" y="54" width="48" height="28" rx="7" fill="#0F172A" />
+          <rect x="-22" y="-92" width="54" height="156" rx="16" fill="#2563EB" stroke="#0F172A" stroke-width="6" />
+          <rect x="-36" y="-44" width="18" height="44" rx="6" fill="#1E3A8A" stroke="#0F172A" stroke-width="4" />
+          <circle id="s3-rec-led" cx="6" cy="-60" r="7" fill="#EF4444" />
+        </g>
+        <!-- Label under/above camera -->
+        <g transform="translate(0, -138)">
+          <rect x="-82" y="-22" width="164" height="42" rx="12" fill="#2563EB" stroke="#0F172A" stroke-width="4" />
+          <text x="0" y="8" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">PHONE 1</text>
+        </g>
+      </g>
+
+      <!-- Compact 0.3 m Dimension Bracket (Direct Before/After payoff!) -->
+      <g transform="translate(210, 962)">
+        <g id="s3-short-ruler" opacity="0">
+          <line x1="0" y1="0" x2="158" y2="0" stroke="#0D9488" stroke-width="8" stroke-linecap="round" />
+          <line x1="0" y1="-20" x2="0" y2="20" stroke="#0F172A" stroke-width="7" stroke-linecap="round" />
+          <line x1="158" y1="-20" x2="158" y2="20" stroke="#0F172A" stroke-width="7" stroke-linecap="round" />
+          <rect x="14" y="-28" width="130" height="56" rx="14" fill="#14B8A6" stroke="#0F172A" stroke-width="5" />
+          <text x="79" y="11" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#0F172A">0.3 m</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Title, person, tripod visible immediately at cut (zero blank seam frame!)
+      tl.fromTo("#s3-title", { y: -12, opacity: 1 }, { y: 0, opacity: 1, duration: 0.22, ease: "power4.out" }, 0.0);
+      // Tripod camera punches softly on "keep one phone on your tripod" (~3.36s local)
+      tl.fromTo("#s3-tripod", { scale: 1, svgOrigin: "0 0" }, { scale: 1.07, svgOrigin: "0 0", duration: 0.20, ease: "power3.out" }, 3.24);
+      tl.fromTo("#s3-tripod", { scale: 1.07, svgOrigin: "0 0" }, { scale: 1, svgOrigin: "0 0", duration: 0.26, ease: "power2.out", immediateRender: false }, 3.44);
+
+      // Meter starts low until Phone 2 drops in!
+      tl.fromTo("#s3-meter-fill", { scaleX: 0.22, svgOrigin: "23 58" }, { scaleX: 0.22, svgOrigin: "23 58", duration: 0.2 }, 0.0);
+
+      // Phone 2 drops right next to speaker on "and place a second compatible Android phone" (~4.04s local)
+      tl.fromTo("#s3-mic-drop", { y: -110, opacity: 0 }, { y: 0, opacity: 1, duration: 0.44, ease: "back.out(1.45)" }, 3.92);
+      tl.fromTo("#s3-short-ruler", { scaleX: 0.2, opacity: 0, svgOrigin: "0 0" }, { scaleX: 1, opacity: 1, svgOrigin: "0 0", duration: 0.34, ease: "expo.out" }, 4.22);
+
+      // Strong close-range sound arcs hit Phone 2 + meter jumps to STRONG!
+      tl.fromTo("#s3-near-waves", { opacity: 0, scale: 0.7, svgOrigin: "0 0" }, { opacity: 1, scale: 1, svgOrigin: "0 0", duration: 0.28, ease: "back.out(1.5)" }, 4.30);
+      tl.fromTo("#s3-meter-fill", { scaleX: 0.22, svgOrigin: "23 58" }, { scaleX: 1.0, svgOrigin: "23 58", duration: 0.42, ease: "expo.out", immediateRender: false }, 4.32);
+      tl.fromTo("#s3-meter-low", { opacity: 1 }, { opacity: 0, duration: 0.12 }, 4.32);
+      tl.fromTo("#s3-meter-strong", { opacity: 0 }, { opacity: 1, duration: 0.14 }, 4.36);
+
+      // Wireless dashed arc sweeps across room to tripod Phone 1 (~5.50s local)
+      tl.fromTo("#s3-link-wrap", { opacity: 0 }, { opacity: 1, duration: 0.16 }, 5.42);
+      tl.fromTo("#s3-arc", { strokeDashoffset: 360 }, { strokeDashoffset: 0, duration: 0.65, ease: "power3.out" }, 5.42);
+      tl.fromTo("#s3-arc", { strokeDashoffset: 0 }, { strokeDashoffset: -96, duration: 0.85, ease: "none", immediateRender: false }, 6.07);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-placement"] = tl;
+    })();
+  </script>
+</template>

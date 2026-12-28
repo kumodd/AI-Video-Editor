@@ -1,0 +1,179 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F1F5F9);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    .s1-headline {
+      position: absolute;
+      left: 60px;
+      right: 60px;
+      top: 198px;
+      text-align: center;
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 62px;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--color-ink, #0F172A);
+      text-transform: uppercase;
+      z-index: 3;
+    }
+    .s1-hl {
+      display: inline-block;
+      background: var(--color-mic, #F97316);
+      color: #0F172A;
+      padding: 4px 18px 8px 18px;
+      border: 5px solid #0F172A;
+      border-radius: 14px;
+      box-shadow: 7px 7px 0 #0F172A;
+      margin-top: 8px;
+    }
+    #s1-svg {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      z-index: 2;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-distance" data-width="1080" data-height="1920">
+    <div id="s1-title" class="s1-headline">
+      PHONE FAR.<br><span class="s1-hl">VOICE QUIET.</span>
+    </div>
+
+    <svg id="s1-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+      <!-- Subtle flat blueprint drafting cross-ticks (y=400..1080) -->
+      <g stroke="#CBD5E1" stroke-width="3.5" stroke-linecap="round">
+        <path d="M120,440 h20 M130,430 v20" />
+        <path d="M530,440 h20 M540,430 v20" />
+        <path d="M940,440 h20 M950,430 v20" />
+        <path d="M120,660 h20 M130,650 v20" />
+        <path d="M530,660 h20 M540,650 v20" />
+        <path d="M940,660 h20 M950,650 v20" />
+      </g>
+
+      <!-- Architectural Schematic Panel Framing Card -->
+      <rect x="86" y="424" width="920" height="630" rx="30" fill="#CBD5E1" />
+      <rect x="74" y="412" width="920" height="630" rx="30" fill="#FFFFFF" stroke="#0F172A" stroke-width="6" />
+
+      <!-- Input Level Readout Card (top-left inside schematic, clear of tripod CAMERA badge!) -->
+      <g transform="translate(114, 444)">
+        <rect x="8" y="8" width="256" height="84" rx="16" fill="#0F172A" />
+        <rect x="0" y="0" width="256" height="84" rx="16" fill="#FEF2F2" stroke="#0F172A" stroke-width="5" />
+        <text x="20" y="34" font-family="JetBrains Mono, monospace" font-weight="700" font-size="22" fill="#0F172A">INPUT</text>
+        <text x="236" y="34" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="22" fill="#DC2626">LOW</text>
+        <!-- Weak Meter Bar -->
+        <rect x="20" y="48" width="216" height="20" rx="10" fill="#E2E8F0" stroke="#0F172A" stroke-width="3" />
+        <rect id="s1-meter-fill" x="23" y="51" width="40" height="14" rx="7" fill="#EF4444" />
+      </g>
+
+      <!-- Ground / Room Floor Line with ruler tick marks -->
+      <line x1="118" y1="882" x2="950" y2="882" stroke="#0F172A" stroke-width="7" stroke-linecap="round" />
+      <g stroke="#94A3B8" stroke-width="4" stroke-linecap="round">
+        <line x1="210" y1="882" x2="210" y2="900" />
+        <line x1="335" y1="882" x2="335" y2="896" />
+        <line x1="460" y1="882" x2="460" y2="900" />
+        <line x1="585" y1="882" x2="585" y2="896" />
+        <line x1="710" y1="882" x2="710" y2="900" />
+        <line x1="835" y1="882" x2="835" y2="900" />
+      </g>
+
+      <!-- Flat Geometric Creator Figure (Left, facing right) -->
+      <g transform="translate(210, 740)">
+        <g id="s1-person">
+          <!-- Shadow base -->
+          <ellipse cx="0" cy="142" rx="54" ry="11" fill="#CBD5E1" />
+          <!-- Legs -->
+          <rect x="-32" y="28" width="24" height="114" rx="12" fill="#0F172A" />
+          <rect x="8" y="28" width="24" height="114" rx="12" fill="#334155" />
+          <!-- Torso -->
+          <rect x="-46" y="-88" width="92" height="132" rx="34" fill="#F97316" stroke="#0F172A" stroke-width="6" />
+          <!-- Head -->
+          <circle cx="0" cy="-148" r="46" fill="#FDE68A" stroke="#0F172A" stroke-width="6" />
+          <!-- Eye & open speaking mouth -->
+          <circle cx="18" cy="-156" r="6" fill="#0F172A" />
+          <path d="M22,-130 Q36,-130 34,-118 Q24,-112 20,-122 Z" fill="#0F172A" />
+          <!-- Hair cap -->
+          <path d="M-46,-152 A46,46 0 0,1 38,-178 Q12,-162 -46,-152 Z" fill="#0F172A" />
+        </g>
+      </g>
+
+      <!-- Fading Sound Wave Arcs traveling left → right -->
+      <g transform="translate(274, 608)">
+        <path id="s1-w1" d="M0,-36 A46,46 0 0,1 0,36" fill="none" stroke="#F97316" stroke-width="11" stroke-linecap="round" />
+        <path id="s1-w2" d="M52,-60 A78,78 0 0,1 52,60" fill="none" stroke="#FB923C" stroke-width="8" stroke-linecap="round" opacity="0.85" />
+        <path id="s1-w3" d="M114,-74 A104,104 0 0,1 114,74" fill="none" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 14" opacity="0.65" />
+        <path id="s1-w4" d="M188,-54 A120,120 0 0,1 188,54" fill="none" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 18" opacity="0.55" />
+        <!-- Weak dots barely reaching camera -->
+        <g id="s1-dots" opacity="0.7">
+          <circle cx="290" cy="-12" r="5" fill="#CBD5E1" />
+          <circle cx="342" cy="8" r="4" fill="#CBD5E1" />
+          <circle cx="394" cy="-6" r="3.5" fill="#CBD5E1" />
+          <circle cx="444" cy="4" r="3" fill="#CBD5E1" />
+        </g>
+      </g>
+
+      <!-- Tripod + Phone 1 Camera (Right) -->
+      <g transform="translate(835, 650)">
+        <g id="s1-tripod">
+          <!-- Tall tripod legs grounded cleanly on floor line (y=232 local -> 882 global) -->
+          <line x1="-10" y1="74" x2="-78" y2="230" stroke="#0F172A" stroke-width="15" stroke-linecap="round" />
+          <line x1="10" y1="74" x2="78" y2="230" stroke="#0F172A" stroke-width="15" stroke-linecap="round" />
+          <line x1="0" y1="74" x2="0" y2="226" stroke="#334155" stroke-width="12" stroke-linecap="round" />
+          <rect x="-24" y="54" width="48" height="28" rx="7" fill="#0F172A" />
+          <!-- Phone 1 side-profile body facing speaker -->
+          <rect x="-22" y="-92" width="54" height="156" rx="16" fill="#2563EB" stroke="#0F172A" stroke-width="6" />
+          <!-- Cobalt camera lens pointing left -->
+          <rect x="-36" y="-44" width="18" height="44" rx="6" fill="#1E3A8A" stroke="#0F172A" stroke-width="4" />
+          <circle cx="6" cy="-60" r="7" fill="#EF4444" />
+        </g>
+        <!-- Label under camera -->
+        <g transform="translate(0, -138)">
+          <rect x="-78" y="-22" width="156" height="42" rx="12" fill="#2563EB" stroke="#0F172A" stroke-width="4" />
+          <text x="0" y="8" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">CAMERA</text>
+        </g>
+      </g>
+
+      <!-- Dimension Ruler Beneath Floor (3.0 m gap!) -->
+      <g transform="translate(210, 962)">
+        <line id="s1-ruler" x1="0" y1="0" x2="625" y2="0" stroke="#F97316" stroke-width="7" stroke-linecap="round" stroke-dasharray="625" stroke-dashoffset="0" />
+        <line x1="0" y1="-20" x2="0" y2="20" stroke="#0F172A" stroke-width="7" stroke-linecap="round" />
+        <line x1="625" y1="-20" x2="625" y2="20" stroke="#0F172A" stroke-width="7" stroke-linecap="round" />
+        <rect x="232" y="-28" width="162" height="56" rx="14" fill="#F97316" stroke="#0F172A" stroke-width="5" />
+        <text x="313" y="11" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="#0F172A">3.0 m</text>
+      </g>
+    </svg>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Frame 0 is fully legible thumbnail! Crisp subtle arrival motion on waves & ruler
+      tl.fromTo("#s1-title", { y: -12, opacity: 1 }, { y: 0, opacity: 1, duration: 0.24, ease: "power4.out" }, 0.0);
+      tl.fromTo("#s1-ruler", { strokeDashoffset: 560 }, { strokeDashoffset: 0, duration: 0.65, ease: "expo.out" }, 0.12);
+
+      // Finite repeating sound wave pulse fading away toward camera
+      const pulses = [0.25, 1.35, 2.45];
+      pulses.forEach((t, i) => {
+        const init = i === 0;
+        tl.fromTo("#s1-w1", { opacity: 1, x: 0 }, { opacity: 0.45, x: 10, duration: 0.55, ease: "power1.out", immediateRender: init }, t);
+        tl.fromTo("#s1-w2", { opacity: 0.9, x: 0 }, { opacity: 0.25, x: 18, duration: 0.60, ease: "power1.out", immediateRender: init }, t + 0.14);
+        tl.fromTo("#s1-w3", { opacity: 0.65, x: 0 }, { opacity: 0.15, x: 24, duration: 0.62, ease: "power1.out", immediateRender: init }, t + 0.28);
+        tl.fromTo("#s1-w4", { opacity: 0.5, x: 0 }, { opacity: 0.10, x: 26, duration: 0.62, ease: "power1.out", immediateRender: init }, t + 0.42);
+      });
+
+      // Tiny weak meter flicker on "makes your voice harder to hear" (~2.5s)
+      tl.fromTo("#s1-meter-fill", { scaleX: 1, svgOrigin: "23 58" }, { scaleX: 0.55, svgOrigin: "23 58", duration: 0.3, ease: "power2.inOut" }, 2.3);
+      tl.fromTo("#s1-meter-fill", { scaleX: 0.55, svgOrigin: "23 58" }, { scaleX: 1.25, svgOrigin: "23 58", duration: 0.3, ease: "power2.inOut", immediateRender: false }, 2.6);
+      tl.fromTo("#s1-meter-fill", { scaleX: 1.25, svgOrigin: "23 58" }, { scaleX: 0.65, svgOrigin: "23 58", duration: 0.35, ease: "power2.inOut", immediateRender: false }, 2.95);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-distance"] = tl;
+    })();
+  </script>
+</template>

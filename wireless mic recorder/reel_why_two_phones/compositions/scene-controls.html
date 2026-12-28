@@ -1,0 +1,248 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F1F5F9);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    #s4-shadow {
+      position: absolute;
+      left: 106px;
+      top: 248px;
+      width: 900px;
+      height: 820px;
+      border-radius: 38px;
+      background: var(--color-link, #14B8A6);
+    }
+    #s4-console {
+      position: absolute;
+      left: 90px;
+      top: 232px;
+      width: 900px;
+      height: 820px;
+      border-radius: 38px;
+      background: var(--color-ink, #0F172A);
+      border: 6px solid #0F172A;
+      overflow: hidden;
+    }
+    .s4-tabs {
+      position: absolute;
+      left: 44px;
+      right: 44px;
+      top: 42px;
+      display: flex;
+      gap: 20px;
+    }
+    .s4-tab {
+      flex: 1;
+      height: 76px;
+      border-radius: 18px;
+      border: 4px solid #334155;
+      background: #1E293B;
+      color: #CBD5E1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 32px;
+      letter-spacing: 0.01em;
+    }
+    .s4-divider {
+      position: absolute;
+      left: 44px;
+      right: 44px;
+      top: 146px;
+      height: 4px;
+      background: #1E293B;
+    }
+    #s4-svg {
+      position: absolute;
+      left: 0;
+      top: 160px;
+      width: 888px;
+      height: 640px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-controls" data-width="1080" data-height="1920">
+    <div id="s4-shadow"></div>
+    <div id="s4-console">
+      <div class="s4-tabs">
+        <div id="s4-tab-gain" class="s4-tab">GAIN</div>
+        <div id="s4-tab-remote" class="s4-tab">REMOTE</div>
+        <div id="s4-tab-wav" class="s4-tab">WAV</div>
+      </div>
+      <div class="s4-divider"></div>
+
+      <svg id="s4-svg" viewBox="0 0 888 640" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+        <!-- BEAT A: MIC GAIN FADER (local 0.00..1.72s) -->
+        <g id="s4-beat-gain">
+          <text x="444" y="106" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="48" fill="#FFFFFF">ADJUST MIC GAIN</text>
+
+          <!-- Segmented VU Meter Zones -->
+          <g transform="translate(88, 174)">
+            <rect x="0" y="0" width="210" height="58" rx="12" fill="#334155" />
+            <rect x="224" y="0" width="320" height="58" rx="12" fill="#14B8A6" />
+            <rect x="558" y="0" width="154" height="58" rx="12" fill="#EF4444" />
+            <text x="105" y="38" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="26" fill="#E2E8F0">LOW</text>
+            <text x="384" y="38" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="26" fill="#0F172A">SAFE</text>
+            <text x="635" y="38" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="26" fill="#FFFFFF">PEAK</text>
+          </g>
+
+          <!-- Oversized Horizontal Gain Track -->
+          <g transform="translate(88, 300)">
+            <rect x="0" y="0" width="712" height="36" rx="18" fill="#1E293B" stroke="#475569" stroke-width="4" />
+            <rect id="s4-gain-fill" x="4" y="4" width="440" height="28" rx="14" fill="#F97316" />
+            <!-- Sliding Orange Knob -->
+            <g transform="translate(0, 18)">
+              <g id="s4-gain-knob">
+                <rect x="-26" y="-44" width="52" height="88" rx="16" fill="#F97316" stroke="#FFFFFF" stroke-width="6" />
+                <line x1="-6" y1="-20" x2="-6" y2="20" stroke="#0F172A" stroke-width="5" stroke-linecap="round" />
+                <line x1="6" y1="-20" x2="6" y2="20" stroke="#0F172A" stroke-width="5" stroke-linecap="round" />
+              </g>
+            </g>
+          </g>
+
+          <!-- Crisp numeric badge (pops on when fader hits SAFE!) -->
+          <g transform="translate(444, 468)">
+            <g id="s4-safe-badge" opacity="0">
+              <rect x="-152" y="-44" width="304" height="88" rx="20" fill="#1E293B" stroke="#2DD4BF" stroke-width="5" />
+              <text x="0" y="14" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="#2DD4BF">SAFE ZONE</text>
+            </g>
+          </g>
+        </g>
+
+        <!-- BEAT B: REMOTE RECORDING TRIGGER (local 1.72..3.32s) -->
+        <g id="s4-beat-remote" opacity="0">
+          <text x="444" y="106" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="48" fill="#FFFFFF">REMOTE CONTROL</text>
+
+          <!-- Left: Phone 2 Mic with oversized REC press button -->
+          <g transform="translate(212, 344)">
+            <rect x="-104" y="-154" width="218" height="318" rx="30" fill="#020617" />
+            <rect x="-114" y="-164" width="218" height="318" rx="30" fill="#F97316" stroke="#FFFFFF" stroke-width="5" />
+            <rect x="-94" y="-138" width="178" height="266" rx="18" fill="#243E26" stroke="#0F172A" stroke-width="4" />
+            <!-- Shadow under REC trigger -->
+            <circle cx="-1" cy="-16" r="56" fill="#0F172A" />
+            <g id="s4-remote-btn">
+              <circle cx="-5" cy="-22" r="56" fill="#EF4444" stroke="#FFFFFF" stroke-width="6" />
+              <circle cx="-5" cy="-22" r="22" fill="#FFFFFF" />
+            </g>
+            <text x="-5" y="92" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="26" fill="#F4F3EA">PHONE 2</text>
+          </g>
+
+          <!-- Dashed teal trigger beam shooting right -->
+          <g id="s4-remote-beam">
+            <line id="s4-beam-line" x1="336" y1="334" x2="554" y2="334" stroke="#2DD4BF" stroke-width="11" stroke-dasharray="16 12" stroke-linecap="round" />
+            <polygon points="540,314 568,334 540,354" fill="#2DD4BF" />
+            <text x="444" y="298" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="24" fill="#2DD4BF">TRIGGER</text>
+          </g>
+
+          <!-- Right: Phone 1 Camera responds with REC ON -->
+          <g transform="translate(680, 344)">
+            <rect x="-104" y="-154" width="218" height="318" rx="30" fill="#020617" />
+            <rect x="-114" y="-164" width="218" height="318" rx="30" fill="#2563EB" stroke="#FFFFFF" stroke-width="5" />
+            <rect x="-94" y="-138" width="178" height="266" rx="18" fill="#DBEAFE" stroke="#0F172A" stroke-width="4" />
+            <circle cx="-5" cy="-16" r="46" fill="#2563EB" stroke="#0F172A" stroke-width="5" />
+            <circle cx="-5" cy="-16" r="24" fill="#1E3A8A" stroke="#FFFFFF" stroke-width="4" />
+            <!-- Recording Tally flips on when remote pressed! -->
+            <g id="s4-tally-on" opacity="0">
+              <rect x="-66" y="-118" width="122" height="44" rx="22" fill="#EF4444" stroke="#0F172A" stroke-width="4" />
+              <circle cx="-40" cy="-96" r="9" fill="#FFFFFF" />
+              <text x="14" y="-87" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="24" fill="#FFFFFF">REC</text>
+            </g>
+            <text x="-5" y="92" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="26" fill="#0F172A">PHONE 1</text>
+          </g>
+        </g>
+
+        <!-- BEAT C: MP4 + WAV AUDIO BACKUP (local 3.32..5.24s) -->
+        <g id="s4-beat-wav" opacity="0">
+          <text x="444" y="106" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="48" fill="#FFFFFF">WAV AUDIO BACKUP</text>
+
+          <!-- Left file card: MP4 Video -->
+          <g transform="translate(230, 344)">
+            <g id="s4-card-mp4">
+              <rect x="-140" y="-140" width="292" height="292" rx="30" fill="#14B8A6" />
+              <rect x="-152" y="-152" width="292" height="292" rx="30" fill="#FFFFFF" stroke="#0F172A" stroke-width="6" />
+              <rect x="-112" y="-110" width="212" height="122" rx="20" fill="#2563EB" stroke="#0F172A" stroke-width="5" />
+              <polygon points="-28,-74 22,-49 -28,-24" fill="#FFFFFF" />
+              <text x="-6" y="72" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="42" fill="#0F172A">MP4</text>
+              <text x="-6" y="112" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="24" fill="#475569">MAIN VIDEO</text>
+            </g>
+          </g>
+
+          <!-- Plus circle -->
+          <g transform="translate(444, 344)">
+            <circle cx="0" cy="0" r="34" fill="#14B8A6" stroke="#FFFFFF" stroke-width="5" />
+            <line x1="-14" y1="0" x2="14" y2="0" stroke="#0F172A" stroke-width="8" stroke-linecap="round" />
+            <line x1="0" y1="-14" x2="0" y2="14" stroke="#0F172A" stroke-width="8" stroke-linecap="round" />
+          </g>
+
+          <!-- Right file card: WAV Audio Backup -->
+          <g transform="translate(658, 344)">
+            <g id="s4-card-wav">
+              <rect x="-140" y="-140" width="292" height="292" rx="30" fill="#F97316" />
+              <rect x="-152" y="-152" width="292" height="292" rx="30" fill="#FFFFFF" stroke="#0F172A" stroke-width="6" />
+              <rect x="-112" y="-110" width="212" height="122" rx="20" fill="#243E26" stroke="#0F172A" stroke-width="5" />
+              <!-- Crisp waveform bars inside WAV card -->
+              <g transform="translate(-84, -49)">
+                <rect x="0" y="-18" width="14" height="36" rx="7" fill="#2DD4BF" />
+                <rect x="24" y="-36" width="14" height="72" rx="7" fill="#F4F3EA" />
+                <rect x="48" y="-24" width="14" height="48" rx="7" fill="#F97316" />
+                <rect x="72" y="-42" width="14" height="84" rx="7" fill="#2DD4BF" />
+                <rect x="96" y="-26" width="14" height="52" rx="7" fill="#F4F3EA" />
+                <rect x="120" y="-38" width="14" height="76" rx="7" fill="#F97316" />
+                <rect x="144" y="-18" width="14" height="36" rx="7" fill="#2DD4BF" />
+              </g>
+              <text x="-6" y="72" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="42" fill="#0F172A">WAV</text>
+              <text x="-6" y="112" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="24" fill="#0D9488">AUDIO BACKUP</text>
+            </g>
+          </g>
+
+          <!-- Extra reassurance bar -->
+          <text x="444" y="566" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="28" fill="#94A3B8">Separate audio file alongside your recording</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Console visible immediately at cut (zero blank seam frame!)
+      tl.fromTo("#s4-shadow", { y: 40, opacity: 1 }, { y: 0, opacity: 1, duration: 0.28, ease: "expo.out" }, 0.0);
+      tl.fromTo("#s4-console", { y: 40, scale: 0.97, opacity: 1 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "expo.out" }, 0.0);
+
+      // BEAT A: GAIN ("Adjust mic gain," local 0.38..1.39s)
+      tl.fromTo("#s4-tab-gain", { backgroundColor: "#1E293B", color: "#CBD5E1" }, { backgroundColor: "#F97316", color: "#0F172A", duration: 0.14 }, 0.08);
+      tl.fromTo("#s4-gain-knob", { x: 110 }, { x: 425, duration: 0.72, ease: "back.out(1.25)" }, 0.42);
+      tl.fromTo("#s4-gain-fill", { scaleX: 0.25, svgOrigin: "4 18" }, { scaleX: 0.96, svgOrigin: "4 18", duration: 0.72, ease: "back.out(1.25)" }, 0.42);
+      tl.fromTo("#s4-safe-badge", { scale: 0.78, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.45)" }, 0.86);
+
+      // BEAT B: REMOTE ("trigger recording remotely," local 1.39..3.13s)
+      tl.fromTo("#s4-beat-gain", { opacity: 1, y: 0 }, { opacity: 0, y: -24, duration: 0.18, ease: "power3.in" }, 1.62);
+      tl.fromTo("#s4-tab-gain", { backgroundColor: "#F97316", color: "#0F172A" }, { backgroundColor: "#1E293B", color: "#94A3B8", duration: 0.14, immediateRender: false }, 1.68);
+      tl.fromTo("#s4-tab-remote", { backgroundColor: "#1E293B", color: "#CBD5E1" }, { backgroundColor: "#EF4444", color: "#FFFFFF", duration: 0.14 }, 1.68);
+      tl.fromTo("#s4-beat-remote", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.24, ease: "power4.out" }, 1.72);
+
+      // Remote REC button physically presses down on "remotely" (local 2.55s)
+      tl.fromTo("#s4-remote-btn", { x: 0, y: 0 }, { x: 5, y: 7, duration: 0.12, ease: "power3.in" }, 2.38);
+      tl.fromTo("#s4-remote-btn", { x: 5, y: 7 }, { x: 2, y: 3, duration: 0.14, ease: "power2.out", immediateRender: false }, 2.50);
+      tl.fromTo("#s4-beam-line", { strokeDashoffset: 220 }, { strokeDashoffset: 0, duration: 0.36, ease: "power3.out" }, 2.48);
+      tl.fromTo("#s4-tally-on", { scale: 0.6, opacity: 0, svgOrigin: "-5 -96" }, { scale: 1, opacity: 1, svgOrigin: "-5 -96", duration: 0.24, ease: "back.out(1.6)" }, 2.66);
+
+      // BEAT C: WAV BACKUP ("and keep a WAV audio backup." local 3.18..5.24s)
+      tl.fromTo("#s4-beat-remote", { opacity: 1, y: 0 }, { opacity: 0, y: -24, duration: 0.18, ease: "power3.in", immediateRender: false }, 3.24);
+      tl.fromTo("#s4-tab-remote", { backgroundColor: "#EF4444", color: "#FFFFFF" }, { backgroundColor: "#1E293B", color: "#94A3B8", duration: 0.14, immediateRender: false }, 3.30);
+      tl.fromTo("#s4-tab-wav", { backgroundColor: "#1E293B", color: "#CBD5E1" }, { backgroundColor: "#14B8A6", color: "#0F172A", duration: 0.14 }, 3.30);
+      tl.fromTo("#s4-beat-wav", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.26, ease: "power4.out" }, 3.34);
+      tl.fromTo("#s4-card-mp4", { scale: 0.88 }, { scale: 1, duration: 0.32, ease: "back.out(1.4)" }, 3.38);
+      tl.fromTo("#s4-card-wav", { scale: 0.82 }, { scale: 1, duration: 0.36, ease: "back.out(1.5)" }, 3.74);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-controls"] = tl;
+    })();
+  </script>
+</template>

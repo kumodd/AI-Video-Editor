@@ -1,0 +1,165 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F1F5F9);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    #s5-stage {
+      position: absolute;
+      left: 70px;
+      right: 70px;
+      top: 230px;
+      height: 890px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    #s5-icon-frame {
+      width: 214px;
+      height: 214px;
+      border-radius: 48px;
+      border: 6px solid #0F172A;
+      box-shadow: 12px 12px 0 #0F172A;
+      overflow: hidden;
+      background: #243E26;
+      flex-shrink: 0;
+    }
+    #s5-icon-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    #s5-app-name {
+      margin-top: 38px;
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 66px;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: #0F172A;
+      text-align: center;
+    }
+    #s5-search-wrap {
+      margin-top: 46px;
+      width: 860px;
+      height: 120px;
+      border-radius: 28px;
+      background: #FFFFFF;
+      border: 6px solid #0F172A;
+      box-shadow: 12px 12px 0 #0F172A;
+      display: flex;
+      align-items: center;
+      padding: 0 28px;
+      gap: 20px;
+    }
+    #s5-search-icon { width: 48px; height: 48px; flex-shrink: 0; }
+    #s5-typed-area { flex: 1; display: flex; align-items: center; overflow: hidden; height: 60px; }
+    #s5-typed-text {
+      font-family: var(--font-body, "Outfit"), sans-serif;
+      font-weight: 800;
+      font-size: 40px;
+      color: #0F172A;
+      white-space: nowrap;
+      overflow: hidden;
+      display: inline-block;
+    }
+    #s5-cursor {
+      width: 5px;
+      height: 44px;
+      background: var(--color-link, #14B8A6);
+      margin-left: 4px;
+      flex-shrink: 0;
+    }
+    #s5-play-badge { width: 54px; height: 54px; flex-shrink: 0; }
+    #s5-cta-box {
+      margin-top: 46px;
+      width: 860px;
+      background: #10B981;
+      border: 6px solid #0F172A;
+      border-radius: 24px;
+      box-shadow: 10px 10px 0 #0F172A;
+      padding: 24px 28px;
+      text-align: center;
+    }
+    #s5-cta-text {
+      font-family: var(--font-body, "Outfit"), sans-serif;
+      font-weight: 800;
+      font-size: 34px;
+      line-height: 1.24;
+      color: #0F172A;
+      max-width: 660px;
+      margin: 0 auto;
+    }
+    #s5-subline {
+      margin-top: 30px;
+      font-family: var(--font-body, "Outfit"), sans-serif;
+      font-weight: 700;
+      font-size: 30px;
+      color: #475569;
+      text-align: center;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-endcard" data-width="1080" data-height="1920">
+    <div id="s5-stage" data-hold>
+      <div id="s5-icon-frame">
+        <img id="s5-icon-img" src="assets/images/app-icon.png" alt="Wireless Mic Recorder app icon" />
+      </div>
+
+      <div id="s5-app-name">Wireless Mic<br>Recorder</div>
+
+      <div id="s5-search-wrap">
+        <svg id="s5-search-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+          <circle cx="21" cy="21" r="13" fill="none" stroke="#0F172A" stroke-width="5.5" />
+          <line x1="31" y1="31" x2="42" y2="42" stroke="#0F172A" stroke-width="6" stroke-linecap="round" />
+        </svg>
+
+        <div id="s5-typed-area">
+          <span id="s5-typed-text">Wireless Mic Recorder</span>
+          <span id="s5-cursor"></span>
+        </div>
+
+        <svg id="s5-play-badge" viewBox="0 0 54 54" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+          <polygon points="8,4 32,27 8,50" fill="#00D26A" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round" />
+          <polygon points="8,4 39,20 32,27" fill="#00B4D8" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round" />
+          <polygon points="32,27 39,20 48,27 39,34" fill="#FBBF24" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round" />
+          <polygon points="8,50 32,27 39,34" fill="#EF4444" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round" />
+        </svg>
+      </div>
+
+      <div id="s5-cta-box">
+        <div id="s5-cta-text" data-var-text="cta-text">Search "Wireless Mic Recorder" on Google Play</div>
+      </div>
+
+      <div id="s5-subline">Android · Two-Phone Setup</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Icon & app name visible immediately at cut (zero blank seam frame!)
+      tl.fromTo("#s5-icon-frame", { y: -32, scale: 0.85, opacity: 1 }, { y: 0, scale: 1, opacity: 1, duration: 0.36, ease: "back.out(1.45)" }, 0.0);
+      tl.fromTo("#s5-app-name", { opacity: 0.3, y: 12 }, { opacity: 1, y: 0, duration: 0.24, ease: "power4.out" }, 0.06);
+
+      // Search bar arrives & types synced to typing.mp3 (comp 20.48s = local 0.56s)
+      tl.fromTo("#s5-search-wrap", { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.30, ease: "power4.out" }, 0.34);
+      tl.fromTo("#s5-typed-text", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 1.08, ease: "steps(21)" }, 0.56);
+
+      tl.fromTo("#s5-cursor", { opacity: 1 }, { opacity: 0, duration: 0.01 }, 1.92);
+      tl.fromTo("#s5-cursor", { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: false }, 2.18);
+      tl.fromTo("#s5-cursor", { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false }, 2.48);
+
+      // Balanced emerald CTA & honest subline land cleanly and hold 2.5s+
+      tl.fromTo("#s5-cta-box", { scale: 0.90, y: 24, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.36, ease: "back.out(1.35)" }, 1.66);
+      tl.fromTo("#s5-subline", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.out" }, 1.96);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-endcard"] = tl;
+    })();
+  </script>
+</template>
