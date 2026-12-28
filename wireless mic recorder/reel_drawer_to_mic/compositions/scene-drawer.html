@@ -1,0 +1,227 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F4F5F7);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    .s1-headline-wrap {
+      position: absolute;
+      left: 60px;
+      right: 60px;
+      top: 196px;
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .s1-title {
+      position: absolute;
+      width: 100%;
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 76px;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      color: var(--color-ink, #12151C);
+      text-transform: uppercase;
+    }
+    .s1-title-sm {
+      font-size: 68px;
+    }
+    .s1-hl {
+      display: inline-block;
+      background: var(--color-accent, #10B981);
+      color: var(--color-ink, #12151C);
+      padding: 4px 18px 8px 18px;
+      border: 5px solid var(--color-ink, #12151C);
+      border-radius: 14px;
+      box-shadow: 7px 7px 0 var(--color-ink, #12151C);
+    }
+    #s1-svg {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-drawer" data-width="1080" data-height="1920">
+    <!-- Top Display Headlines (strictly inside y=196..346) -->
+    <div class="s1-headline-wrap">
+      <div id="s1-title-1" class="s1-title">
+        SPARE <span class="s1-hl">PHONE?</span>
+      </div>
+      <div id="s1-title-2" class="s1-title s1-title-sm" style="opacity: 0;">
+        GIVE IT <span class="s1-hl">ANOTHER JOB</span>
+      </div>
+    </div>
+
+    <!-- Hero Flat 2D Vector SVG Stage (y=365..1120) -->
+    <svg id="s1-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+      <!-- Desk Housing Group (moves down & out on morph) -->
+      <g id="s1-desk-rig">
+        <!-- Hard offset shadow under desk body -->
+        <rect x="176" y="408" width="756" height="332" rx="28" fill="#CBD5E1" />
+
+        <!-- Desk Outer Surface -->
+        <rect x="162" y="394" width="756" height="332" rx="28" fill="#E2E8F0" stroke="#12151C" stroke-width="6" />
+        <!-- Minimal flat desk corner detail (small adhesive note & pencil) -->
+        <rect x="192" y="424" width="110" height="72" rx="8" fill="#FFFFFF" stroke="#12151C" stroke-width="4" />
+        <line x1="208" y1="448" x2="274" y2="448" stroke="#94A3B8" stroke-width="5" stroke-linecap="round" />
+        <line x1="208" y1="468" x2="256" y2="468" stroke="#94A3B8" stroke-width="5" stroke-linecap="round" />
+        <g transform="translate(812,438) rotate(-14)">
+          <rect x="0" y="0" width="66" height="14" rx="4" fill="#10B981" stroke="#12151C" stroke-width="3.5" />
+          <polygon points="66,0 82,7 66,14" fill="#FDE68A" stroke="#12151C" stroke-width="3.5" stroke-linejoin="round" />
+        </g>
+
+        <!-- Dark recessed cabinet opening cavity -->
+        <rect x="218" y="512" width="644" height="190" rx="14" fill="#1E293B" stroke="#12151C" stroke-width="5" />
+
+        <!-- Sliding Wooden Drawer Assembly -->
+        <g id="s1-drawer-slide">
+          <!-- Hard offset shadow under open drawer box -->
+          <rect x="236" y="538" width="636" height="398" rx="16" fill="rgba(18,21,28,0.16)" />
+
+          <!-- Drawer Inner Back & Floor (warm honey wood) -->
+          <rect x="222" y="520" width="636" height="360" rx="12" fill="#D98829" stroke="#12151C" stroke-width="6" />
+          <!-- Drawer Inner Tray Floor -->
+          <rect x="248" y="544" width="584" height="314" rx="8" fill="#B86B14" stroke="#12151C" stroke-width="4" />
+          <!-- Flat wood plank seams -->
+          <line x1="248" y1="648" x2="832" y2="648" stroke="#96540C" stroke-width="4" />
+          <line x1="248" y1="752" x2="832" y2="752" stroke="#96540C" stroke-width="4" />
+
+          <!-- Flat spare cable coil inside drawer corner for instant drawer realism -->
+          <g transform="translate(290,572)">
+            <ellipse cx="44" cy="44" rx="34" ry="26" fill="none" stroke="#CBD5E1" stroke-width="8" />
+            <ellipse cx="44" cy="44" rx="22" ry="15" fill="none" stroke="#94A3B8" stroke-width="6" />
+          </g>
+
+          <!-- Flat dust flecks inside drawer -->
+          <g id="s1-dust">
+            <rect x="734" y="582" width="12" height="12" rx="2" fill="#FDE68A" opacity="0.85" />
+            <rect x="768" y="618" width="9" height="9" rx="2" fill="#E2E8F0" opacity="0.7" />
+            <line x1="712" y1="704" x2="740" y2="704" stroke="#FDE68A" stroke-width="5" stroke-linecap="round" opacity="0.65" />
+          </g>
+
+          <!-- Front Wooden Drawer Lip (hides lower cavity until slid open) -->
+          <rect x="206" y="838" width="668" height="86" rx="16" fill="#F5B041" stroke="#12151C" stroke-width="6" />
+          <rect x="220" y="846" width="640" height="18" rx="6" fill="#FBC96A" />
+          <!-- Brushed dark drawer handle bar -->
+          <rect x="440" y="868" width="200" height="28" rx="14" fill="#12151C" />
+          <rect x="462" y="875" width="156" height="6" rx="3" fill="#475569" />
+        </g>
+      </g>
+
+      <!-- Hero Spare Android Phone (starts inside drawer, springs to center!) -->
+      <g transform="translate(540, 690)">
+        <g id="s1-phone-hero">
+          <!-- Phone hard offset shadow -->
+          <rect x="-102" y="-164" width="224" height="360" rx="34" fill="#12151C" />
+          <!-- Side volume/power buttons -->
+          <rect x="108" y="-92" width="12" height="44" rx="5" fill="#12151C" />
+          <rect x="108" y="-32" width="12" height="66" rx="5" fill="#12151C" />
+
+          <!-- Phone Body Shell (dusty slate → emerald border wake) -->
+          <rect id="s1-phone-body" x="-112" y="-180" width="224" height="360" rx="34" fill="#94A3B8" stroke="#12151C" stroke-width="6" />
+          <!-- Inner Screen (dim sleeping grey) -->
+          <rect id="s1-screen-off" x="-94" y="-158" width="188" height="316" rx="22" fill="#475569" stroke="#12151C" stroke-width="4" />
+          <!-- Flat diagonal dust sheen -->
+          <polygon id="s1-screen-dust" points="-76,-142 -26,-142 -90,18 -90,-62" fill="#64748B" />
+
+          <!-- Active Awake Screen Overlay (Forest Green matching real app icon!) -->
+          <g id="s1-screen-on" opacity="0">
+            <rect x="-94" y="-158" width="188" height="316" rx="22" fill="#243E26" stroke="#12151C" stroke-width="4" />
+            <!-- Crisp emerald inner ring frame -->
+            <rect x="-80" y="-140" width="160" height="280" rx="16" fill="none" stroke="#10B981" stroke-width="4" />
+            <!-- Iconic Flat Mic Silhouette (echoes real Google Play app icon) -->
+            <g transform="translate(0, -14)">
+              <!-- Capsule body with top-right notch cutout -->
+              <rect x="-26" y="-58" width="52" height="78" rx="26" fill="#F4F3EA" />
+              <line x1="-26" y1="-8" x2="26" y2="-8" stroke="#243E26" stroke-width="5" />
+              <!-- Red REC dot -->
+              <circle cx="22" cy="-42" r="12" fill="#EF4444" stroke="#243E26" stroke-width="4" />
+              <!-- Mic yoke cradle -->
+              <path d="M-40,-6 A40,40 0 0,0 40,-6" fill="none" stroke="#F4F3EA" stroke-width="9" stroke-linecap="round" />
+              <line x1="0" y1="34" x2="0" y2="56" stroke="#F4F3EA" stroke-width="9" stroke-linecap="round" />
+              <line x1="-24" y1="56" x2="24" y2="56" stroke="#F4F3EA" stroke-width="9" stroke-linecap="round" />
+              <!-- Curved side signal arcs -->
+              <path d="M-54,-28 A34,34 0 0,0 -54,14" fill="none" stroke="#34D399" stroke-width="6" stroke-linecap="round" />
+              <path d="M54,-28 A34,34 0 0,1 54,14" fill="none" stroke="#34D399" stroke-width="6" stroke-linecap="round" />
+            </g>
+            <!-- Flat MIC pill inside phone bottom -->
+            <rect x="-54" y="88" width="108" height="34" rx="17" fill="#10B981" />
+            <text x="0" y="112" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="22" fill="#12151C">MIC ON</text>
+          </g>
+
+          <!-- Top speaker & punch-hole camera (always visible) -->
+          <rect x="-26" y="-146" width="52" height="7" rx="3.5" fill="#12151C" />
+          <circle cx="-44" cy="-142.5" r="4.5" fill="#12151C" />
+
+          <!-- Sleeping Zz badges (top-right of phone) -->
+          <g id="s1-zz">
+            <g transform="translate(88, -196)">
+              <rect x="0" y="0" width="56" height="56" rx="14" fill="#FFFFFF" stroke="#12151C" stroke-width="5" />
+              <text x="28" y="40" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="34" fill="#12151C">Z</text>
+            </g>
+            <g transform="translate(148, -238)">
+              <rect x="0" y="0" width="44" height="44" rx="12" fill="#E2E8F0" stroke="#12151C" stroke-width="4" />
+              <text x="22" y="32" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="26" fill="#475569">z</text>
+            </g>
+          </g>
+
+          <!-- Flat burst lines popping when phone wakes up -->
+          <g id="s1-burst" opacity="0">
+            <line x1="-156" y1="-152" x2="-198" y2="-182" stroke="#10B981" stroke-width="10" stroke-linecap="round" />
+            <line x1="156" y1="-152" x2="198" y2="-182" stroke="#10B981" stroke-width="10" stroke-linecap="round" />
+            <line x1="-174" y1="0" x2="-222" y2="0" stroke="#12151C" stroke-width="9" stroke-linecap="round" />
+            <line x1="174" y1="0" x2="222" y2="0" stroke="#12151C" stroke-width="9" stroke-linecap="round" />
+            <line x1="-156" y1="150" x2="-196" y2="178" stroke="#10B981" stroke-width="10" stroke-linecap="round" />
+            <line x1="156" y1="150" x2="196" y2="178" stroke="#10B981" stroke-width="10" stroke-linecap="round" />
+          </g>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Frame 0 starts cracked open showing spare phone & SPARE PHONE?
+      tl.fromTo("#s1-drawer-slide", { y: 0 }, { y: 92, duration: 0.55, ease: "expo.out" }, 0.14);
+      tl.fromTo("#s1-phone-hero", { y: -12, scale: 0.94 }, { y: 42, scale: 0.96, duration: 0.55, ease: "expo.out" }, 0.14);
+
+      // Gentle Zz bob while sleeping (finite deterministic keyframes)
+      tl.fromTo("#s1-zz", { y: 0 }, { y: -16, duration: 0.8, ease: "power1.inOut" }, 0.25);
+      tl.fromTo("#s1-zz", { y: -16 }, { y: 0, duration: 0.8, ease: "power1.inOut", immediateRender: false }, 1.05);
+      tl.fromTo("#s1-zz", { y: 0 }, { y: -14, duration: 0.8, ease: "power1.inOut", immediateRender: false }, 1.85);
+
+      // Anchor: "Give it another job." (starts at 3.06s comp = 3.06s local)
+      tl.fromTo("#s1-title-1", { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 2.74);
+      tl.fromTo("#s1-title-2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 2.86);
+
+      // Dismiss Zz cleanly & hide dust
+      tl.fromTo("#s1-zz", { scale: 1, opacity: 1 }, { scale: 0.2, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, 2.78);
+      tl.fromTo("#s1-screen-dust", { opacity: 1 }, { opacity: 0, duration: 0.15 }, 2.88);
+
+      // Desk & wooden drawer glide downward out of frame
+      tl.fromTo("#s1-desk-rig", { y: 0, opacity: 1 }, { y: 460, opacity: 0, duration: 0.48, ease: "power3.in" }, 2.86);
+
+      // Phone wakes up into crisp emerald wireless mic & springs to center
+      tl.fromTo("#s1-screen-on", { opacity: 0 }, { opacity: 1, duration: 0.18, ease: "power2.out" }, 2.90);
+      tl.fromTo("#s1-phone-body", { fill: "#94A3B8" }, { fill: "#10B981", duration: 0.20, ease: "power2.out" }, 2.90);
+      tl.fromTo("#s1-phone-hero", { y: 42, scale: 0.96 }, { y: -12, scale: 1.18, duration: 0.46, ease: "back.out(1.45)", immediateRender: false }, 2.90);
+
+      // Flat vector wake burst lines snap out & settle away
+      tl.fromTo("#s1-burst", { scale: 0.65, opacity: 0 }, { scale: 1.05, opacity: 1, duration: 0.22, ease: "power4.out" }, 2.96);
+      tl.fromTo("#s1-burst", { scale: 1.05, opacity: 1 }, { scale: 1.24, opacity: 0, duration: 0.28, ease: "power2.out", immediateRender: false }, 3.24);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-drawer"] = tl;
+    })();
+  </script>
+</template>

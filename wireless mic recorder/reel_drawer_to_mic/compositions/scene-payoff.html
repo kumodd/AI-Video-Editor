@@ -1,0 +1,179 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F4F5F7);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    #s4-card-shadow {
+      position: absolute;
+      left: 98px;
+      top: 238px;
+      width: 920px;
+      height: 850px;
+      border-radius: 38px;
+      background: var(--color-accent, #10B981);
+    }
+    #s4-card {
+      position: absolute;
+      left: 80px;
+      top: 220px;
+      width: 920px;
+      height: 850px;
+      border-radius: 38px;
+      background: var(--color-ink, #12151C);
+      border: 6px solid var(--color-ink, #12151C);
+      overflow: hidden;
+    }
+    .s4-title {
+      position: absolute;
+      left: 48px;
+      right: 48px;
+      top: 56px;
+      text-align: center;
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 56px;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+      text-transform: uppercase;
+    }
+    .s4-em {
+      color: #34D399;
+    }
+    #s4-svg {
+      position: absolute;
+      left: 0;
+      top: 230px;
+      width: 908px;
+      height: 600px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-payoff" data-width="1080" data-height="1920">
+    <div id="s4-card-shadow"></div>
+    <div id="s4-card">
+      <div id="s4-title" class="s4-title">
+        TWO PHONES.<br>
+        ONE <span class="s4-em">SIMPLER</span> SETUP.
+      </div>
+
+      <!-- Synchronized Merge Diagram (908 x 600) -->
+      <svg id="s4-svg" viewBox="0 0 908 600" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+        <!-- Left Input: Phone 1 (Video) -->
+        <g transform="translate(226, 152)">
+          <rect id="s4-p1-wrap" x="-112" y="-120" width="224" height="240" rx="28" fill="#1E293B" opacity="0" />
+          <g id="s4-p1" opacity="0">
+            <rect x="-112" y="-114" width="224" height="228" rx="26" fill="#2563EB" stroke="#FFFFFF" stroke-width="5" />
+            <rect x="-92" y="-92" width="184" height="130" rx="14" fill="#DBEAFE" stroke="#12151C" stroke-width="4" />
+            <circle cx="0" cy="-27" r="34" fill="#2563EB" stroke="#12151C" stroke-width="5" />
+            <circle cx="0" cy="-27" r="16" fill="#1E3A8A" stroke="#FFFFFF" stroke-width="4" />
+            <text x="0" y="84" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#FFFFFF">VIDEO</text>
+          </g>
+        </g>
+
+        <!-- Plus Badge -->
+        <g transform="translate(454, 152)">
+          <g id="s4-plus" opacity="0">
+            <circle cx="0" cy="0" r="38" fill="#10B981" stroke="#FFFFFF" stroke-width="5" />
+            <line x1="-16" y1="0" x2="16" y2="0" stroke="#12151C" stroke-width="9" stroke-linecap="round" />
+            <line x1="0" y1="-16" x2="0" y2="16" stroke="#12151C" stroke-width="9" stroke-linecap="round" />
+          </g>
+        </g>
+
+        <!-- Right Input: Phone 2 (Voice) -->
+        <g transform="translate(682, 152)">
+          <g id="s4-p2" opacity="0">
+            <rect x="-112" y="-114" width="224" height="228" rx="26" fill="#10B981" stroke="#FFFFFF" stroke-width="5" />
+            <rect x="-92" y="-92" width="184" height="130" rx="14" fill="#243E26" stroke="#12151C" stroke-width="4" />
+            <!-- App-icon inspired mic silhouette -->
+            <g transform="translate(0, -28)">
+              <rect x="-16" y="-34" width="32" height="46" rx="16" fill="#F4F3EA" />
+              <circle cx="14" cy="-24" r="8" fill="#EF4444" stroke="#243E26" stroke-width="3" />
+              <path d="M-24,-2 A24,24 0 0,0 24,-2" fill="none" stroke="#F4F3EA" stroke-width="6" stroke-linecap="round" />
+              <line x1="0" y1="22" x2="0" y2="34" stroke="#F4F3EA" stroke-width="6" stroke-linecap="round" />
+              <path d="M-36,-16 A22,22 0 0,0 -36,8" fill="none" stroke="#34D399" stroke-width="4.5" stroke-linecap="round" />
+              <path d="M36,-16 A22,22 0 0,1 36,8" fill="none" stroke="#34D399" stroke-width="4.5" stroke-linecap="round" />
+            </g>
+            <text x="0" y="84" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#12151C">VOICE</text>
+          </g>
+        </g>
+
+        <!-- Emerald Downward Merge Bracket & Arrow -->
+        <g id="s4-arrows" opacity="0">
+          <path d="M226,274 L226,320 L682,320 L682,274" fill="none" stroke="#34D399" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+          <line x1="454" y1="320" x2="454" y2="376" stroke="#34D399" stroke-width="10" stroke-linecap="round" />
+          <path d="M432,356 L454,382 L476,356" fill="none" stroke="#34D399" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+
+        <!-- Unified MP4 Video Output Card -->
+        <g transform="translate(454, 480)">
+          <g id="s4-mp4" opacity="0">
+            <!-- Solid emerald hard offset shadow -->
+            <rect x="-276" y="-68" width="576" height="156" rx="28" fill="#10B981" />
+            <rect x="-288" y="-80" width="576" height="156" rx="28" fill="#FFFFFF" stroke="#12151C" stroke-width="6" />
+            <!-- Left Cobalt Play Badge -->
+            <rect x="-260" y="-56" width="108" height="108" rx="20" fill="#2563EB" stroke="#12151C" stroke-width="5" />
+            <polygon points="-220,-28 -182,-2 -220,24" fill="#FFFFFF" />
+            <!-- Title & Synced Waveform -->
+            <text x="-126" y="-12" font-family="Archivo Black, sans-serif" font-size="38" fill="#12151C">VIDEO.MP4</text>
+            <g transform="translate(-124, 24)">
+              <rect id="s4-w1" x="0" y="-12" width="12" height="24" rx="6" fill="#10B981" />
+              <rect id="s4-w2" x="22" y="-20" width="12" height="40" rx="6" fill="#059669" />
+              <rect id="s4-w3" x="44" y="-14" width="12" height="28" rx="6" fill="#10B981" />
+              <rect id="s4-w4" x="66" y="-24" width="12" height="48" rx="6" fill="#12151C" />
+              <rect id="s4-w5" x="88" y="-16" width="12" height="32" rx="6" fill="#10B981" />
+              <rect id="s4-w6" x="110" y="-22" width="12" height="44" rx="6" fill="#059669" />
+              <rect id="s4-w7" x="132" y="-12" width="12" height="24" rx="6" fill="#10B981" />
+              <rect id="s4-w8" x="154" y="-24" width="12" height="48" rx="6" fill="#12151C" />
+              <rect id="s4-w9" x="176" y="-14" width="12" height="28" rx="6" fill="#10B981" />
+              <rect id="s4-w10" x="198" y="-20" width="12" height="40" rx="6" fill="#059669" />
+              <rect id="s4-w11" x="220" y="-10" width="12" height="20" rx="6" fill="#10B981" />
+              <rect id="s4-w12" x="242" y="-18" width="12" height="36" rx="6" fill="#12151C" />
+              <rect id="s4-w13" x="264" y="-22" width="12" height="44" rx="6" fill="#10B981" />
+              <rect id="s4-w14" x="286" y="-12" width="12" height="24" rx="6" fill="#059669" />
+            </g>
+            <!-- Check badge on right end -->
+            <circle cx="238" cy="-2" r="28" fill="#10B981" stroke="#12151C" stroke-width="4" />
+            <path d="M225,-1 L234,8 L252,-11" fill="none" stroke="#12151C" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Crisp ink-dark card present immediately at cut (zero blank seam frame!)
+      tl.fromTo("#s4-card-shadow", { y: 48, opacity: 1 }, { y: 0, opacity: 1, duration: 0.30, ease: "expo.out" }, 0.0);
+      tl.fromTo("#s4-card", { y: 48, opacity: 1 }, { y: 0, opacity: 1, duration: 0.30, ease: "expo.out" }, 0.0);
+
+      // Headline snaps cleanly and holds dead still
+      tl.fromTo("#s4-title", { y: -14, opacity: 0.9 }, { y: 0, opacity: 1, duration: 0.22, ease: "power4.out" }, 0.0);
+
+      // Two phones snap in on "Two phones,"
+      tl.fromTo("#s4-p1", { x: -70, opacity: 0 }, { x: 0, opacity: 1, duration: 0.34, ease: "back.out(1.35)" }, 0.20);
+      tl.fromTo("#s4-p2", { x: 70, opacity: 0 }, { x: 0, opacity: 1, duration: 0.34, ease: "back.out(1.35)" }, 0.28);
+      tl.fromTo("#s4-plus", { scale: 0.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.6)" }, 0.42);
+
+      // Arrows merge downward
+      tl.fromTo("#s4-arrows", { y: -24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.28, ease: "power4.out" }, 0.96);
+
+      // Unified MP4 video file card lands cleanly on "one simpler setup" (local ~1.25s)
+      tl.fromTo("#s4-mp4", { y: 60, scale: 0.88, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.38, ease: "back.out(1.45)" }, 1.24);
+
+      // Deterministic gentle waveform sweep across the MP4 card
+      for (let i = 1; i <= 14; i++) {
+        const cx = (i - 1) * 22 + 6;
+        tl.fromTo(`#s4-w${i}`, { scaleY: 0.35, svgOrigin: `${cx} 0` }, { scaleY: 1.0, svgOrigin: `${cx} 0`, duration: 0.26, ease: "back.out(1.5)" }, 1.50 + i * 0.045);
+      }
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-payoff"] = tl;
+    })();
+  </script>
+</template>
