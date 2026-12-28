@@ -1,0 +1,155 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F0F9FF);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    .s2-headline {
+      position: absolute;
+      left: 60px;
+      right: 60px;
+      top: 198px;
+      text-align: center;
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 58px;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: #0F172A;
+      text-transform: uppercase;
+      z-index: 3;
+    }
+    .s2-hl {
+      display: inline-block;
+      background: #EF4444;
+      color: #FFFFFF;
+      padding: 4px 18px 8px 18px;
+      border: 5px solid #0F172A;
+      border-radius: 14px;
+      box-shadow: 7px 7px 0 #0F172A;
+      margin-top: 8px;
+    }
+    #s2-svg {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      z-index: 2;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-noise" data-width="1080" data-height="1920">
+    <div id="s2-title" class="s2-headline">
+      MORE NOISE.<br><span class="s2-hl">LESS VOICE.</span>
+    </div>
+
+    <svg id="s2-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+      <defs>
+        <clipPath id="s2-clip"><rect x="80" y="408" width="912" height="364" rx="28" /></clipPath>
+      </defs>
+
+      <!-- Upper Outdoor Scene Card (y=408..772) -->
+      <rect x="92" y="420" width="912" height="364" rx="28" fill="#0F172A" />
+      <g clip-path="url(#s2-clip)">
+        <rect x="80" y="408" width="912" height="364" fill="#BAE6FD" />
+        <rect x="80" y="662" width="912" height="44" fill="#4ADE80" stroke="#0F172A" stroke-width="4" />
+        <rect x="80" y="706" width="912" height="68" fill="#475569" stroke="#0F172A" stroke-width="4" />
+        <line x1="110" y1="740" x2="960" y2="740" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="28 24" />
+
+        <!-- Creator (Left) -->
+        <g transform="translate(200, 618)">
+          <rect x="-20" y="20" width="16" height="66" rx="8" fill="#0F172A" />
+          <rect x="4" y="20" width="16" height="66" rx="8" fill="#334155" />
+          <rect x="-32" y="-56" width="64" height="84" rx="22" fill="#F97316" stroke="#0F172A" stroke-width="5" />
+          <circle cx="0" cy="-94" r="30" fill="#FDE68A" stroke="#0F172A" stroke-width="5" />
+          <circle cx="12" cy="-98" r="4.5" fill="#0F172A" />
+        </g>
+
+        <!-- Weak fading voice dots (Left → Middle) -->
+        <g id="s2-weak-voice">
+          <path d="M254,506 A26,26 0 0,1 254,548" fill="none" stroke="#10B981" stroke-width="7" stroke-linecap="round" opacity="0.7" />
+          <circle cx="306" cy="528" r="5" fill="#94A3B8" />
+          <circle cx="352" cy="520" r="4" fill="#94A3B8" />
+          <circle cx="396" cy="532" r="3.5" fill="#CBD5E1" />
+        </g>
+
+        <!-- Heavy Coral Wind & Street Noise Waves Slamming Far Camera -->
+        <g id="s2-noise-waves">
+          <path d="M510,502 L746,502 Q772,502 772,480 Q772,462 752,462" fill="none" stroke="#EF4444" stroke-width="11" stroke-linecap="round" />
+          <path d="M540,564 L760,564 Q786,564 786,586 Q786,604 764,604" fill="none" stroke="#EF4444" stroke-width="10" stroke-linecap="round" />
+          <rect x="478" y="454" width="144" height="38" rx="10" fill="#EF4444" stroke="#0F172A" stroke-width="4" />
+          <text x="550" y="481" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="22" fill="#FFFFFF">WIND</text>
+          <rect x="498" y="612" width="194" height="38" rx="10" fill="#0F172A" stroke="#EF4444" stroke-width="4" />
+          <text x="595" y="639" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="22" fill="#FCA5A5">NOISE</text>
+        </g>
+
+        <!-- Passing Car -->
+        <g transform="translate(534, 672)">
+          <g id="s2-car">
+            <rect x="0" y="0" width="132" height="36" rx="10" fill="#EF4444" stroke="#0F172A" stroke-width="4" />
+            <path d="M18,0 L34,-26 L94,-26 L112,0 Z" fill="#EF4444" stroke="#0F172A" stroke-width="4" stroke-linejoin="round" />
+            <circle cx="30" cy="36" r="13" fill="#0F172A" stroke="#FFFFFF" stroke-width="3" />
+            <circle cx="102" cy="36" r="13" fill="#0F172A" stroke="#FFFFFF" stroke-width="3" />
+          </g>
+        </g>
+
+        <!-- Far Tripod Phone 1 (Right) -->
+        <g transform="translate(860, 566)">
+          <line x1="-8" y1="54" x2="-52" y2="146" stroke="#0F172A" stroke-width="11" stroke-linecap="round" />
+          <line x1="8" y1="54" x2="52" y2="146" stroke="#0F172A" stroke-width="11" stroke-linecap="round" />
+          <rect x="-18" y="-66" width="42" height="120" rx="12" fill="#2563EB" stroke="#0F172A" stroke-width="5" />
+          <rect x="-30" y="-32" width="16" height="34" rx="5" fill="#1E3A8A" stroke="#0F172A" stroke-width="3.5" />
+          <circle cx="4" cy="-42" r="6" fill="#EF4444" />
+          <rect x="-66" y="-120" width="132" height="36" rx="10" fill="#2563EB" stroke="#0F172A" stroke-width="4" />
+          <text x="0" y="-94" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">PHONE 1</text>
+        </g>
+      </g>
+      <rect x="80" y="408" width="912" height="364" rx="28" fill="none" stroke="#0F172A" stroke-width="6" />
+
+      <!-- Lower Dark Capture Breakdown Card (y=802..1060) -->
+      <rect x="92" y="814" width="912" height="258" rx="28" fill="#EF4444" />
+      <rect x="80" y="802" width="912" height="258" rx="28" fill="#0F172A" stroke="#0F172A" stroke-width="6" />
+
+      <text x="122" y="858" font-family="JetBrains Mono, monospace" font-weight="700" font-size="26" fill="#94A3B8">SINGLE-PHONE CAPTURE</text>
+      <text x="950" y="858" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="24" fill="#FCA5A5">ILLUSTRATIVE</text>
+
+      <!-- Bar 1: WIND & NOISE (78%) -->
+      <text x="122" y="922" font-family="Outfit, sans-serif" font-weight="800" font-size="30" fill="#FFFFFF">WIND &amp; NOISE</text>
+      <rect x="366" y="892" width="510" height="42" rx="12" fill="#1E293B" stroke="#475569" stroke-width="3.5" />
+      <rect id="s2-bar-noise" x="370" y="896" width="398" height="34" rx="9" fill="#EF4444" />
+      <text x="950" y="924" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#FCA5A5">HIGH</text>
+
+      <!-- Bar 2: YOUR VOICE (22%) -->
+      <text x="122" y="1002" font-family="Outfit, sans-serif" font-weight="800" font-size="30" fill="#CBD5E1">YOUR VOICE</text>
+      <rect x="366" y="972" width="510" height="42" rx="12" fill="#1E293B" stroke="#475569" stroke-width="3.5" />
+      <rect id="s2-bar-voice" x="370" y="976" width="112" height="34" rx="9" fill="#64748B" />
+      <text x="950" y="1004" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#94A3B8">LOW</text>
+    </svg>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Present immediately at cut (zero blank seam frame!)
+      tl.fromTo("#s2-title", { y: -12, opacity: 1 }, { y: 0, opacity: 1, duration: 0.22, ease: "power4.out" }, 0.0);
+
+      // Car drives continuously across background road
+      tl.fromTo("#s2-car", { x: -240 }, { x: 200, duration: 5.8, ease: "none" }, 0.0);
+
+      // Noise waves surge aggressively on "wind and background noise" (~3.0..4.5s local)
+      tl.fromTo("#s2-noise-waves", { x: -28, opacity: 0.65 }, { x: 18, opacity: 1, duration: 0.55, ease: "power3.out" }, 2.95);
+      tl.fromTo("#s2-noise-waves", { x: 18 }, { x: 0, duration: 0.5, ease: "power2.inOut", immediateRender: false }, 3.5);
+      tl.fromTo("#s2-noise-waves", { x: 0 }, { x: 22, duration: 0.6, ease: "power3.out", immediateRender: false }, 4.5);
+
+      // Bars animate crisply on "picks up more wind and background noise"
+      tl.fromTo("#s2-bar-noise", { scaleX: 0.35, svgOrigin: "370 913" }, { scaleX: 1.0, svgOrigin: "370 913", duration: 0.55, ease: "back.out(1.25)" }, 2.95);
+      tl.fromTo("#s2-bar-voice", { scaleX: 1.3, svgOrigin: "370 993" }, { scaleX: 0.72, svgOrigin: "370 993", duration: 0.55, ease: "power2.inOut" }, 3.15);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-noise"] = tl;
+    })();
+  </script>
+</template>

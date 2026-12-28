@@ -1,0 +1,362 @@
+[
+  {
+    "text": "Recording",
+    "start": 0.08,
+    "end": 0.8,
+    "id": "w0"
+  },
+  {
+    "text": "outdoors",
+    "start": 0.8,
+    "end": 1.51,
+    "id": "w1"
+  },
+  {
+    "text": "on",
+    "start": 1.51,
+    "end": 1.68,
+    "id": "w2"
+  },
+  {
+    "text": "a",
+    "start": 1.68,
+    "end": 1.76,
+    "id": "w3"
+  },
+  {
+    "text": "single",
+    "start": 1.8,
+    "end": 2.13,
+    "id": "w4"
+  },
+  {
+    "text": "phone?",
+    "start": 2.33,
+    "end": 2.74,
+    "id": "w5"
+  },
+  {
+    "text": "When",
+    "start": 3.12,
+    "end": 3.35,
+    "id": "w6"
+  },
+  {
+    "text": "your",
+    "start": 3.35,
+    "end": 3.66,
+    "id": "w7"
+  },
+  {
+    "text": "camera",
+    "start": 3.66,
+    "end": 4.13,
+    "id": "w8"
+  },
+  {
+    "text": "sits",
+    "start": 4.13,
+    "end": 4.44,
+    "id": "w9"
+  },
+  {
+    "text": "far",
+    "start": 4.44,
+    "end": 4.67,
+    "id": "w10"
+  },
+  {
+    "text": "away,",
+    "start": 4.67,
+    "end": 5.1,
+    "id": "w11"
+  },
+  {
+    "text": "it",
+    "start": 5.1,
+    "end": 5.17,
+    "id": "w12"
+  },
+  {
+    "text": "picks",
+    "start": 5.37,
+    "end": 5.51,
+    "id": "w13"
+  },
+  {
+    "text": "up",
+    "start": 5.51,
+    "end": 5.64,
+    "id": "w14"
+  },
+  {
+    "text": "more",
+    "start": 5.64,
+    "end": 5.71,
+    "id": "w15"
+  },
+  {
+    "text": "wind",
+    "start": 6.2,
+    "end": 6.4,
+    "id": "w16"
+  },
+  {
+    "text": "and",
+    "start": 6.4,
+    "end": 6.64,
+    "id": "w17"
+  },
+  {
+    "text": "background",
+    "start": 6.64,
+    "end": 7.12,
+    "id": "w18"
+  },
+  {
+    "text": "noise",
+    "start": 7.12,
+    "end": 7.44,
+    "id": "w19"
+  },
+  {
+    "text": "than",
+    "start": 7.44,
+    "end": 7.6,
+    "id": "w20"
+  },
+  {
+    "text": "your",
+    "start": 7.6,
+    "end": 7.76,
+    "id": "w21"
+  },
+  {
+    "text": "actual",
+    "start": 7.76,
+    "end": 8.49,
+    "id": "w22"
+  },
+  {
+    "text": "voice.",
+    "start": 8.53,
+    "end": 9.12,
+    "id": "w23"
+  },
+  {
+    "text": "With",
+    "start": 9.2,
+    "end": 9.36,
+    "id": "w24"
+  },
+  {
+    "text": "Wireless",
+    "start": 9.38,
+    "end": 9.91,
+    "id": "w25"
+  },
+  {
+    "text": "Mic",
+    "start": 9.91,
+    "end": 10.11,
+    "id": "w26"
+  },
+  {
+    "text": "Recorder,",
+    "start": 10.11,
+    "end": 10.8,
+    "id": "w27"
+  },
+  {
+    "text": "keep",
+    "start": 10.8,
+    "end": 11.1,
+    "id": "w28"
+  },
+  {
+    "text": "one",
+    "start": 11.1,
+    "end": 11.25,
+    "id": "w29"
+  },
+  {
+    "text": "phone",
+    "start": 11.45,
+    "end": 11.69,
+    "id": "w30"
+  },
+  {
+    "text": "filming",
+    "start": 11.69,
+    "end": 11.77,
+    "id": "w31"
+  },
+  {
+    "text": "and",
+    "start": 12.28,
+    "end": 12.4,
+    "id": "w32"
+  },
+  {
+    "text": "place",
+    "start": 12.4,
+    "end": 12.63,
+    "id": "w33"
+  },
+  {
+    "text": "a",
+    "start": 12.63,
+    "end": 12.72,
+    "id": "w34"
+  },
+  {
+    "text": "second",
+    "start": 12.72,
+    "end": 13.2,
+    "id": "w35"
+  },
+  {
+    "text": "compatible",
+    "start": 13.2,
+    "end": 13.92,
+    "id": "w36"
+  },
+  {
+    "text": "Android",
+    "start": 13.92,
+    "end": 14.32,
+    "id": "w37"
+  },
+  {
+    "text": "phone",
+    "start": 14.32,
+    "end": 14.72,
+    "id": "w38"
+  },
+  {
+    "text": "right",
+    "start": 14.72,
+    "end": 15.09,
+    "id": "w39"
+  },
+  {
+    "text": "near",
+    "start": 15.09,
+    "end": 15.38,
+    "id": "w40"
+  },
+  {
+    "text": "you.",
+    "start": 15.38,
+    "end": 15.84,
+    "id": "w41"
+  },
+  {
+    "text": "Connect",
+    "start": 15.92,
+    "end": 16.36,
+    "id": "w42"
+  },
+  {
+    "text": "locally,",
+    "start": 16.36,
+    "end": 17.04,
+    "id": "w43"
+  },
+  {
+    "text": "test",
+    "start": 17.04,
+    "end": 17.3,
+    "id": "w44"
+  },
+  {
+    "text": "your",
+    "start": 17.31,
+    "end": 17.57,
+    "id": "w45"
+  },
+  {
+    "text": "levels,",
+    "start": 17.58,
+    "end": 18.11,
+    "id": "w46"
+  },
+  {
+    "text": "and",
+    "start": 18.17,
+    "end": 18.31,
+    "id": "w47"
+  },
+  {
+    "text": "keep",
+    "start": 18.31,
+    "end": 18.48,
+    "id": "w48"
+  },
+  {
+    "text": "recordings",
+    "start": 19,
+    "end": 19.24,
+    "id": "w49"
+  },
+  {
+    "text": "on",
+    "start": 19.3,
+    "end": 19.39,
+    "id": "w50"
+  },
+  {
+    "text": "your",
+    "start": 19.39,
+    "end": 19.65,
+    "id": "w51"
+  },
+  {
+    "text": "device.",
+    "start": 19.66,
+    "end": 20.32,
+    "id": "w52"
+  },
+  {
+    "text": "Search",
+    "start": 20.41,
+    "end": 20.81,
+    "id": "w53"
+  },
+  {
+    "text": "Wireless",
+    "start": 20.81,
+    "end": 21.46,
+    "id": "w54"
+  },
+  {
+    "text": "Mic",
+    "start": 21.46,
+    "end": 21.68,
+    "id": "w55"
+  },
+  {
+    "text": "Recorder",
+    "start": 21.69,
+    "end": 22.33,
+    "id": "w56"
+  },
+  {
+    "text": "on",
+    "start": 22.35,
+    "end": 22.45,
+    "id": "w57"
+  },
+  {
+    "text": "Google",
+    "start": 22.51,
+    "end": 22.96,
+    "id": "w58"
+  },
+  {
+    "text": "Play.",
+    "start": 22.96,
+    "end": 23.36,
+    "id": "w59"
+  }
+]
