@@ -1,0 +1,181 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .end-bg {
+      position: absolute;
+      inset: 0;
+      background: var(--color-navy, #091428);
+    }
+    .end-aura {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 820px;
+      height: 820px;
+      margin-left: -410px;
+      margin-top: -410px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(32, 187, 232, 0.18) 0%, rgba(9, 20, 40, 0) 68%);
+    }
+    .end-claim {
+      position: absolute;
+      left: 192px;
+      top: 440px;
+      width: 1536px;
+      text-align: center;
+      font-family: var(--font-display, 'Outfit'), sans-serif;
+      font-size: 84px;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+      z-index: 4;
+    }
+    .end-cyan {
+      color: var(--color-cyan, #20BBE8);
+    }
+    .end-lockup {
+      position: absolute;
+      left: 192px;
+      top: 320px;
+      width: 1536px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 5;
+    }
+    .end-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 44px;
+    }
+    .end-icon-wrap {
+      width: 164px;
+      height: 164px;
+      border-radius: 38px;
+      overflow: hidden;
+      border: 2px solid rgba(32, 187, 232, 0.45);
+      box-shadow: 0 20px 56px rgba(0, 0, 0, 0.45);
+      flex-shrink: 0;
+    }
+    .end-icon {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    .end-wordmark {
+      font-family: var(--font-display, 'Outfit'), sans-serif;
+      font-size: 104px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+      line-height: 1;
+    }
+    .end-tagline {
+      margin-top: 44px;
+      font-family: 'Inter', sans-serif;
+      font-size: 38px;
+      font-weight: 500;
+      color: #C7D9EC;
+      letter-spacing: -0.01em;
+    }
+    .end-cta-row {
+      margin-top: 40px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .end-pill-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 30px;
+      border-radius: 999px;
+      background: #20BBE8;
+      color: #091428;
+      font-family: 'Inter', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    .end-pill-api {
+      padding: 14px 28px;
+      border-radius: 999px;
+      border: 2px solid rgba(32, 187, 232, 0.45);
+      color: #20BBE8;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+    }
+  </style>
+
+  <div data-hf-id="hf-32ii" id="root" data-composition-id="endcard" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-cuss" class="end-bg" data-layout-ignore=""></div>
+    <div data-hf-id="hf-a56z" id="end-aura" class="end-aura" data-layout-ignore=""></div>
+
+    <!-- Beat 1: One-line Claim (0.0 - 2.0s) -->
+    <div data-hf-id="hf-5jvc" id="end-claim" class="end-claim">
+      One Private AI. Powering All Your Apps.<span data-hf-id="hf-vrcv" data-hf-text-key="child:1:span">Zero cloud.</span></div>
+
+    <!-- Beat 2: Official Mark + Wordmark + CTA (2.2 - 5.44s, held dead still) -->
+    <div data-hf-id="hf-nuon" id="end-lockup" class="end-lockup" data-beat="true" data-hold="true" data-layout-allow-overlap="">
+      <div data-hf-id="hf-4j0s" class="end-brand-row">
+        <div data-hf-id="hf-aip6" id="end-icon-wrap" class="end-icon-wrap">
+          <img data-hf-id="hf-1fc0" id="end-icon" class="end-icon" src="assets/brand/icon-512x512.png" alt="UOAI Provider icon">
+        </div>
+        <div data-hf-id="hf-rg4v" id="end-wordmark" class="end-wordmark" data-var-text="brand-name">UOAI Provider</div>
+      </div>
+      <div data-hf-id="hf-m965" id="end-tagline" class="end-tagline" data-var-text="brand-tagline">Private by design. Offline by default. Built for app integration.</div>
+      <div data-hf-id="hf-g6y7" id="end-cta" class="end-cta-row">
+        <span data-hf-id="hf-jx32" class="end-pill-primary">Android · Open Weights</span>
+        <span data-hf-id="hf-ydjn" class="end-pill-api" data-var-text="api-url">127.0.0.1:8765/v1</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Immediate initial hidden states outside timeline (prevents frame-0 flash)
+    gsap.set(["#end-icon-wrap", "#end-wordmark", "#end-tagline", "#end-cta", "#end-aura"], { opacity: 0 });
+
+    const tl = gsap.timeline({ paused: true });
+
+    // 0.12s: Claim lands crisp and holds dead still for readability (6 words -> 2.0s hold)
+    tl.fromTo(
+      "#end-claim",
+      { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+      0.12
+    );
+
+    // 1.92s: Claim exits clean
+    tl.to("#end-claim", { opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power3.in" }, 1.92);
+
+    // 2.20s: Official app icon lands with precision + subtle localized aura
+    tl.fromTo("#end-aura", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.55, ease: "expo.out" }, 2.18);
+    tl.fromTo(
+      "#end-icon-wrap",
+      { opacity: 0, scale: 0.80 },
+      { opacity: 1, scale: 1, duration: 0.42, ease: "expo.out" },
+      2.20
+    );
+
+    // 2.46s: Wordmark wipes cleanly out beside the icon
+    tl.fromTo(
+      "#end-wordmark",
+      { opacity: 1, clipPath: "inset(0 100% 0 0)" },
+      { opacity: 1, clipPath: "inset(0 0% 0 0)", duration: 0.44, ease: "expo.out" },
+      2.46
+    );
+
+    // 2.84s: Tagline & CTA pills settle cleanly and hold dead still through 5.44s (2.6s hold!)
+    tl.fromTo("#end-tagline", { opacity: 0 }, { opacity: 1, duration: 0.30, ease: "power2.out" }, 2.84);
+    tl.fromTo("#end-cta", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.32, ease: "expo.out" }, 3.04);
+
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>
