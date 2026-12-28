@@ -1,0 +1,18 @@
+{
+  "name": "reel6-competitor-fomo",
+  "version": "1.0.0",
+  "description": "Logistra Reel 6 - The Competitor FOMO Angle: Same Price, Different Delivery (Option B Collage Explainer)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "generate-speech": "node --env-file=.env.local generate_speech.js",
+    "build:compositions": "remotion compositions src/index.ts",
+    "render": "mkdir -p out && remotion render src/index.ts Reel6-CompetitorFOMO-Collage out/reel6-competitor-fomo-collage.mp4",
+    "render:preview": "mkdir -p out && remotion render src/index.ts Reel6-CompetitorFOMO-WithReelsUI out/reel6-competitor-fomo-preview.mp4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
