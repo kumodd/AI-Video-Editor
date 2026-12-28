@@ -1,0 +1,181 @@
+<template>
+  <style>
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 700;
+      src: url('assets/fonts/Poppins-Bold.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 900;
+      src: url('assets/fonts/Poppins-Black.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Devanagari MT';
+      src: local('Devanagari MT');
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      pointer-events: none;
+      font-family: 'Poppins', sans-serif;
+    }
+    .header-lockup {
+      position: absolute;
+      left: 0;
+      top: 190px;
+      width: 1080px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .kicker-badge {
+      font-size: 15px;
+      letter-spacing: 6px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #ffd166;
+      background: rgba(255, 177, 66, 0.15);
+      border: 1px solid rgba(255, 209, 102, 0.4);
+      border-radius: 30px;
+      padding: 8px 28px;
+      margin-bottom: 18px;
+      text-shadow: 0 0 12px rgba(255, 209, 102, 0.6);
+    }
+    .song-title {
+      font-size: 52px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      color: #ffeaa7;
+      text-shadow: 0 4px 25px rgba(243, 156, 18, 0.7), 0 0 50px rgba(255, 177, 66, 0.4);
+      margin-bottom: 12px;
+    }
+    .subtitle-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 14px;
+      letter-spacing: 5px;
+      font-weight: 700;
+      color: rgba(255, 220, 160, 0.8);
+      text-transform: uppercase;
+    }
+    .subtitle-row .hairline {
+      width: 40px;
+      height: 1px;
+      background: rgba(255, 209, 102, 0.45);
+    }
+    .visualizer-container {
+      position: absolute;
+      left: 140px;
+      top: 400px;
+      width: 800px;
+      height: 120px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    #spectrum-canvas {
+      width: 800px;
+      height: 120px;
+    }
+    .bottom-watermark {
+      position: absolute;
+      left: 0;
+      bottom: 180px;
+      width: 1080px;
+      text-align: center;
+      font-size: 13px;
+      letter-spacing: 6px;
+      font-weight: 700;
+      color: rgba(255, 220, 160, 0.4);
+      text-transform: uppercase;
+    }
+  </style>
+  <div id="root" data-composition-id="header_vertical" data-width="1080" data-height="1920">
+    <div id="header-box" class="header-lockup">
+      <div class="kicker-badge" data-layout-ignore>✦ NEVER GIVE UP • कभी रुकना नहीं ✦</div>
+      <h1 class="song-title">अभी हारना नहीं है</h1>
+      <div class="subtitle-row" data-layout-ignore>
+        <span class="hairline"></span>
+        <span>MOTIVATIONAL ANTHEM</span>
+        <span class="hairline"></span>
+      </div>
+    </div>
+
+    <!-- Center Spectrum Waveform -->
+    <div class="visualizer-container">
+      <canvas id="spectrum-canvas" width="800" height="120" data-layout-allow-overflow></canvas>
+    </div>
+
+    <div class="bottom-watermark" data-layout-ignore>
+      ✦ SHARE WITH SOMEONE WHO NEEDS THIS ✦
+    </div>
+  </div>
+  <script>
+    const specCanvas = document.getElementById("spectrum-canvas");
+    const specCtx = specCanvas ? specCanvas.getContext("2d") : null;
+
+    const BARS = 28;
+    const BAR_WIDTH = 14;
+    const GAP = 14;
+    const TOTAL_WIDTH = BARS * (BAR_WIDTH + GAP) - GAP;
+    const START_X = (800 - TOTAL_WIDTH) / 2;
+    const MAX_HEIGHT = 100;
+
+    function renderSpectrum(time) {
+      if (!specCtx) return;
+      specCtx.clearRect(0, 0, 800, 120);
+
+      const frames = window.__AUDIO_FRAMES || (window.parent && window.parent.__AUDIO_FRAMES) || null;
+      const frameIdx = frames ? Math.min(Math.floor(time * 30), frames.length - 1) : 0;
+      const frameObj = frames ? frames[frameIdx] : null;
+      const bands = frameObj ? frameObj.bands : null;
+
+      for (let i = 0; i < BARS; i++) {
+        const distFromCenter = Math.abs(i - (BARS - 1) / 2);
+        const bandIndex = Math.min(Math.floor(distFromCenter * 2.2), 31);
+        let rawVal = bands ? bands[bandIndex] : 0.05;
+
+        let height = Math.max(Math.pow(rawVal, 0.75) * MAX_HEIGHT * 2.4, 8);
+        if (height > MAX_HEIGHT) height = MAX_HEIGHT;
+
+        const x = START_X + i * (BAR_WIDTH + GAP);
+        const y = 115 - height;
+
+        const grad = specCtx.createLinearGradient(x, 115, x, y);
+        grad.addColorStop(0, "rgba(243, 156, 18, 0.4)");
+        grad.addColorStop(0.5, "rgba(255, 177, 66, 0.9)");
+        grad.addColorStop(1, "rgba(255, 245, 200, 1)");
+
+        specCtx.fillStyle = grad;
+        specCtx.shadowColor = "rgba(255, 177, 66, 0.8)";
+        specCtx.shadowBlur = 14;
+
+        specCtx.beginPath();
+        specCtx.roundRect(x, y, BAR_WIDTH, height, [6, 6, 2, 2]);
+        specCtx.fill();
+      }
+    }
+
+    const tl = gsap.timeline({ paused: true });
+    const tracker = { t: 0 };
+    tl.to(tracker, {
+      t: 25.5,
+      duration: 25.5,
+      ease: "none",
+      onUpdate: () => {
+        renderSpectrum(tracker.t);
+      }
+    }, 0);
+
+    renderSpectrum(0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["header_vertical"] = tl;
+  </script>
+</template>

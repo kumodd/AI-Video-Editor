@@ -1,0 +1,257 @@
+<template>
+  <style>
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 400;
+      src: url('assets/fonts/Poppins-Regular.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 600;
+      src: url('assets/fonts/Poppins-SemiBold.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 700;
+      src: url('assets/fonts/Poppins-Bold.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-weight: 900;
+      src: url('assets/fonts/Poppins-Black.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Devanagari MT';
+      src: local('Devanagari MT');
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      pointer-events: none;
+      font-family: 'Poppins', sans-serif;
+    }
+    .lyric-slot {
+      position: absolute;
+      left: 60px;
+      top: 680px;
+      width: 960px;
+      height: 700px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lyric-inner {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      opacity: 0;
+    }
+    #inner-0 {
+      opacity: 1; /* Frame 0 instant hook guarantee */
+    }
+    .section-tag {
+      font-size: 15px;
+      letter-spacing: 6px;
+      font-weight: 700;
+      color: #ffd166;
+      background: rgba(255, 177, 66, 0.15);
+      border: 1px solid rgba(255, 209, 102, 0.4);
+      border-radius: 20px;
+      padding: 6px 22px;
+      margin-bottom: 28px;
+      text-transform: uppercase;
+    }
+    .primary-text {
+      font-size: 68px;
+      font-weight: 900;
+      line-height: 1.32;
+      color: #ffffff;
+      text-align: center;
+      max-width: 920px;
+      margin: 0 auto;
+      letter-spacing: 0.5px;
+    }
+    .drop-active .primary-text {
+      font-size: 76px;
+      line-height: 1.28;
+    }
+    .word {
+      display: inline-block;
+      margin: 0 18px;
+      transition: none;
+      color: rgba(255, 240, 200, 0.6);
+      transform-origin: center bottom;
+    }
+    .upcoming-preview {
+      margin-top: 36px;
+      font-size: 28px;
+      font-weight: 600;
+      color: rgba(255, 220, 160, 0.45);
+      font-style: italic;
+      letter-spacing: 0.5px;
+      max-width: 860px;
+    }
+  </style>
+  <div id="root" data-composition-id="lyrics_vertical" data-width="1080" data-height="1920">
+    <div class="lyric-slot" id="slot-0">
+      <div class="lyric-inner drop-active" id="inner-0">
+        <div class="section-tag" data-layout-ignore>PRE-CHORUS</div>
+        <div class="primary-text" id="text-0"><span class="word" id="rw-0-0">थक</span> <span class="word" id="rw-0-1">गया</span> <span class="word" id="rw-0-2">हूँ,</span> <span class="word" id="rw-0-3">रुका</span> <span class="word" id="rw-0-4">नहीं,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>टूटा हूँ, झुका नहीं,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="slot-1">
+      <div class="lyric-inner drop-active" id="inner-1">
+        <div class="section-tag" data-layout-ignore>PRE-CHORUS</div>
+        <div class="primary-text" id="text-1"><span class="word" id="rw-1-0">टूटा</span> <span class="word" id="rw-1-1">हूँ,</span> <span class="word" id="rw-1-2">झुका</span> <span class="word" id="rw-1-3">नहीं,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>मंजिल अभी दूर सही,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="slot-2">
+      <div class="lyric-inner drop-active" id="inner-2">
+        <div class="section-tag" data-layout-ignore>PRE-CHORUS</div>
+        <div class="primary-text" id="text-2"><span class="word" id="rw-2-0">मंजिल</span> <span class="word" id="rw-2-1">अभी</span> <span class="word" id="rw-2-2">दूर</span> <span class="word" id="rw-2-3">सही,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>मैंने उम्मीद छोड़ी नहीं।</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="slot-3">
+      <div class="lyric-inner drop-active" id="inner-3">
+        <div class="section-tag" data-layout-ignore>PRE-CHORUS</div>
+        <div class="primary-text" id="text-3"><span class="word" id="rw-3-0">मैंने</span> <span class="word" id="rw-3-1">उम्मीद</span> <span class="word" id="rw-3-2">छोड़ी</span> <span class="word" id="rw-3-3">नहीं।</span></div>
+        <div class="upcoming-preview" data-layout-ignore>अभी हारना नहीं है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="slot-4">
+      <div class="lyric-inner drop-active" id="inner-4">
+        <div class="section-tag" data-layout-ignore>CHORUS DROP</div>
+        <div class="primary-text" id="text-4"><span class="word" id="rw-4-0">अभी</span> <span class="word" id="rw-4-1">हारना</span> <span class="word" id="rw-4-2">नहीं</span> <span class="word" id="rw-4-3">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>अभी रुकना नहीं है,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="slot-5">
+      <div class="lyric-inner drop-active" id="inner-5">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="text-5"><span class="word" id="rw-5-0">अभी</span> <span class="word" id="rw-5-1">रुकना</span> <span class="word" id="rw-5-2">नहीं</span> <span class="word" id="rw-5-3">है,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>जो सपना देखा है दिल ने,</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="slot-6">
+      <div class="lyric-inner drop-active" id="inner-6">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="text-6"><span class="word" id="rw-6-0">जो</span> <span class="word" id="rw-6-1">सपना</span> <span class="word" id="rw-6-2">देखा</span> <span class="word" id="rw-6-3">है</span> <span class="word" id="rw-6-4">दिल</span> <span class="word" id="rw-6-5">ने,</span></div>
+        <div class="upcoming-preview" data-layout-ignore>उसे खोना नहीं है।</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="slot-7">
+      <div class="lyric-inner drop-active" id="inner-7">
+        <div class="section-tag" data-layout-ignore>CHORUS</div>
+        <div class="primary-text" id="text-7"><span class="word" id="rw-7-0">उसे</span> <span class="word" id="rw-7-1">खोना</span> <span class="word" id="rw-7-2">नहीं</span> <span class="word" id="rw-7-3">है।</span></div>
+        <div class="upcoming-preview" data-layout-ignore>✦ अभी हारना नहीं है ✦</div>
+      </div>
+    </div>
+    <div class="lyric-slot" id="slot-8">
+      <div class="lyric-inner " id="inner-8">
+        <div class="section-tag" data-layout-ignore>OUTRO</div>
+        <div class="primary-text" id="text-8"><span class="word" id="rw-8-0">✦</span> <span class="word" id="rw-8-1">अभी</span> <span class="word" id="rw-8-2">हारना</span> <span class="word" id="rw-8-3">नहीं</span> <span class="word" id="rw-8-4">है</span> <span class="word" id="rw-8-5">✦</span></div>
+        <div class="upcoming-preview" data-layout-ignore></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Frame 0 instant hook: थक गया हूँ, रुका नहीं,
+    tl.set("#inner-0", { opacity: 1, y: 0, scale: 1 }, 0);
+    tl.fromTo("#rw-0-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 0.0);
+    tl.fromTo("#rw-0-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 0.504);
+    tl.fromTo("#rw-0-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 1.008);
+    tl.fromTo("#rw-0-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 1.512);
+    tl.fromTo("#rw-0-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 2.016);
+    tl.to("#inner-0", { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, 2.52);
+    tl.set("#inner-0", { opacity: 0 }, 2.7);
+
+    // PRE-CHORUS: टूटा हूँ, झुका नहीं,
+    tl.fromTo("#inner-1", { opacity: 0, y: 40, scale: 1.15 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: "power2.out" }, 2.7);
+    tl.fromTo("#rw-1-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 2.8);
+    tl.fromTo("#rw-1-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 3.355);
+    tl.fromTo("#rw-1-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 3.91);
+    tl.fromTo("#rw-1-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 4.465);
+    tl.to("#inner-1", { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, 5.120000000000001);
+    tl.set("#inner-1", { opacity: 0 }, 5.3);
+
+    // PRE-CHORUS: मंजिल अभी दूर सही,
+    tl.fromTo("#inner-2", { opacity: 0, y: 40, scale: 1.15 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: "power2.out" }, 5.3);
+    tl.fromTo("#rw-2-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 5.4);
+    tl.fromTo("#rw-2-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 5.955);
+    tl.fromTo("#rw-2-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 6.51);
+    tl.fromTo("#rw-2-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 7.065);
+    tl.to("#inner-2", { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, 7.720000000000001);
+    tl.set("#inner-2", { opacity: 0 }, 7.9);
+
+    // PRE-CHORUS: मैंने उम्मीद छोड़ी नहीं।
+    tl.fromTo("#inner-3", { opacity: 0, y: 40, scale: 1.15 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: "power2.out" }, 7.9);
+    tl.fromTo("#rw-3-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 8.0);
+    tl.fromTo("#rw-3-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 8.655);
+    tl.fromTo("#rw-3-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 9.31);
+    tl.fromTo("#rw-3-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 9.965);
+    tl.to("#inner-3", { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, 10.72);
+    tl.set("#inner-3", { opacity: 0 }, 10.9);
+
+    // CHORUS DROP: अभी हारना नहीं है,
+    tl.fromTo("#inner-4", { opacity: 0, y: 40, scale: 1.15 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: "power2.out" }, 10.9);
+    tl.fromTo("#rw-4-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 11.0);
+    tl.fromTo("#rw-4-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 11.445);
+    tl.fromTo("#rw-4-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 11.89);
+    tl.fromTo("#rw-4-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 12.335);
+    tl.to("#inner-4", { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, 12.88);
+    tl.set("#inner-4", { opacity: 0 }, 13.06);
+
+    // CHORUS: अभी रुकना नहीं है,
+    tl.fromTo("#inner-5", { opacity: 0, y: 40, scale: 1.15 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: "power2.out" }, 13.06);
+    tl.fromTo("#rw-5-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 13.16);
+    tl.fromTo("#rw-5-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 13.515);
+    tl.fromTo("#rw-5-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 13.87);
+    tl.fromTo("#rw-5-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 14.225);
+    tl.to("#inner-5", { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, 14.680000000000001);
+    tl.set("#inner-5", { opacity: 0 }, 14.86);
+
+    // CHORUS: जो सपना देखा है दिल ने,
+    tl.fromTo("#inner-6", { opacity: 0, y: 40, scale: 1.15 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: "power2.out" }, 14.86);
+    tl.fromTo("#rw-6-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 14.96);
+    tl.fromTo("#rw-6-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 15.637);
+    tl.fromTo("#rw-6-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 16.313);
+    tl.fromTo("#rw-6-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 16.99);
+    tl.fromTo("#rw-6-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 17.667);
+    tl.fromTo("#rw-6-5", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 18.343);
+    tl.to("#inner-6", { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, 19.12);
+    tl.set("#inner-6", { opacity: 0 }, 19.3);
+
+    // CHORUS: उसे खोना नहीं है।
+    tl.fromTo("#inner-7", { opacity: 0, y: 40, scale: 1.15 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: "power2.out" }, 19.3);
+    tl.fromTo("#rw-7-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 19.4);
+    tl.fromTo("#rw-7-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 20.115);
+    tl.fromTo("#rw-7-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 20.83);
+    tl.fromTo("#rw-7-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.18, duration: 0.16, ease: "back.out(2)" }, 21.545);
+    tl.to("#inner-7", { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, 22.36);
+    tl.set("#inner-7", { opacity: 0 }, 22.54);
+
+    // OUTRO: ✦ अभी हारना नहीं है ✦
+    tl.fromTo("#inner-8", { opacity: 0, y: 40, scale: 0.95 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: "power2.out" }, 22.54);
+    tl.fromTo("#rw-8-0", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.12, duration: 0.16, ease: "back.out(2)" }, 22.64);
+    tl.fromTo("#rw-8-1", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.12, duration: 0.16, ease: "back.out(2)" }, 23.07);
+    tl.fromTo("#rw-8-2", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.12, duration: 0.16, ease: "back.out(2)" }, 23.5);
+    tl.fromTo("#rw-8-3", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.12, duration: 0.16, ease: "back.out(2)" }, 23.93);
+    tl.fromTo("#rw-8-4", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.12, duration: 0.16, ease: "back.out(2)" }, 24.36);
+    tl.fromTo("#rw-8-5", { color: "rgba(255, 240, 200, 0.6)", scale: 1 }, { color: "#ffffff", textShadow: "0 0 45px #ffb142, 0 0 90px #ff9f1c, 0 0 130px #ff5252", scale: 1.12, duration: 0.16, ease: "back.out(2)" }, 24.79);
+    tl.to("#inner-8", { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, 25.32);
+    tl.set("#inner-8", { opacity: 0 }, 25.5);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["lyrics_vertical"] = tl;
+  </script>
+</template>
