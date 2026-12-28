@@ -1,0 +1,8 @@
+renders/Abhi_Haarna_Nahi_Hai_Acoustic_Vinyl.mp4 filter=lfs diff=lfs merge=lfs -text
+renders/Mehnat_Meri_Pehchan_Hai_Acoustic_Vinyl.mp4 filter=lfs diff=lfs merge=lfs -text
+renders/Abhi_Haarna_Nahi_Hai_Cinematic.mp4 filter=lfs diff=lfs merge=lfs -text
+renders/Mehnat_Meri_Pehchan_Hai_Lyric_Video.mp4 filter=lfs diff=lfs merge=lfs -text
+reel_master_what_is_logistra/out/master-what-is-logistra-collage.mp4 filter=lfs diff=lfs merge=lfs -text
+UOAI[[:space:]]app/reel/renders/reel_2026-12-09_10-01-01.mp4 filter=lfs diff=lfs merge=lfs -text
+UOAI[[:space:]]app/raw_footage/03_llm_chat.mp4 filter=lfs diff=lfs merge=lfs -text
+UOAI[[:space:]]app/raw_footage/02_model_discovery.mp4 filter=lfs diff=lfs merge=lfs -text

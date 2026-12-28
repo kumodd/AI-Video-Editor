@@ -1,0 +1,27 @@
+{
+  "name": "ai-video-editor-workspace",
+  "version": "1.0.0",
+  "description": "Multi-project AI video workspace",
+  "scripts": {
+    "founder:start": "npm --prefix founder_intro start",
+    "founder:render:a": "npm --prefix founder_intro run render:a",
+    "founder:render:b": "npm --prefix founder_intro run render:b",
+    "founder:render:c": "npm --prefix founder_intro run render:c",
+    "founder:speech": "npm --prefix founder_intro run generate-speech",
+    "reel1:start": "npm --prefix reel1_checkout start",
+    "reel1:render": "npm --prefix reel1_checkout run render",
+    "reel1:speech": "npm --prefix reel1_checkout run generate-speech",
+    "reel2:start": "npm --prefix reel2_founder_blame start",
+    "reel2:render": "npm --prefix reel2_founder_blame run render",
+    "reel2:speech": "npm --prefix reel2_founder_blame run generate-speech",
+    "reel5:start": "npm --prefix reel5_paying_twice start",
+    "reel5:render": "npm --prefix reel5_paying_twice run render",
+    "reel5:speech": "npm --prefix reel5_paying_twice run generate-speech",
+    "reel6:start": "npm --prefix reel6_competitor_fomo start",
+    "reel6:render": "npm --prefix reel6_competitor_fomo run render",
+    "reel6:speech": "npm --prefix reel6_competitor_fomo run generate-speech",
+    "master:start": "npm --prefix reel_master_what_is_logistra start",
+    "master:render": "npm --prefix reel_master_what_is_logistra run render",
+    "master:speech": "npm --prefix reel_master_what_is_logistra run generate-speech"
+  }
+}
