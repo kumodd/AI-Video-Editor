@@ -1,0 +1,18 @@
+{
+  "name": "reel2-founder-blame",
+  "version": "1.0.0",
+  "description": "Logistra Reel 2 - Founder Blames Customer (Option B Collage Explainer)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "generate-speech": "node --env-file=.env.local generate_speech.js",
+    "build:compositions": "remotion compositions src/index.ts",
+    "render": "mkdir -p out && remotion render src/index.ts Reel2-FounderBlame-Collage out/reel2-founder-blame-collage.mp4",
+    "render:preview": "mkdir -p out && remotion render src/index.ts Reel2-FounderBlame-WithReelsUI out/reel2-founder-blame-preview.mp4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
