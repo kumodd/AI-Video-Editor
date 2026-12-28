@@ -1,0 +1,311 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .rp-bg-light {
+      position: absolute;
+      inset: 0;
+      background: #FFFFFF;
+    }
+    .rp-bg-dark {
+      position: absolute;
+      inset: 0;
+      background: #0F172A;
+      z-index: 2;
+    }
+    /* Part A (0.0 - 4.95s): Privacy & Offline Access real phone */
+    .rp-part-a {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1140px;
+      z-index: 3;
+    }
+    .rp-a-head {
+      position: absolute;
+      left: 120px;
+      top: 298px;
+      width: 790px;
+      text-align: center;
+      font-family: 'Outfit', sans-serif;
+      font-size: 58px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #0D1B2A;
+    }
+    .rp-a-mint {
+      color: #0C6B58;
+    }
+    .rp-phone {
+      position: absolute;
+      left: 374px;
+      top: 446px;
+      width: 332px;
+      height: 700px;
+      padding: 8px;
+      border-radius: 36px;
+      background: #16202E;
+      box-shadow: 0 24px 56px rgba(13, 27, 42, 0.14);
+    }
+    .rp-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 30px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .rp-video {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Part B (5.0 - 18.4s): Duplicated Model Weights Visual Schematic */
+    .rp-part-b {
+      position: absolute;
+      left: 120px;
+      top: 296px;
+      width: 780px;
+      z-index: 5;
+    }
+    .rp-b-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #F87171;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .rp-b-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .rp-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .rp-app-row {
+      padding: 24px 28px;
+      border-radius: 22px;
+      background: #1E293B;
+      border: 2px solid #334155;
+    }
+    .rp-app-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .rp-app-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .rp-app-size {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #FCA5A5;
+    }
+    .rp-bar-track {
+      width: 100%;
+      height: 18px;
+      border-radius: 999px;
+      background: #0F172A;
+      overflow: hidden;
+    }
+    .rp-bar-fill {
+      width: 100%;
+      height: 100%;
+      border-radius: 999px;
+      background: #EF4444;
+      transform-origin: 0% 50%;
+    }
+    .rp-total {
+      margin-top: 30px;
+      padding: 20px 28px;
+      border-radius: 20px;
+      background: rgba(239, 68, 68, 0.16);
+      border: 2px solid #EF4444;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .rp-total-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: #FECACA;
+    }
+    .rp-total-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 36px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    /* Part C (13.6 - 18.4s): Three synced pain hits */
+    .rp-part-c {
+      position: absolute;
+      left: 120px;
+      top: 340px;
+      width: 780px;
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+    .rp-pain-item {
+      padding: 32px 34px;
+      border-radius: 24px;
+      background: #1E293B;
+      border-left: 10px solid #EF4444;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .rp-pain-text {
+      font-family: 'Outfit', sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+    }
+    .rp-pain-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #FCA5A5;
+    }
+  </style>
+
+  <div id="root" data-composition-id="r_problem" data-width="1080" data-height="1920">
+    <div class="rp-bg-light" data-layout-ignore></div>
+    <div id="rp-bg-dark" class="rp-bg-dark" data-layout-ignore></div>
+
+    <!-- Part A: Privacy & Offline Access (0.0 - 4.95s local / 6.80 - 11.75s global) -->
+    <div id="rp-part-a" class="rp-part-a">
+      <div class="rp-a-head">Private &amp; <span class="rp-a-mint">offline first.</span></div>
+      <div class="rp-phone">
+        <div class="rp-screen" data-layout-allow-overflow>
+          <video
+            id="rp-video"
+            class="clip rp-video"
+            data-start="0"
+            data-duration="5.10"
+            src="assets/clips/clip02_intro_overview.mp4"
+            muted
+            playsinline
+          ></video>
+        </div>
+      </div>
+    </div>
+
+    <!-- Part B: Duplicate 2.4 GB Downloads (5.0 - 13.55s local / 11.80 - 20.35s global) -->
+    <div id="rp-part-b" class="rp-part-b" data-layout-allow-overlap>
+      <div class="rp-b-kicker">THE DUPLICATION PROBLEM</div>
+      <div class="rp-b-title">Same model. Downloaded 3×.</div>
+      <div class="rp-stack">
+        <div id="rp-r1" class="rp-app-row">
+          <div class="rp-app-top">
+            <span class="rp-app-name">Notes App</span>
+            <span class="rp-app-size">+2.4 GB weights</span>
+          </div>
+          <div class="rp-bar-track"><div id="rp-f1" class="rp-bar-fill"></div></div>
+        </div>
+        <div id="rp-r2" class="rp-app-row">
+          <div class="rp-app-top">
+            <span class="rp-app-name">AI Keyboard</span>
+            <span class="rp-app-size">+2.4 GB weights</span>
+          </div>
+          <div class="rp-bar-track"><div id="rp-f2" class="rp-bar-fill"></div></div>
+        </div>
+        <div id="rp-r3" class="rp-app-row">
+          <div class="rp-app-top">
+            <span class="rp-app-name">Chat App</span>
+            <span class="rp-app-size">+2.4 GB weights</span>
+          </div>
+          <div class="rp-bar-track"><div id="rp-f3" class="rp-bar-fill"></div></div>
+        </div>
+      </div>
+      <div id="rp-total" class="rp-total">
+        <span class="rp-total-label">Redundant Device Storage</span>
+        <span class="rp-total-val">7.2 GB</span>
+      </div>
+    </div>
+
+    <!-- Part C: Three Pain Beats (13.69 - 18.40s local / 20.49 - 25.20s global) -->
+    <div id="rp-part-c" class="rp-part-c" data-layout-allow-overlap>
+      <div id="rp-p1" class="rp-pain-item">
+        <span class="rp-pain-text">More storage.</span>
+        <span class="rp-pain-tag">GBs × N</span>
+      </div>
+      <div id="rp-p2" class="rp-pain-item">
+        <span class="rp-pain-text">More RAM usage.</span>
+        <span class="rp-pain-tag">OOM risk</span>
+      </div>
+      <div id="rp-p3" class="rp-pain-item">
+        <span class="rp-pain-text">Duplication.</span>
+        <span class="rp-pain-tag">Every app</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    gsap.set("#rp-bg-dark", { clipPath: "inset(100% 0 0 0)" });
+    gsap.set(["#rp-part-b", "#rp-r1", "#rp-r2", "#rp-r3", "#rp-total", "#rp-part-c", "#rp-p1", "#rp-p2", "#rp-p3"], { opacity: 0 });
+    gsap.set(["#rp-f1", "#rp-f2", "#rp-f3"], { scaleX: 0 });
+
+    const tl = gsap.timeline({ paused: true });
+
+    // Local 0.0 -> 4.95s: Privacy & Offline phone stays crisp and grounded
+    tl.fromTo("#rp-part-a", { y: 18 }, { y: 0, duration: 0.40, ease: "expo.out" }, 0);
+
+    // Local 5.00s (global 11.80s: "But there's a problem.") -> Slate wipe up!
+    tl.to("#rp-bg-dark", { clipPath: "inset(0% 0 0 0)", duration: 0.36, ease: "power2.inOut" }, 4.92);
+    tl.to("#rp-part-a", { opacity: 0, duration: 0.24, ease: "power2.in" }, 4.92);
+    tl.fromTo("#rp-part-b", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" }, 5.10);
+
+    // Local 6.52s (global 13.32s: "If every app bundles its own AI model...") -> 3 bars stack & fill!
+    tl.fromTo("#rp-r1", { opacity: 0, x: -32 }, { opacity: 1, x: 0, duration: 0.34, ease: "expo.out" }, 6.55);
+    tl.to("#rp-f1", { scaleX: 1, duration: 1.10, ease: "power2.out" }, 6.80);
+
+    tl.fromTo("#rp-r2", { opacity: 0, x: -32 }, { opacity: 1, x: 0, duration: 0.34, ease: "expo.out" }, 8.10);
+    tl.to("#rp-f2", { scaleX: 1, duration: 1.10, ease: "power2.out" }, 8.35);
+
+    tl.fromTo("#rp-r3", { opacity: 0, x: -32 }, { opacity: 1, x: 0, duration: 0.34, ease: "expo.out" }, 9.65);
+    tl.to("#rp-f3", { scaleX: 1, duration: 1.10, ease: "power2.out" }, 9.90);
+
+    // Total 7.2 GB lands on "again and again" (local 11.6s)
+    tl.fromTo("#rp-total", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.34, ease: "expo.out" }, 11.40);
+
+    // Local 13.55s (global 20.35s): Transition cleanly to 3 synced pain beats
+    tl.to("#rp-part-b", { opacity: 0, filter: "blur(8px)", duration: 0.20, ease: "power3.in" }, 13.45);
+    tl.set("#rp-part-c", { opacity: 1 }, 13.65);
+
+    // Exact spoken anchors: 20.49s -> 13.69s, 21.52s -> 14.72s, 22.96s -> 16.16s
+    tl.fromTo("#rp-p1", { opacity: 0, x: -36 }, { opacity: 1, x: 0, duration: 0.30, ease: "expo.out" }, 13.69);
+    tl.fromTo("#rp-p2", { opacity: 0, x: -36 }, { opacity: 1, x: 0, duration: 0.30, ease: "expo.out" }, 14.72);
+    tl.fromTo("#rp-p3", { opacity: 0, x: -36 }, { opacity: 1, x: 0, duration: 0.30, ease: "expo.out" }, 16.16);
+
+    window.__timelines["r_problem"] = tl;
+  </script>
+</template>

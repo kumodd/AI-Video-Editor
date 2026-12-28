@@ -1,0 +1,147 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .rc-bg {
+      position: absolute;
+      inset: 0;
+      background: var(--color-navy, #091428);
+    }
+    .rc-aura {
+      position: absolute;
+      left: 140px;
+      top: 260px;
+      width: 800px;
+      height: 800px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(32, 187, 232, 0.20) 0%, rgba(9, 20, 40, 0) 68%);
+    }
+    .rc-brand {
+      position: absolute;
+      left: 120px;
+      top: 340px;
+      width: 780px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      z-index: 5;
+    }
+    .rc-icon-wrap {
+      width: 196px;
+      height: 196px;
+      border-radius: 44px;
+      overflow: hidden;
+      border: 3px solid rgba(32, 187, 232, 0.50);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
+    }
+    .rc-icon {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    .rc-name {
+      margin-top: 38px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 84px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+      line-height: 1.04;
+    }
+    .rc-tagline {
+      margin-top: 28px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 46px;
+      font-weight: 700;
+      line-height: 1.24;
+      color: var(--color-cyan, #20BBE8);
+      max-width: 720px;
+    }
+    .rc-question {
+      position: absolute;
+      left: 120px;
+      top: 380px;
+      width: 780px;
+      padding: 46px 40px;
+      border-radius: 32px;
+      background: #10213D;
+      border: 2px solid rgba(32, 187, 232, 0.45);
+      text-align: center;
+      z-index: 6;
+    }
+    .rc-q-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #20BBE8;
+      margin-bottom: 20px;
+    }
+    .rc-q-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 60px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+    }
+    .rc-q-cta {
+      display: inline-block;
+      margin-top: 34px;
+      padding: 14px 32px;
+      border-radius: 999px;
+      background: #20BBE8;
+      color: #091428;
+      font-family: 'Inter', sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+    }
+  </style>
+
+  <div id="root" data-composition-id="r_cta" data-width="1080" data-height="1920">
+    <div class="rc-bg" data-layout-ignore></div>
+    <div id="rc-aura" class="rc-aura" data-layout-ignore></div>
+
+    <!-- Beat 1 (0.0 - 5.55s local / 70.7 - 76.25s global): UOAI Provider + Tagline -->
+    <div id="rc-brand" class="rc-brand">
+      <div id="rc-icon-wrap" class="rc-icon-wrap">
+        <img id="rc-icon" class="rc-icon" src="assets/brand/icon-512x512.png" alt="UOAI Provider icon" />
+      </div>
+      <div id="rc-name" class="rc-name" data-var-text="brand-name">UOAI Provider</div>
+      <div id="rc-tagline" class="rc-tagline">One Private AI.<br>Powering All Your Apps.</div>
+    </div>
+
+    <!-- Beat 2 (5.70 - 10.0s local / 76.40 - 80.70s global): Developer Question Card -->
+    <div id="rc-question" class="rc-question" data-layout-allow-overlap>
+      <div class="rc-q-kicker">ANDROID DEVELOPERS</div>
+      <div class="rc-q-title">What would you build with shared On-Device AI?</div>
+      <div class="rc-q-cta">Drop your idea below</div>
+    </div>
+  </div>
+
+  <script>
+    gsap.set(["#rc-name", "#rc-tagline", "#rc-question"], { opacity: 0 });
+    const tl = gsap.timeline({ paused: true });
+
+    // Icon lands crisp on "This is UOAI Provider" (local 0.0 -> 0.6s)
+    tl.fromTo("#rc-icon-wrap", { scale: 0.84 }, { scale: 1, duration: 0.44, ease: "expo.out" }, 0);
+    tl.fromTo("#rc-name", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" }, 0.52);
+
+    // Hero tagline hits on "One private AI..." (global 72.81s -> local 2.11s)
+    tl.fromTo("#rc-tagline", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" }, 2.10);
+
+    // Swap cleanly to Developer CTA Question on "Android developers..." (global 76.40s -> local 5.70s)
+    tl.to("#rc-brand", { opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power3.in" }, 5.48);
+    tl.fromTo("#rc-question", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.36, ease: "expo.out" }, 5.68);
+
+    // Clean exit into End Screen
+    tl.to("#rc-question", { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 9.74);
+
+    window.__timelines["r_cta"] = tl;
+  </script>
+</template>

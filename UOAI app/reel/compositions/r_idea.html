@@ -1,0 +1,207 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .ri-bg {
+      position: absolute;
+      inset: 0;
+      background: #EDF4FA;
+    }
+    .ri-head {
+      position: absolute;
+      left: 120px;
+      top: 296px;
+      width: 780px;
+      text-align: center;
+      z-index: 4;
+    }
+    .ri-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--color-accent, #0077CC);
+      margin-bottom: 12px;
+    }
+    .ri-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 54px;
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #0D1B2A;
+    }
+    .ri-accent {
+      color: var(--color-accent, #0077CC);
+    }
+
+    /* Hub-and-spoke shared architecture diagram */
+    .ri-diagram {
+      position: absolute;
+      left: 120px;
+      top: 448px;
+      width: 780px;
+      height: 500px;
+      z-index: 5;
+    }
+    .ri-lines {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 780px;
+      height: 500px;
+    }
+    .ri-hub {
+      position: absolute;
+      left: 140px;
+      top: 24px;
+      width: 500px;
+      padding: 26px 30px;
+      border-radius: 26px;
+      background: #091428;
+      border: 3px solid #20BBE8;
+      box-shadow: 0 24px 56px rgba(9, 20, 40, 0.20);
+      text-align: center;
+    }
+    .ri-hub-badge {
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background: var(--color-mint-bg, #C2F5E8);
+      color: var(--color-mint, #0C6B58);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .ri-hub-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .ri-hub-sub {
+      margin-top: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #20BBE8;
+    }
+    .ri-clients {
+      position: absolute;
+      left: 0;
+      top: 356px;
+      width: 780px;
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .ri-client {
+      flex: 1;
+      padding: 22px 8px;
+      border-radius: 18px;
+      background: #FFFFFF;
+      border: 2px solid #CBDCEB;
+      box-shadow: 0 12px 28px rgba(13, 27, 42, 0.08);
+      text-align: center;
+      font-family: 'Outfit', sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      color: #0D1B2A;
+    }
+
+    /* 3 synced summary pills at bottom of hero band (local 8.01s -> 12.10s) */
+    .ri-beats {
+      position: absolute;
+      left: 120px;
+      top: 990px;
+      width: 780px;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      z-index: 6;
+    }
+    .ri-beat-pill {
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 2px solid #0077CC;
+      font-family: 'Outfit', sans-serif;
+      font-size: 30px;
+      font-weight: 800;
+      color: #0D1B2A;
+      white-space: nowrap;
+    }
+    .ri-beat-mint {
+      background: var(--color-mint-bg, #C2F5E8);
+      border-color: #0C6B58;
+      color: #0C6B58;
+    }
+  </style>
+
+  <div id="root" data-composition-id="r_idea" data-width="1080" data-height="1920">
+    <div class="ri-bg" data-layout-ignore></div>
+
+    <div id="ri-head" class="ri-head">
+      <div class="ri-kicker">THE SHARED ARCHITECTURE</div>
+      <div class="ri-title">Load once. <span class="ri-accent">Share everywhere.</span></div>
+    </div>
+
+    <div class="ri-diagram">
+      <svg class="ri-lines" viewBox="0 0 780 500" fill="none" data-layout-ignore>
+        <path id="ri-l1" d="M390 222 L390 290 L92 290 L92 356" stroke="#0077CC" stroke-width="5" stroke-linecap="round" />
+        <path id="ri-l2" d="M390 222 L390 290 L290 290 L290 356" stroke="#0077CC" stroke-width="5" stroke-linecap="round" />
+        <path id="ri-l3" d="M390 222 L390 290 L490 290 L490 356" stroke="#0077CC" stroke-width="5" stroke-linecap="round" />
+        <path id="ri-l4" d="M390 222 L390 290 L688 290 L688 356" stroke="#0077CC" stroke-width="5" stroke-linecap="round" />
+      </svg>
+
+      <div id="ri-hub" class="ri-hub">
+        <div class="ri-hub-badge">1 LOCAL MODEL</div>
+        <div class="ri-hub-name">Shared AI Engine</div>
+        <div class="ri-hub-sub">2.41 GB · Loaded Once</div>
+      </div>
+
+      <div class="ri-clients">
+        <div id="ri-c1" class="ri-client">Notes</div>
+        <div id="ri-c2" class="ri-client">Chat</div>
+        <div id="ri-c3" class="ri-client">Keyboard</div>
+        <div id="ri-c4" class="ri-client">Tools</div>
+      </div>
+    </div>
+
+    <div class="ri-beats">
+      <div id="ri-b1" class="ri-beat-pill">One model.</div>
+      <div id="ri-b2" class="ri-beat-pill">Multiple apps.</div>
+      <div id="ri-b3" class="ri-beat-pill ri-beat-mint">Truly local AI.</div>
+    </div>
+  </div>
+
+  <script>
+    gsap.set(["#ri-c1", "#ri-c2", "#ri-c3", "#ri-c4", "#ri-b1", "#ri-b2", "#ri-b3"], { opacity: 0, scale: 0.90 });
+    gsap.set(["#ri-l1", "#ri-l2", "#ri-l3", "#ri-l4"], { strokeDasharray: 650, strokeDashoffset: 650 });
+
+    const tl = gsap.timeline({ paused: true });
+
+    // Immediate visible opening (zero blank seam flash)
+    tl.fromTo("#ri-head", { opacity: 0.9, y: 12 }, { opacity: 1, y: 0, duration: 0.42, ease: "expo.out" }, 0);
+    tl.fromTo("#ri-hub", { scale: 0.88 }, { scale: 1, duration: 0.50, ease: "expo.out" }, 0);
+
+    // Pulse scale lock right on "ONE AI model" (global 28.34s -> local 3.14s)
+    tl.to("#ri-hub", { scale: 1.05, duration: 0.22, ease: "power2.out" }, 3.10);
+    tl.to("#ri-hub", { scale: 1.0, duration: 0.28, ease: "power2.inOut" }, 3.32);
+
+    // Connector lines draw outward on "let multiple apps share it" (global 31.21s -> local 6.01s)
+    tl.to(["#ri-l1", "#ri-l2", "#ri-l3", "#ri-l4"], { strokeDashoffset: 0, duration: 0.55, stagger: 0.06, ease: "power2.inOut" }, 5.60);
+    tl.to(["#ri-c1", "#ri-c2", "#ri-c3", "#ri-c4"], { opacity: 1, scale: 1, duration: 0.34, stagger: 0.08, ease: "expo.out" }, 5.95);
+
+    // Exact 3-beat hits: "One model." (8.01s), "Multiple apps." (9.00s), "Truly local AI." (10.20s)
+    tl.to("#ri-b1", { opacity: 1, scale: 1, duration: 0.26, ease: "expo.out" }, 8.01);
+    tl.to("#ri-b2", { opacity: 1, scale: 1, duration: 0.26, ease: "expo.out" }, 9.00);
+    tl.to("#ri-b3", { opacity: 1, scale: 1, duration: 0.28, ease: "expo.out" }, 10.20);
+
+    window.__timelines["r_idea"] = tl;
+  </script>
+</template>

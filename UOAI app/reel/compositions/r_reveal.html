@@ -1,0 +1,185 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .rr-bg {
+      position: absolute;
+      inset: 0;
+      background: #FFFFFF;
+    }
+    .rr-top {
+      position: absolute;
+      left: 120px;
+      top: 294px;
+      width: 780px;
+      height: 146px;
+      text-align: center;
+      z-index: 6;
+    }
+    .rr-head-slot {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 780px;
+      text-align: center;
+    }
+    .rr-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #0D1B2A;
+    }
+    .rr-accent {
+      color: var(--color-accent, #0077CC);
+    }
+    .rr-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+      padding: 8px 22px;
+      border-radius: 999px;
+      background: var(--color-mint-bg, #C2F5E8);
+      color: var(--color-mint, #0C6B58);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+    }
+    .rr-phone-stage {
+      position: absolute;
+      left: 369px;
+      top: 448px;
+      width: 342px;
+      height: 706px;
+      padding: 8px;
+      border-radius: 36px;
+      background: #16202E;
+      box-shadow: 0 28px 64px rgba(13, 27, 42, 0.16);
+      z-index: 5;
+    }
+    .rr-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 31px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .rr-vid {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+
+  <div id="root" data-composition-id="r_reveal" data-width="1080" data-height="1920">
+    <div class="rr-bg" data-layout-ignore></div>
+
+    <div class="rr-top">
+      <!-- Beat 1 (0.0 - 5.0s local / 37.3 - 42.3s global): UOAI Provider -->
+      <div id="rr-h1" class="rr-head-slot">
+        <div class="rr-title" data-var-text="brand-name">UOAI Provider</div>
+        <div class="rr-pill">Android · Local AI Runtime</div>
+      </div>
+
+      <!-- Beat 2 (5.0 - 10.8s local / 42.3 - 48.1s global): Open Weights + API -->
+      <div id="rr-h2" class="rr-head-slot" data-layout-allow-overlap>
+        <div class="rr-title">Open Weights. <span class="rr-accent">Local API.</span></div>
+        <div class="rr-pill" data-var-text="api-url">127.0.0.1:8765/v1</div>
+      </div>
+
+      <!-- Beat 3 (10.8 - 15.7s local / 48.1 - 53.0s global): Shared Layer & Governance -->
+      <div id="rr-h3" class="rr-head-slot" data-layout-allow-overlap>
+        <div class="rr-title">Shared <span class="rr-accent">AI Engine</span></div>
+        <div class="rr-pill">Plugins · Client Approvals</div>
+      </div>
+
+      <!-- Beat 4 (15.7 - 19.9s local / 53.0 - 57.2s global): Zero Cloud Proof -->
+      <div id="rr-h4" class="rr-head-slot" data-layout-allow-overlap>
+        <div class="rr-title">Zero Cloud. <span class="rr-accent">100% Local.</span></div>
+        <div class="rr-pill">Airplane Mode · Live Stream</div>
+      </div>
+    </div>
+
+    <div id="rr-phone" class="rr-phone-stage">
+      <div class="rr-screen" data-layout-allow-overflow>
+        <!-- Clip A: Overview 127.0.0.1 (0.0 - 5.0s local) -->
+        <video
+          id="rr-v1"
+          class="clip rr-vid"
+          data-start="0"
+          data-duration="5.0"
+          data-media-start="0.8"
+          src="assets/clips/clip02_intro_overview.mp4"
+          muted
+          playsinline
+        ></video>
+        <!-- Clip B: Open Weights & Live Reload (5.0 - 10.8s local) -->
+        <video
+          id="rr-v2"
+          class="clip rr-vid"
+          data-start="5.0"
+          data-duration="5.8"
+          data-media-start="1.0"
+          src="assets/clips/clip03_models_reload.mp4"
+          muted
+          playsinline
+        ></video>
+        <!-- Clip C: Shared Layer Plugins & Clients (10.8 - 15.7s local) -->
+        <video
+          id="rr-v3"
+          class="clip rr-vid"
+          data-start="10.8"
+          data-duration="4.9"
+          data-media-start="1.4"
+          src="assets/clips/clip08_shared_layer.mp4"
+          muted
+          playsinline
+        ></video>
+        <!-- Clip D: Live Chat Speed Ramp -> Summary Table (15.7 - 19.9s local) -->
+        <video
+          id="rr-v4"
+          class="clip rr-vid"
+          data-start="15.7"
+          data-duration="4.2"
+          data-media-start="4.2"
+          src="assets/clips/clip04_chat_ramp.mp4"
+          muted
+          playsinline
+        ></video>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    gsap.set(["#rr-h2", "#rr-h3", "#rr-h4"], { opacity: 0 });
+    const tl = gsap.timeline({ paused: true });
+
+    // Entrance (phone visible at t=0, zero blank flash)
+    tl.fromTo("#rr-phone", { y: 24, scale: 0.96 }, { y: 0, scale: 1, duration: 0.44, ease: "expo.out" }, 0);
+    tl.fromTo("#rr-h1", { opacity: 0.85, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" }, 0);
+
+    // Beat 2 @ 5.0s ("runs open-weight AI models locally... OpenAI-compatible API")
+    tl.to("#rr-h1", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 4.86);
+    tl.fromTo("#rr-h2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.20, ease: "power4.out" }, 5.00);
+
+    // Beat 3 @ 10.8s ("compatible Android apps to access the same on-device AI engine")
+    tl.to("#rr-h2", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 10.66);
+    tl.fromTo("#rr-h3", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.20, ease: "power4.out" }, 10.80);
+
+    // Beat 4 @ 15.7s ("No cloud dependency. No separate model download for every app.")
+    tl.to("#rr-h3", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power3.in" }, 15.56);
+    tl.fromTo("#rr-h4", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.20, ease: "power4.out" }, 15.70);
+
+    window.__timelines["r_reveal"] = tl;
+  </script>
+</template>

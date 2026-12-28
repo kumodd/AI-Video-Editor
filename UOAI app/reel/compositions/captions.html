@@ -1,0 +1,668 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: visible;
+      pointer-events: none;
+      font-family: 'Outfit', sans-serif;
+    }
+    .cap-stage {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1188px;
+      height: 150px;
+      overflow: visible;
+    }
+    .cap-group {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 140px;
+      overflow: visible;
+    }
+    .cap-pill {
+      display: inline-block;
+      max-width: 760px;
+      padding: 16px 30px;
+      border-radius: 22px;
+      background: rgba(9, 20, 40, 0.92);
+      border: 2px solid rgba(32, 187, 232, 0.35);
+      box-shadow: 0 14px 36px rgba(9, 20, 40, 0.24);
+      font-family: 'Outfit', sans-serif;
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+    .cap-word {
+      display: inline-block;
+      margin: 0 4px;
+      color: #FFFFFF;
+    }
+  </style>
+
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div class="cap-stage" data-layout-allow-caption-zone>
+      <div id="cap-g0" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g0-w0" class="cap-word">What</span> <span id="cap-g0-w1" class="cap-word">if</span> <span id="cap-g0-w2" class="cap-word">every</span> <span id="cap-g0-w3" class="cap-word">app</span></div></div>
+      <div id="cap-g1" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g1-w0" class="cap-word">on</span> <span id="cap-g1-w1" class="cap-word">your</span> <span id="cap-g1-w2" class="cap-word">Android</span> <span id="cap-g1-w3" class="cap-word">phone</span></div></div>
+      <div id="cap-g2" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g2-w0" class="cap-word">could</span> <span id="cap-g2-w1" class="cap-word">use</span> <span id="cap-g2-w2" class="cap-word">On-Device</span> <span id="cap-g2-w3" class="cap-word">AI</span></div></div>
+      <div id="cap-g3" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g3-w0" class="cap-word">without</span> <span id="cap-g3-w1" class="cap-word">downloading</span> <span id="cap-g3-w2" class="cap-word">its</span></div></div>
+      <div id="cap-g4" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g4-w0" class="cap-word">own</span> <span id="cap-g4-w1" class="cap-word">AI</span> <span id="cap-g4-w2" class="cap-word">model?</span></div></div>
+      <div id="cap-g5" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g5-w0" class="cap-word">On-Device</span> <span id="cap-g5-w1" class="cap-word">AI</span> <span id="cap-g5-w2" class="cap-word">is</span> <span id="cap-g5-w3" class="cap-word">growing,</span></div></div>
+      <div id="cap-g6" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g6-w0" class="cap-word">and</span> <span id="cap-g6-w1" class="cap-word">that's</span> <span id="cap-g6-w2" class="cap-word">great</span> <span id="cap-g6-w3" class="cap-word">for</span></div></div>
+      <div id="cap-g7" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g7-w0" class="cap-word">privacy</span> <span id="cap-g7-w1" class="cap-word">and</span> <span id="cap-g7-w2" class="cap-word">offline</span></div></div>
+      <div id="cap-g8" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g8-w0" class="cap-word">access.</span> <span id="cap-g8-w1" class="cap-word">But</span> <span id="cap-g8-w2" class="cap-word">there's</span> <span id="cap-g8-w3" class="cap-word">a</span></div></div>
+      <div id="cap-g9" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g9-w0" class="cap-word">problem.</span> <span id="cap-g9-w1" class="cap-word">If</span> <span id="cap-g9-w2" class="cap-word">every</span> <span id="cap-g9-w3" class="cap-word">app</span></div></div>
+      <div id="cap-g10" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g10-w0" class="cap-word">bundles</span> <span id="cap-g10-w1" class="cap-word">its</span> <span id="cap-g10-w2" class="cap-word">own</span> <span id="cap-g10-w3" class="cap-word">AI</span></div></div>
+      <div id="cap-g11" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g11-w0" class="cap-word">model,</span> <span id="cap-g11-w1" class="cap-word">we're</span> <span id="cap-g11-w2" class="cap-word">downloading</span></div></div>
+      <div id="cap-g12" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g12-w0" class="cap-word">the</span> <span id="cap-g12-w1" class="cap-word">same</span> <span id="cap-g12-w2" class="cap-word">gigabytes</span> <span id="cap-g12-w3" class="cap-word">of</span></div></div>
+      <div id="cap-g13" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g13-w0" class="cap-word">model</span> <span id="cap-g13-w1" class="cap-word">weights</span> <span id="cap-g13-w2" class="cap-word">again</span> <span id="cap-g13-w3" class="cap-word">and</span></div></div>
+      <div id="cap-g14" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g14-w0" class="cap-word">again.</span> <span id="cap-g14-w1" class="cap-word">More</span> <span id="cap-g14-w2" class="cap-word">storage.</span></div></div>
+      <div id="cap-g15" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g15-w0" class="cap-word">More</span> <span id="cap-g15-w1" class="cap-word">RAM</span> <span id="cap-g15-w2" class="cap-word">usage.</span></div></div>
+      <div id="cap-g16" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g16-w0" class="cap-word">More</span> <span id="cap-g16-w1" class="cap-word">unnecessary</span> <span id="cap-g16-w2" class="cap-word">duplication.</span></div></div>
+      <div id="cap-g17" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g17-w0" class="cap-word">So</span> <span id="cap-g17-w1" class="cap-word">I</span> <span id="cap-g17-w2" class="cap-word">started</span> <span id="cap-g17-w3" class="cap-word">thinking,</span></div></div>
+      <div id="cap-g18" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g18-w0" class="cap-word">what</span> <span id="cap-g18-w1" class="cap-word">if</span> <span id="cap-g18-w2" class="cap-word">we</span> <span id="cap-g18-w3" class="cap-word">could</span></div></div>
+      <div id="cap-g19" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g19-w0" class="cap-word">run</span> <span id="cap-g19-w1" class="cap-word">one</span> <span id="cap-g19-w2" class="cap-word">AI</span> <span id="cap-g19-w3" class="cap-word">model</span></div></div>
+      <div id="cap-g20" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g20-w0" class="cap-word">directly</span> <span id="cap-g20-w1" class="cap-word">on</span> <span id="cap-g20-w2" class="cap-word">the</span> <span id="cap-g20-w3" class="cap-word">device</span></div></div>
+      <div id="cap-g21" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g21-w0" class="cap-word">and</span> <span id="cap-g21-w1" class="cap-word">let</span> <span id="cap-g21-w2" class="cap-word">multiple</span> <span id="cap-g21-w3" class="cap-word">apps</span></div></div>
+      <div id="cap-g22" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g22-w0" class="cap-word">share</span> <span id="cap-g22-w1" class="cap-word">it?</span></div></div>
+      <div id="cap-g23" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g23-w0" class="cap-word">One</span> <span id="cap-g23-w1" class="cap-word">model.</span></div></div>
+      <div id="cap-g24" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g24-w0" class="cap-word">Multiple</span> <span id="cap-g24-w1" class="cap-word">apps.</span></div></div>
+      <div id="cap-g25" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g25-w0" class="cap-word">Truly</span> <span id="cap-g25-w1" class="cap-word">local</span> <span id="cap-g25-w2" class="cap-word">AI.</span></div></div>
+      <div id="cap-g26" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g26-w0" class="cap-word">That's</span> <span id="cap-g26-w1" class="cap-word">why</span> <span id="cap-g26-w2" class="cap-word">I</span> <span id="cap-g26-w3" class="cap-word">built</span></div></div>
+      <div id="cap-g27" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g27-w0" class="cap-word">UOAI</span> <span id="cap-g27-w1" class="cap-word">Provider.</span></div></div>
+      <div id="cap-g28" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g28-w0" class="cap-word">It's</span> <span id="cap-g28-w1" class="cap-word">an</span> <span id="cap-g28-w2" class="cap-word">Android</span> <span id="cap-g28-w3" class="cap-word">application</span></div></div>
+      <div id="cap-g29" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g29-w0" class="cap-word">that</span> <span id="cap-g29-w1" class="cap-word">runs</span> <span id="cap-g29-w2" class="cap-word">open-weight</span></div></div>
+      <div id="cap-g30" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g30-w0" class="cap-word">AI</span> <span id="cap-g30-w1" class="cap-word">models</span> <span id="cap-g30-w2" class="cap-word">locally</span></div></div>
+      <div id="cap-g31" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g31-w0" class="cap-word">and</span> <span id="cap-g31-w1" class="cap-word">exposes</span> <span id="cap-g31-w2" class="cap-word">them</span> <span id="cap-g31-w3" class="cap-word">through</span></div></div>
+      <div id="cap-g32" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g32-w0" class="cap-word">an</span> <span id="cap-g32-w1" class="cap-word">OpenAI</span></div></div>
+      <div id="cap-g33" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g33-w0" class="cap-word">compatible</span> <span id="cap-g33-w1" class="cap-word">API.</span></div></div>
+      <div id="cap-g34" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g34-w0" class="cap-word">This</span> <span id="cap-g34-w1" class="cap-word">allows</span> <span id="cap-g34-w2" class="cap-word">compatible</span></div></div>
+      <div id="cap-g35" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g35-w0" class="cap-word">Android</span> <span id="cap-g35-w1" class="cap-word">apps</span> <span id="cap-g35-w2" class="cap-word">to</span> <span id="cap-g35-w3" class="cap-word">access</span></div></div>
+      <div id="cap-g36" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g36-w0" class="cap-word">the</span> <span id="cap-g36-w1" class="cap-word">same</span> <span id="cap-g36-w2" class="cap-word">On-Device</span> <span id="cap-g36-w3" class="cap-word">AI</span></div></div>
+      <div id="cap-g37" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g37-w0" class="cap-word">engine.</span> <span id="cap-g37-w1" class="cap-word">No</span> <span id="cap-g37-w2" class="cap-word">cloud</span> <span id="cap-g37-w3" class="cap-word">dependency.</span></div></div>
+      <div id="cap-g38" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g38-w0" class="cap-word">No</span> <span id="cap-g38-w1" class="cap-word">separate</span> <span id="cap-g38-w2" class="cap-word">model</span> <span id="cap-g38-w3" class="cap-word">download</span></div></div>
+      <div id="cap-g39" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g39-w0" class="cap-word">for</span> <span id="cap-g39-w1" class="cap-word">every</span> <span id="cap-g39-w2" class="cap-word">app.</span></div></div>
+      <div id="cap-g40" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g40-w0" class="cap-word">My</span> <span id="cap-g40-w1" class="cap-word">goal</span> <span id="cap-g40-w2" class="cap-word">is</span> <span id="cap-g40-w3" class="cap-word">to</span></div></div>
+      <div id="cap-g41" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g41-w0" class="cap-word">make</span> <span id="cap-g41-w1" class="cap-word">On-Device</span> <span id="cap-g41-w2" class="cap-word">AI</span> <span id="cap-g41-w3" class="cap-word">more</span></div></div>
+      <div id="cap-g42" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g42-w0" class="cap-word">accessible</span> <span id="cap-g42-w1" class="cap-word">to</span> <span id="cap-g42-w2" class="cap-word">Android</span></div></div>
+      <div id="cap-g43" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g43-w0" class="cap-word">developers.</span> <span id="cap-g43-w1" class="cap-word">I</span> <span id="cap-g43-w2" class="cap-word">want</span> <span id="cap-g43-w3" class="cap-word">developers</span></div></div>
+      <div id="cap-g44" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g44-w0" class="cap-word">to</span> <span id="cap-g44-w1" class="cap-word">focus</span> <span id="cap-g44-w2" class="cap-word">on</span> <span id="cap-g44-w3" class="cap-word">building</span></div></div>
+      <div id="cap-g45" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g45-w0" class="cap-word">great</span> <span id="cap-g45-w1" class="cap-word">AI-powered</span> <span id="cap-g45-w2" class="cap-word">applications</span></div></div>
+      <div id="cap-g46" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g46-w0" class="cap-word">instead</span> <span id="cap-g46-w1" class="cap-word">of</span> <span id="cap-g46-w2" class="cap-word">solving</span> <span id="cap-g46-w3" class="cap-word">the</span></div></div>
+      <div id="cap-g47" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g47-w0" class="cap-word">same</span> <span id="cap-g47-w1" class="cap-word">model</span> <span id="cap-g47-w2" class="cap-word">deployment</span></div></div>
+      <div id="cap-g48" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g48-w0" class="cap-word">problem</span> <span id="cap-g48-w1" class="cap-word">over</span> <span id="cap-g48-w2" class="cap-word">and</span> <span id="cap-g48-w3" class="cap-word">over</span></div></div>
+      <div id="cap-g49" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g49-w0" class="cap-word">again.</span> <span id="cap-g49-w1" class="cap-word">This</span> <span id="cap-g49-w2" class="cap-word">is</span> <span id="cap-g49-w3" class="cap-word">UOAI</span></div></div>
+      <div id="cap-g50" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g50-w0" class="cap-word">Provider.</span> <span id="cap-g50-w1" class="cap-word">One</span> <span id="cap-g50-w2" class="cap-word">private</span></div></div>
+      <div id="cap-g51" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g51-w0" class="cap-word">AI</span> <span id="cap-g51-w1" class="cap-word">powering</span> <span id="cap-g51-w2" class="cap-word">all</span> <span id="cap-g51-w3" class="cap-word">your</span></div></div>
+      <div id="cap-g52" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g52-w0" class="cap-word">apps.</span> <span id="cap-g52-w1" class="cap-word">Android</span> <span id="cap-g52-w2" class="cap-word">developers,</span></div></div>
+      <div id="cap-g53" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g53-w0" class="cap-word">what</span> <span id="cap-g53-w1" class="cap-word">would</span> <span id="cap-g53-w2" class="cap-word">you</span> <span id="cap-g53-w3" class="cap-word">build</span></div></div>
+      <div id="cap-g54" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g54-w0" class="cap-word">with</span> <span id="cap-g54-w1" class="cap-word">shared</span> <span id="cap-g54-w2" class="cap-word">On-Device</span></div></div>
+      <div id="cap-g55" class="cap-group" data-layout-allow-overlap data-layout-allow-caption-zone data-layout-allow-safe-zone><div class="cap-pill"><span id="cap-g55-w0" class="cap-word">AI?</span></div></div>
+    </div>
+  </div>
+
+  <script>
+    gsap.set(".cap-group", { opacity: 0, visibility: "hidden" });
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#cap-g0", { opacity: 1, visibility: "visible" }, 0.2);
+    tl.to("#cap-g0-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 0.2);
+    tl.to("#cap-g0-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 0.31);
+    tl.to("#cap-g0-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 0.31);
+    tl.to("#cap-g0-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 0.46);
+    tl.to("#cap-g0-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 0.46);
+    tl.to("#cap-g0-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 0.84);
+    tl.to("#cap-g0-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 0.84);
+    tl.to("#cap-g0-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 1.01);
+    tl.to("#cap-g0", { opacity: 0, duration: 0.08, ease: "power2.in" }, 0.97);
+    tl.set("#cap-g0", { opacity: 0, visibility: "hidden" }, 1.05);
+    tl.set("#cap-g1", { opacity: 1, visibility: "visible" }, 1.07);
+    tl.to("#cap-g1-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 1.07);
+    tl.to("#cap-g1-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 1.22);
+    tl.to("#cap-g1-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 1.22);
+    tl.to("#cap-g1-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 1.53);
+    tl.to("#cap-g1-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 1.53);
+    tl.to("#cap-g1-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 2.06);
+    tl.to("#cap-g1-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 2.06);
+    tl.to("#cap-g1-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 2.47);
+    tl.to("#cap-g1", { opacity: 0, duration: 0.08, ease: "power2.in" }, 2.38);
+    tl.set("#cap-g1", { opacity: 0, visibility: "hidden" }, 2.46);
+    tl.set("#cap-g2", { opacity: 1, visibility: "visible" }, 2.48);
+    tl.to("#cap-g2-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 2.48);
+    tl.to("#cap-g2-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 2.63);
+    tl.to("#cap-g2-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 2.63);
+    tl.to("#cap-g2-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 2.87);
+    tl.to("#cap-g2-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 2.99);
+    tl.to("#cap-g2-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 3.55);
+    tl.to("#cap-g2-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 3.63);
+    tl.to("#cap-g2-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 4.12);
+    tl.to("#cap-g2", { opacity: 0, duration: 0.08, ease: "power2.in" }, 4.18);
+    tl.set("#cap-g2", { opacity: 0, visibility: "hidden" }, 4.26);
+    tl.set("#cap-g3", { opacity: 1, visibility: "visible" }, 4.48);
+    tl.to("#cap-g3-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 4.48);
+    tl.to("#cap-g3-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 4.79);
+    tl.to("#cap-g3-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 4.8);
+    tl.to("#cap-g3-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 5.4);
+    tl.to("#cap-g3-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 5.4);
+    tl.to("#cap-g3-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 5.55);
+    tl.to("#cap-g3", { opacity: 0, duration: 0.08, ease: "power2.in" }, 5.56);
+    tl.set("#cap-g3", { opacity: 0, visibility: "hidden" }, 5.64);
+    tl.set("#cap-g4", { opacity: 1, visibility: "visible" }, 5.66);
+    tl.to("#cap-g4-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 5.66);
+    tl.to("#cap-g4-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 5.84);
+    tl.to("#cap-g4-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 5.84);
+    tl.to("#cap-g4-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 6.03);
+    tl.to("#cap-g4-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 6.03);
+    tl.to("#cap-g4-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 6.53);
+    tl.to("#cap-g4", { opacity: 0, duration: 0.08, ease: "power2.in" }, 6.59);
+    tl.set("#cap-g4", { opacity: 0, visibility: "hidden" }, 6.67);
+    tl.set("#cap-g5", { opacity: 1, visibility: "visible" }, 6.98);
+    tl.to("#cap-g5-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 6.98);
+    tl.to("#cap-g5-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 7.61);
+    tl.to("#cap-g5-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 7.61);
+    tl.to("#cap-g5-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 7.79);
+    tl.to("#cap-g5-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 7.79);
+    tl.to("#cap-g5-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 7.97);
+    tl.to("#cap-g5-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 7.97);
+    tl.to("#cap-g5-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 8.8);
+    tl.to("#cap-g5", { opacity: 0, duration: 0.08, ease: "power2.in" }, 8.7);
+    tl.set("#cap-g5", { opacity: 0, visibility: "hidden" }, 8.78);
+    tl.set("#cap-g6", { opacity: 1, visibility: "visible" }, 8.8);
+    tl.to("#cap-g6-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 8.8);
+    tl.to("#cap-g6-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 8.89);
+    tl.to("#cap-g6-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 9.01);
+    tl.to("#cap-g6-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 9.42);
+    tl.to("#cap-g6-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 9.42);
+    tl.to("#cap-g6-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 9.67);
+    tl.to("#cap-g6-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 9.79);
+    tl.to("#cap-g6-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 9.98);
+    tl.to("#cap-g6", { opacity: 0, duration: 0.08, ease: "power2.in" }, 9.88);
+    tl.set("#cap-g6", { opacity: 0, visibility: "hidden" }, 9.96);
+    tl.set("#cap-g7", { opacity: 1, visibility: "visible" }, 9.98);
+    tl.to("#cap-g7-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 9.98);
+    tl.to("#cap-g7-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 10.46);
+    tl.to("#cap-g7-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 10.46);
+    tl.to("#cap-g7-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 10.67);
+    tl.to("#cap-g7-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 10.67);
+    tl.to("#cap-g7-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 10.92);
+    tl.to("#cap-g7", { opacity: 0, duration: 0.08, ease: "power2.in" }, 10.98);
+    tl.set("#cap-g7", { opacity: 0, visibility: "hidden" }, 11.06);
+    tl.set("#cap-g8", { opacity: 1, visibility: "visible" }, 11.28);
+    tl.to("#cap-g8-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 11.28);
+    tl.to("#cap-g8-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 11.6);
+    tl.to("#cap-g8-w1", { color: "#20BBE8", duration: 0.018, ease: "none" }, 11.8);
+    tl.to("#cap-g8-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 11.84);
+    tl.to("#cap-g8-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 11.84);
+    tl.to("#cap-g8-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 12.4);
+    tl.to("#cap-g8-w3", { color: "#20BBE8", duration: 0.036, ease: "none" }, 12.4);
+    tl.to("#cap-g8-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 12.48);
+    tl.to("#cap-g8", { opacity: 0, duration: 0.08, ease: "power2.in" }, 12.38);
+    tl.set("#cap-g8", { opacity: 0, visibility: "hidden" }, 12.46);
+    tl.set("#cap-g9", { opacity: 1, visibility: "visible" }, 12.48);
+    tl.to("#cap-g9-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 12.48);
+    tl.to("#cap-g9-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 13.32);
+    tl.to("#cap-g9-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 13.32);
+    tl.to("#cap-g9-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 13.52);
+    tl.to("#cap-g9-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 13.52);
+    tl.to("#cap-g9-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 13.91);
+    tl.to("#cap-g9-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 14.03);
+    tl.to("#cap-g9-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 14.18);
+    tl.to("#cap-g9", { opacity: 0, duration: 0.08, ease: "power2.in" }, 14.08);
+    tl.set("#cap-g9", { opacity: 0, visibility: "hidden" }, 14.16);
+    tl.set("#cap-g10", { opacity: 1, visibility: "visible" }, 14.18);
+    tl.to("#cap-g10-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 14.18);
+    tl.to("#cap-g10-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 14.79);
+    tl.to("#cap-g10-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 14.79);
+    tl.to("#cap-g10-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 15.05);
+    tl.to("#cap-g10-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 15.05);
+    tl.to("#cap-g10-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 15.31);
+    tl.to("#cap-g10-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 15.31);
+    tl.to("#cap-g10-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 15.41);
+    tl.to("#cap-g10", { opacity: 0, duration: 0.08, ease: "power2.in" }, 15.43);
+    tl.set("#cap-g10", { opacity: 0, visibility: "hidden" }, 15.51);
+    tl.set("#cap-g11", { opacity: 1, visibility: "visible" }, 15.53);
+    tl.to("#cap-g11-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 15.53);
+    tl.to("#cap-g11-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 16.12);
+    tl.to("#cap-g11-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 16.12);
+    tl.to("#cap-g11-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 16.4);
+    tl.to("#cap-g11-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 16.4);
+    tl.to("#cap-g11-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 17.03);
+    tl.to("#cap-g11", { opacity: 0, duration: 0.08, ease: "power2.in" }, 16.93);
+    tl.set("#cap-g11", { opacity: 0, visibility: "hidden" }, 17.01);
+    tl.set("#cap-g12", { opacity: 1, visibility: "visible" }, 17.03);
+    tl.to("#cap-g12-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 17.03);
+    tl.to("#cap-g12-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 17.2);
+    tl.to("#cap-g12-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 17.2);
+    tl.to("#cap-g12-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 17.43);
+    tl.to("#cap-g12-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 17.43);
+    tl.to("#cap-g12-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 17.96);
+    tl.to("#cap-g12-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 17.96);
+    tl.to("#cap-g12-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 18.08);
+    tl.to("#cap-g12", { opacity: 0, duration: 0.08, ease: "power2.in" }, 17.98);
+    tl.set("#cap-g12", { opacity: 0, visibility: "hidden" }, 18.06);
+    tl.set("#cap-g13", { opacity: 1, visibility: "visible" }, 18.08);
+    tl.to("#cap-g13-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 18.08);
+    tl.to("#cap-g13-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 18.37);
+    tl.to("#cap-g13-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 18.37);
+    tl.to("#cap-g13-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 18.79);
+    tl.to("#cap-g13-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 18.8);
+    tl.to("#cap-g13-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 19.36);
+    tl.to("#cap-g13-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 19.36);
+    tl.to("#cap-g13-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 19.68);
+    tl.to("#cap-g13", { opacity: 0, duration: 0.08, ease: "power2.in" }, 19.58);
+    tl.set("#cap-g13", { opacity: 0, visibility: "hidden" }, 19.66);
+    tl.set("#cap-g14", { opacity: 1, visibility: "visible" }, 19.68);
+    tl.to("#cap-g14-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 19.68);
+    tl.to("#cap-g14-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 20.28);
+    tl.to("#cap-g14-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 20.49);
+    tl.to("#cap-g14-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 20.63);
+    tl.to("#cap-g14-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 20.63);
+    tl.to("#cap-g14-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 21.52);
+    tl.to("#cap-g14", { opacity: 0, duration: 0.08, ease: "power2.in" }, 21.42);
+    tl.set("#cap-g14", { opacity: 0, visibility: "hidden" }, 21.5);
+    tl.set("#cap-g15", { opacity: 1, visibility: "visible" }, 21.52);
+    tl.to("#cap-g15-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 21.52);
+    tl.to("#cap-g15-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 21.83);
+    tl.to("#cap-g15-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 21.91);
+    tl.to("#cap-g15-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 22.18);
+    tl.to("#cap-g15-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 22.18);
+    tl.to("#cap-g15-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 22.96);
+    tl.to("#cap-g15", { opacity: 0, duration: 0.08, ease: "power2.in" }, 22.86);
+    tl.set("#cap-g15", { opacity: 0, visibility: "hidden" }, 22.94);
+    tl.set("#cap-g16", { opacity: 1, visibility: "visible" }, 22.96);
+    tl.to("#cap-g16-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 22.96);
+    tl.to("#cap-g16-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 23.13);
+    tl.to("#cap-g16-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 23.27);
+    tl.to("#cap-g16-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 24.1);
+    tl.to("#cap-g16-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 24.1);
+    tl.to("#cap-g16-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 25.2);
+    tl.to("#cap-g16", { opacity: 0, duration: 0.08, ease: "power2.in" }, 25.1);
+    tl.set("#cap-g16", { opacity: 0, visibility: "hidden" }, 25.18);
+    tl.set("#cap-g17", { opacity: 1, visibility: "visible" }, 25.2);
+    tl.to("#cap-g17-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 25.2);
+    tl.to("#cap-g17-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 25.4);
+    tl.to("#cap-g17-w1", { color: "#20BBE8", duration: 0.023, ease: "none" }, 25.4);
+    tl.to("#cap-g17-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 25.45);
+    tl.to("#cap-g17-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 25.45);
+    tl.to("#cap-g17-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 26.07);
+    tl.to("#cap-g17-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 26.07);
+    tl.to("#cap-g17-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 26.95);
+    tl.to("#cap-g17", { opacity: 0, duration: 0.08, ease: "power2.in" }, 26.85);
+    tl.set("#cap-g17", { opacity: 0, visibility: "hidden" }, 26.93);
+    tl.set("#cap-g18", { opacity: 1, visibility: "visible" }, 26.95);
+    tl.to("#cap-g18-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 26.95);
+    tl.to("#cap-g18-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 27.29);
+    tl.to("#cap-g18-w1", { color: "#20BBE8", duration: 0.027, ease: "none" }, 27.41);
+    tl.to("#cap-g18-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 27.47);
+    tl.to("#cap-g18-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 27.47);
+    tl.to("#cap-g18-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 27.64);
+    tl.to("#cap-g18-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 27.64);
+    tl.to("#cap-g18-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 28.07);
+    tl.to("#cap-g18", { opacity: 0, duration: 0.08, ease: "power2.in" }, 28.09);
+    tl.set("#cap-g18", { opacity: 0, visibility: "hidden" }, 28.17);
+    tl.set("#cap-g19", { opacity: 1, visibility: "visible" }, 28.19);
+    tl.to("#cap-g19-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 28.19);
+    tl.to("#cap-g19-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 28.34);
+    tl.to("#cap-g19-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 28.34);
+    tl.to("#cap-g19-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 28.59);
+    tl.to("#cap-g19-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 28.59);
+    tl.to("#cap-g19-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 28.76);
+    tl.to("#cap-g19-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 28.77);
+    tl.to("#cap-g19-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 29.21);
+    tl.to("#cap-g19", { opacity: 0, duration: 0.08, ease: "power2.in" }, 29.11);
+    tl.set("#cap-g19", { opacity: 0, visibility: "hidden" }, 29.19);
+    tl.set("#cap-g20", { opacity: 1, visibility: "visible" }, 29.21);
+    tl.to("#cap-g20-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 29.21);
+    tl.to("#cap-g20-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 29.92);
+    tl.to("#cap-g20-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 29.92);
+    tl.to("#cap-g20-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 30.06);
+    tl.to("#cap-g20-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 30.11);
+    tl.to("#cap-g20-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 30.35);
+    tl.to("#cap-g20-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 30.35);
+    tl.to("#cap-g20-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 31);
+    tl.to("#cap-g20", { opacity: 0, duration: 0.08, ease: "power2.in" }, 30.9);
+    tl.set("#cap-g20", { opacity: 0, visibility: "hidden" }, 30.98);
+    tl.set("#cap-g21", { opacity: 1, visibility: "visible" }, 31);
+    tl.to("#cap-g21-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 31);
+    tl.to("#cap-g21-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 31.21);
+    tl.to("#cap-g21-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 31.21);
+    tl.to("#cap-g21-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 31.41);
+    tl.to("#cap-g21-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 31.41);
+    tl.to("#cap-g21-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 31.69);
+    tl.to("#cap-g21-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 31.69);
+    tl.to("#cap-g21-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 32.31);
+    tl.to("#cap-g21", { opacity: 0, duration: 0.08, ease: "power2.in" }, 32.21);
+    tl.set("#cap-g21", { opacity: 0, visibility: "hidden" }, 32.29);
+    tl.set("#cap-g22", { opacity: 1, visibility: "visible" }, 32.31);
+    tl.to("#cap-g22-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 32.31);
+    tl.to("#cap-g22-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 32.62);
+    tl.to("#cap-g22-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 32.62);
+    tl.to("#cap-g22-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 33);
+    tl.to("#cap-g22", { opacity: 0, duration: 0.08, ease: "power2.in" }, 33.06);
+    tl.set("#cap-g22", { opacity: 0, visibility: "hidden" }, 33.14);
+    tl.set("#cap-g23", { opacity: 1, visibility: "visible" }, 33.21);
+    tl.to("#cap-g23-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 33.21);
+    tl.to("#cap-g23-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 33.32);
+    tl.to("#cap-g23-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 33.32);
+    tl.to("#cap-g23-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 34.2);
+    tl.to("#cap-g23", { opacity: 0, duration: 0.08, ease: "power2.in" }, 34.1);
+    tl.set("#cap-g23", { opacity: 0, visibility: "hidden" }, 34.18);
+    tl.set("#cap-g24", { opacity: 1, visibility: "visible" }, 34.2);
+    tl.to("#cap-g24-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 34.2);
+    tl.to("#cap-g24-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 34.82);
+    tl.to("#cap-g24-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 34.83);
+    tl.to("#cap-g24-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 35.4);
+    tl.to("#cap-g24", { opacity: 0, duration: 0.08, ease: "power2.in" }, 35.3);
+    tl.set("#cap-g24", { opacity: 0, visibility: "hidden" }, 35.38);
+    tl.set("#cap-g25", { opacity: 1, visibility: "visible" }, 35.4);
+    tl.to("#cap-g25-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 35.4);
+    tl.to("#cap-g25-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 36);
+    tl.to("#cap-g25-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 36);
+    tl.to("#cap-g25-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 36.58);
+    tl.to("#cap-g25-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 36.63);
+    tl.to("#cap-g25-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 37.12);
+    tl.to("#cap-g25", { opacity: 0, duration: 0.08, ease: "power2.in" }, 37.18);
+    tl.set("#cap-g25", { opacity: 0, visibility: "hidden" }, 37.26);
+    tl.set("#cap-g26", { opacity: 1, visibility: "visible" }, 37.41);
+    tl.to("#cap-g26-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 37.41);
+    tl.to("#cap-g26-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 37.71);
+    tl.to("#cap-g26-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 37.79);
+    tl.to("#cap-g26-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 38.03);
+    tl.to("#cap-g26-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 38.03);
+    tl.to("#cap-g26-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 38.12);
+    tl.to("#cap-g26-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 38.12);
+    tl.to("#cap-g26-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 38.58);
+    tl.to("#cap-g26", { opacity: 0, duration: 0.08, ease: "power2.in" }, 38.48);
+    tl.set("#cap-g26", { opacity: 0, visibility: "hidden" }, 38.56);
+    tl.set("#cap-g27", { opacity: 1, visibility: "visible" }, 38.58);
+    tl.to("#cap-g27-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 38.58);
+    tl.to("#cap-g27-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 38.94);
+    tl.to("#cap-g27-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 38.94);
+    tl.to("#cap-g27-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 40);
+    tl.to("#cap-g27", { opacity: 0, duration: 0.08, ease: "power2.in" }, 40.04);
+    tl.set("#cap-g27", { opacity: 0, visibility: "hidden" }, 40.12);
+    tl.set("#cap-g28", { opacity: 1, visibility: "visible" }, 40.14);
+    tl.to("#cap-g28-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 40.14);
+    tl.to("#cap-g28-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 40.28);
+    tl.to("#cap-g28-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 40.28);
+    tl.to("#cap-g28-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 40.42);
+    tl.to("#cap-g28-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 40.42);
+    tl.to("#cap-g28-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 40.94);
+    tl.to("#cap-g28-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 40.94);
+    tl.to("#cap-g28-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 41.75);
+    tl.to("#cap-g28", { opacity: 0, duration: 0.08, ease: "power2.in" }, 41.65);
+    tl.set("#cap-g28", { opacity: 0, visibility: "hidden" }, 41.73);
+    tl.set("#cap-g29", { opacity: 1, visibility: "visible" }, 41.75);
+    tl.to("#cap-g29-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 41.75);
+    tl.to("#cap-g29-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 42.03);
+    tl.to("#cap-g29-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 42.03);
+    tl.to("#cap-g29-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 42.32);
+    tl.to("#cap-g29-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 42.33);
+    tl.to("#cap-g29-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 43.13);
+    tl.to("#cap-g29", { opacity: 0, duration: 0.08, ease: "power2.in" }, 43.03);
+    tl.set("#cap-g29", { opacity: 0, visibility: "hidden" }, 43.11);
+    tl.set("#cap-g30", { opacity: 1, visibility: "visible" }, 43.13);
+    tl.to("#cap-g30-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 43.13);
+    tl.to("#cap-g30-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 43.27);
+    tl.to("#cap-g30-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 43.27);
+    tl.to("#cap-g30-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 43.71);
+    tl.to("#cap-g30-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 43.71);
+    tl.to("#cap-g30-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 44.12);
+    tl.to("#cap-g30", { opacity: 0, duration: 0.08, ease: "power2.in" }, 44.18);
+    tl.set("#cap-g30", { opacity: 0, visibility: "hidden" }, 44.26);
+    tl.set("#cap-g31", { opacity: 1, visibility: "visible" }, 44.48);
+    tl.to("#cap-g31-w0", { color: "#20BBE8", duration: 0.036, ease: "none" }, 44.48);
+    tl.to("#cap-g31-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 44.56);
+    tl.to("#cap-g31-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 44.56);
+    tl.to("#cap-g31-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 45.11);
+    tl.to("#cap-g31-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 45.11);
+    tl.to("#cap-g31-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 45.43);
+    tl.to("#cap-g31-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 45.43);
+    tl.to("#cap-g31-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 45.98);
+    tl.to("#cap-g31", { opacity: 0, duration: 0.08, ease: "power2.in" }, 45.88);
+    tl.set("#cap-g31", { opacity: 0, visibility: "hidden" }, 45.96);
+    tl.set("#cap-g32", { opacity: 1, visibility: "visible" }, 45.98);
+    tl.to("#cap-g32-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 45.98);
+    tl.to("#cap-g32-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 46.14);
+    tl.to("#cap-g32-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 46.14);
+    tl.to("#cap-g32-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 46.53);
+    tl.to("#cap-g32", { opacity: 0, duration: 0.08, ease: "power2.in" }, 46.59);
+    tl.set("#cap-g32", { opacity: 0, visibility: "hidden" }, 46.67);
+    tl.set("#cap-g33", { opacity: 1, visibility: "visible" }, 47.11);
+    tl.to("#cap-g33-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 47.11);
+    tl.to("#cap-g33-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 47.47);
+    tl.to("#cap-g33-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 47.47);
+    tl.to("#cap-g33-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 48);
+    tl.to("#cap-g33", { opacity: 0, duration: 0.08, ease: "power2.in" }, 48.06);
+    tl.set("#cap-g33", { opacity: 0, visibility: "hidden" }, 48.14);
+    tl.set("#cap-g34", { opacity: 1, visibility: "visible" }, 48.2);
+    tl.to("#cap-g34-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 48.2);
+    tl.to("#cap-g34-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 48.31);
+    tl.to("#cap-g34-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 48.31);
+    tl.to("#cap-g34-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 48.78);
+    tl.to("#cap-g34-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 48.78);
+    tl.to("#cap-g34-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 49.55);
+    tl.to("#cap-g34", { opacity: 0, duration: 0.08, ease: "power2.in" }, 49.53);
+    tl.set("#cap-g34", { opacity: 0, visibility: "hidden" }, 49.61);
+    tl.set("#cap-g35", { opacity: 1, visibility: "visible" }, 49.63);
+    tl.to("#cap-g35-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 49.63);
+    tl.to("#cap-g35-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 50.09);
+    tl.to("#cap-g35-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 50.21);
+    tl.to("#cap-g35-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 50.43);
+    tl.to("#cap-g35-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 50.43);
+    tl.to("#cap-g35-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 50.58);
+    tl.to("#cap-g35-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 50.58);
+    tl.to("#cap-g35-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 51.05);
+    tl.to("#cap-g35", { opacity: 0, duration: 0.08, ease: "power2.in" }, 50.95);
+    tl.set("#cap-g35", { opacity: 0, visibility: "hidden" }, 51.03);
+    tl.set("#cap-g36", { opacity: 1, visibility: "visible" }, 51.05);
+    tl.to("#cap-g36-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 51.05);
+    tl.to("#cap-g36-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 51.27);
+    tl.to("#cap-g36-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 51.27);
+    tl.to("#cap-g36-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 51.58);
+    tl.to("#cap-g36-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 51.63);
+    tl.to("#cap-g36-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 52.12);
+    tl.to("#cap-g36-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 52.12);
+    tl.to("#cap-g36-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 52.48);
+    tl.to("#cap-g36", { opacity: 0, duration: 0.08, ease: "power2.in" }, 52.38);
+    tl.set("#cap-g36", { opacity: 0, visibility: "hidden" }, 52.46);
+    tl.set("#cap-g37", { opacity: 1, visibility: "visible" }, 52.48);
+    tl.to("#cap-g37-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 52.48);
+    tl.to("#cap-g37-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 53);
+    tl.to("#cap-g37-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 53);
+    tl.to("#cap-g37-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 53.21);
+    tl.to("#cap-g37-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 53.21);
+    tl.to("#cap-g37-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 53.51);
+    tl.to("#cap-g37-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 53.59);
+    tl.to("#cap-g37-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 54.53);
+    tl.to("#cap-g37", { opacity: 0, duration: 0.08, ease: "power2.in" }, 54.43);
+    tl.set("#cap-g37", { opacity: 0, visibility: "hidden" }, 54.51);
+    tl.set("#cap-g38", { opacity: 1, visibility: "visible" }, 54.53);
+    tl.to("#cap-g38-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 54.53);
+    tl.to("#cap-g38-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 54.68);
+    tl.to("#cap-g38-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 54.68);
+    tl.to("#cap-g38-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 55.29);
+    tl.to("#cap-g38-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 55.29);
+    tl.to("#cap-g38-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 55.67);
+    tl.to("#cap-g38-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 55.67);
+    tl.to("#cap-g38-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 56.27);
+    tl.to("#cap-g38", { opacity: 0, duration: 0.08, ease: "power2.in" }, 56.17);
+    tl.set("#cap-g38", { opacity: 0, visibility: "hidden" }, 56.25);
+    tl.set("#cap-g39", { opacity: 1, visibility: "visible" }, 56.27);
+    tl.to("#cap-g39-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 56.27);
+    tl.to("#cap-g39-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 56.51);
+    tl.to("#cap-g39-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 56.51);
+    tl.to("#cap-g39-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 56.89);
+    tl.to("#cap-g39-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 56.89);
+    tl.to("#cap-g39-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 57.13);
+    tl.to("#cap-g39", { opacity: 0, duration: 0.08, ease: "power2.in" }, 57.03);
+    tl.set("#cap-g39", { opacity: 0, visibility: "hidden" }, 57.11);
+    tl.set("#cap-g40", { opacity: 1, visibility: "visible" }, 57.13);
+    tl.to("#cap-g40-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 57.13);
+    tl.to("#cap-g40-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 57.61);
+    tl.to("#cap-g40-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 57.61);
+    tl.to("#cap-g40-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 57.85);
+    tl.to("#cap-g40-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 57.85);
+    tl.to("#cap-g40-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 57.99);
+    tl.to("#cap-g40-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 58);
+    tl.to("#cap-g40-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 58.15);
+    tl.to("#cap-g40", { opacity: 0, duration: 0.08, ease: "power2.in" }, 58.05);
+    tl.set("#cap-g40", { opacity: 0, visibility: "hidden" }, 58.13);
+    tl.set("#cap-g41", { opacity: 1, visibility: "visible" }, 58.15);
+    tl.to("#cap-g41-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 58.15);
+    tl.to("#cap-g41-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 58.41);
+    tl.to("#cap-g41-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 58.45);
+    tl.to("#cap-g41-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 59.12);
+    tl.to("#cap-g41-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 59.12);
+    tl.to("#cap-g41-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 59.27);
+    tl.to("#cap-g41-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 59.27);
+    tl.to("#cap-g41-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 59.49);
+    tl.to("#cap-g41", { opacity: 0, duration: 0.08, ease: "power2.in" }, 59.51);
+    tl.set("#cap-g41", { opacity: 0, visibility: "hidden" }, 59.59);
+    tl.set("#cap-g42", { opacity: 1, visibility: "visible" }, 59.61);
+    tl.to("#cap-g42-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 59.61);
+    tl.to("#cap-g42-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 60.27);
+    tl.to("#cap-g42-w1", { color: "#20BBE8", duration: 0.036, ease: "none" }, 60.39);
+    tl.to("#cap-g42-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 60.47);
+    tl.to("#cap-g42-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 60.47);
+    tl.to("#cap-g42-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 60.98);
+    tl.to("#cap-g42", { opacity: 0, duration: 0.08, ease: "power2.in" }, 60.9);
+    tl.set("#cap-g42", { opacity: 0, visibility: "hidden" }, 60.98);
+    tl.set("#cap-g43", { opacity: 1, visibility: "visible" }, 61);
+    tl.to("#cap-g43-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 61);
+    tl.to("#cap-g43-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 62);
+    tl.to("#cap-g43-w1", { color: "#20BBE8", duration: 0.023, ease: "none" }, 62.02);
+    tl.to("#cap-g43-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 62.07);
+    tl.to("#cap-g43-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 62.21);
+    tl.to("#cap-g43-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 62.36);
+    tl.to("#cap-g43-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 62.36);
+    tl.to("#cap-g43-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 63.1);
+    tl.to("#cap-g43", { opacity: 0, duration: 0.08, ease: "power2.in" }, 63);
+    tl.set("#cap-g43", { opacity: 0, visibility: "hidden" }, 63.08);
+    tl.set("#cap-g44", { opacity: 1, visibility: "visible" }, 63.1);
+    tl.to("#cap-g44-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 63.1);
+    tl.to("#cap-g44-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 63.24);
+    tl.to("#cap-g44-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 63.24);
+    tl.to("#cap-g44-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 63.55);
+    tl.to("#cap-g44-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 63.63);
+    tl.to("#cap-g44-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 63.75);
+    tl.to("#cap-g44-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 63.75);
+    tl.to("#cap-g44-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 64.34);
+    tl.to("#cap-g44", { opacity: 0, duration: 0.08, ease: "power2.in" }, 64.24);
+    tl.set("#cap-g44", { opacity: 0, visibility: "hidden" }, 64.32);
+    tl.set("#cap-g45", { opacity: 1, visibility: "visible" }, 64.34);
+    tl.to("#cap-g45-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 64.34);
+    tl.to("#cap-g45-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 64.71);
+    tl.to("#cap-g45-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 64.71);
+    tl.to("#cap-g45-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 65.44);
+    tl.to("#cap-g45-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 65.44);
+    tl.to("#cap-g45-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 66.11);
+    tl.to("#cap-g45", { opacity: 0, duration: 0.08, ease: "power2.in" }, 66.17);
+    tl.set("#cap-g45", { opacity: 0, visibility: "hidden" }, 66.25);
+    tl.set("#cap-g46", { opacity: 1, visibility: "visible" }, 66.48);
+    tl.to("#cap-g46-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 66.48);
+    tl.to("#cap-g46-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 66.83);
+    tl.to("#cap-g46-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 66.86);
+    tl.to("#cap-g46-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 66.98);
+    tl.to("#cap-g46-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 66.98);
+    tl.to("#cap-g46-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 67.43);
+    tl.to("#cap-g46-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 67.43);
+    tl.to("#cap-g46-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 67.55);
+    tl.to("#cap-g46", { opacity: 0, duration: 0.08, ease: "power2.in" }, 67.56);
+    tl.set("#cap-g46", { opacity: 0, visibility: "hidden" }, 67.64);
+    tl.set("#cap-g47", { opacity: 1, visibility: "visible" }, 67.66);
+    tl.to("#cap-g47-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 67.66);
+    tl.to("#cap-g47-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 67.88);
+    tl.to("#cap-g47-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 67.88);
+    tl.to("#cap-g47-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 68.19);
+    tl.to("#cap-g47-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 68.19);
+    tl.to("#cap-g47-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 68.49);
+    tl.to("#cap-g47", { opacity: 0, duration: 0.08, ease: "power2.in" }, 68.55);
+    tl.set("#cap-g47", { opacity: 0, visibility: "hidden" }, 68.63);
+    tl.set("#cap-g48", { opacity: 1, visibility: "visible" }, 69.11);
+    tl.to("#cap-g48-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 69.11);
+    tl.to("#cap-g48-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 69.3);
+    tl.to("#cap-g48-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 69.3);
+    tl.to("#cap-g48-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 69.56);
+    tl.to("#cap-g48-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 69.56);
+    tl.to("#cap-g48-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 69.75);
+    tl.to("#cap-g48-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 69.75);
+    tl.to("#cap-g48-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 70.01);
+    tl.to("#cap-g48", { opacity: 0, duration: 0.08, ease: "power2.in" }, 69.91);
+    tl.set("#cap-g48", { opacity: 0, visibility: "hidden" }, 69.99);
+    tl.set("#cap-g49", { opacity: 1, visibility: "visible" }, 70.01);
+    tl.to("#cap-g49-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 70.01);
+    tl.to("#cap-g49-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 70.59);
+    tl.to("#cap-g49-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 70.81);
+    tl.to("#cap-g49-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 71.01);
+    tl.to("#cap-g49-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 71.01);
+    tl.to("#cap-g49-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 71.19);
+    tl.to("#cap-g49-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 71.31);
+    tl.to("#cap-g49-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 71.61);
+    tl.to("#cap-g49", { opacity: 0, duration: 0.08, ease: "power2.in" }, 71.55);
+    tl.set("#cap-g49", { opacity: 0, visibility: "hidden" }, 71.63);
+    tl.set("#cap-g50", { opacity: 1, visibility: "visible" }, 71.65);
+    tl.to("#cap-g50-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 71.65);
+    tl.to("#cap-g50-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 72.69);
+    tl.to("#cap-g50-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 72.81);
+    tl.to("#cap-g50-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 73.09);
+    tl.to("#cap-g50-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 73.14);
+    tl.to("#cap-g50-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 73.79);
+    tl.to("#cap-g50", { opacity: 0, duration: 0.08, ease: "power2.in" }, 73.69);
+    tl.set("#cap-g50", { opacity: 0, visibility: "hidden" }, 73.77);
+    tl.set("#cap-g51", { opacity: 1, visibility: "visible" }, 73.79);
+    tl.to("#cap-g51-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 73.79);
+    tl.to("#cap-g51-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 73.99);
+    tl.to("#cap-g51-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 73.99);
+    tl.to("#cap-g51-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 74.71);
+    tl.to("#cap-g51-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 74.71);
+    tl.to("#cap-g51-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 75.08);
+    tl.to("#cap-g51-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 75.08);
+    tl.to("#cap-g51-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 75.46);
+    tl.to("#cap-g51", { opacity: 0, duration: 0.08, ease: "power2.in" }, 75.41);
+    tl.set("#cap-g51", { opacity: 0, visibility: "hidden" }, 75.49);
+    tl.set("#cap-g52", { opacity: 1, visibility: "visible" }, 75.51);
+    tl.to("#cap-g52-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 75.51);
+    tl.to("#cap-g52-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 76.14);
+    tl.to("#cap-g52-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 76.4);
+    tl.to("#cap-g52-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 76.71);
+    tl.to("#cap-g52-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 76.71);
+    tl.to("#cap-g52-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 77.58);
+    tl.to("#cap-g52", { opacity: 0, duration: 0.08, ease: "power2.in" }, 77.48);
+    tl.set("#cap-g52", { opacity: 0, visibility: "hidden" }, 77.56);
+    tl.set("#cap-g53", { opacity: 1, visibility: "visible" }, 77.58);
+    tl.to("#cap-g53-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 77.58);
+    tl.to("#cap-g53-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 77.87);
+    tl.to("#cap-g53-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 77.87);
+    tl.to("#cap-g53-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 78.23);
+    tl.to("#cap-g53-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 78.23);
+    tl.to("#cap-g53-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 78.45);
+    tl.to("#cap-g53-w3", { color: "#20BBE8", duration: 0.04, ease: "none" }, 78.45);
+    tl.to("#cap-g53-w3", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 78.81);
+    tl.to("#cap-g53", { opacity: 0, duration: 0.08, ease: "power2.in" }, 78.71);
+    tl.set("#cap-g53", { opacity: 0, visibility: "hidden" }, 78.79);
+    tl.set("#cap-g54", { opacity: 1, visibility: "visible" }, 78.81);
+    tl.to("#cap-g54-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 78.81);
+    tl.to("#cap-g54-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 79.07);
+    tl.to("#cap-g54-w1", { color: "#20BBE8", duration: 0.04, ease: "none" }, 79.19);
+    tl.to("#cap-g54-w1", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 79.54);
+    tl.to("#cap-g54-w2", { color: "#20BBE8", duration: 0.04, ease: "none" }, 79.54);
+    tl.to("#cap-g54-w2", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 80.18);
+    tl.to("#cap-g54", { opacity: 0, duration: 0.08, ease: "power2.in" }, 80.08);
+    tl.set("#cap-g54", { opacity: 0, visibility: "hidden" }, 80.16);
+    tl.set("#cap-g55", { opacity: 1, visibility: "visible" }, 80.18);
+    tl.to("#cap-g55-w0", { color: "#20BBE8", duration: 0.04, ease: "none" }, 80.18);
+    tl.to("#cap-g55-w0", { color: "#FFFFFF", duration: 0.06, ease: "none" }, 80.33);
+    tl.to("#cap-g55", { opacity: 0, duration: 0.08, ease: "power2.in" }, 80.5);
+    tl.set("#cap-g55", { opacity: 0, visibility: "hidden" }, 80.58);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

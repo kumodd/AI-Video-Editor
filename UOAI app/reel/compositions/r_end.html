@@ -1,0 +1,114 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .re-bg {
+      position: absolute;
+      inset: 0;
+      background: var(--color-navy, #091428);
+    }
+    .re-aura {
+      position: absolute;
+      left: 140px;
+      top: 290px;
+      width: 800px;
+      height: 800px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(32, 187, 232, 0.22) 0%, rgba(9, 20, 40, 0) 68%);
+    }
+    .re-lockup {
+      position: absolute;
+      left: 96px;
+      top: 370px;
+      width: 888px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      z-index: 5;
+    }
+    .re-icon-wrap {
+      width: 196px;
+      height: 196px;
+      border-radius: 44px;
+      overflow: hidden;
+      border: 3px solid rgba(32, 187, 232, 0.55);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+    }
+    .re-icon {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    .re-name {
+      margin-top: 40px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 78px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: #FFFFFF;
+      line-height: 1.04;
+    }
+    .re-sub {
+      margin-top: 24px;
+      font-family: 'Inter', sans-serif;
+      font-size: 38px;
+      font-weight: 500;
+      color: #C7D9EC;
+    }
+    .re-play {
+      margin-top: 48px;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 38px;
+      border-radius: 999px;
+      background: #20BBE8;
+      color: #091428;
+      font-family: 'Outfit', sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .re-api {
+      margin-top: 24px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #7DB8DA;
+    }
+  </style>
+
+  <div id="root" data-composition-id="r_end" data-width="1080" data-height="1920">
+    <div class="re-bg" data-layout-ignore></div>
+    <div class="re-aura" data-layout-ignore></div>
+
+    <div id="re-lockup" class="re-lockup" data-hold="true">
+      <div id="re-icon-wrap" class="re-icon-wrap">
+        <img id="re-icon" class="re-icon" src="assets/brand/icon-512x512.png" alt="UOAI Provider icon" />
+      </div>
+      <div id="re-name" class="re-name">UOAI PROVIDER</div>
+      <div id="re-sub" class="re-sub" data-var-text="end-subline">Private. Local. On-Device AI.</div>
+      <div id="re-play" class="re-play" data-var-text="end-store">Available on Google Play.</div>
+      <div id="re-api" class="re-api" data-var-text="api-url">127.0.0.1:8765/v1</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Clean precision settle on frame 0..0.45s, then holds dead still through 3.80s (3.35s hold!)
+    tl.fromTo("#re-icon-wrap", { scale: 0.88 }, { scale: 1, duration: 0.42, ease: "expo.out" }, 0);
+    tl.fromTo("#re-name", { opacity: 0.2, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.28, ease: "power4.out" }, 0.06);
+    tl.fromTo("#re-sub", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power2.out" }, 0.24);
+    tl.fromTo("#re-play", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.30, ease: "expo.out" }, 0.36);
+    tl.fromTo("#re-api", { opacity: 0 }, { opacity: 1, duration: 0.24, ease: "power2.out" }, 0.50);
+
+    window.__timelines["r_end"] = tl;
+  </script>
+</template>
