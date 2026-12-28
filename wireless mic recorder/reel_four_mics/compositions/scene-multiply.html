@@ -1,0 +1,162 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F8F7F4);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    .s2-headline {
+      position: absolute;
+      left: 60px;
+      right: 60px;
+      top: 198px;
+      text-align: center;
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 60px;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: #111318;
+      text-transform: uppercase;
+      z-index: 3;
+    }
+    .s2-hl {
+      display: inline-block;
+      background: #10B981;
+      color: #111318;
+      padding: 4px 18px 8px 18px;
+      border: 5px solid #111318;
+      border-radius: 14px;
+      box-shadow: 7px 7px 0 #111318;
+      margin-top: 8px;
+    }
+    #s2-svg {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      z-index: 2;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-multiply" data-width="1080" data-height="1920">
+    <div id="s2-title" class="s2-headline">
+      1 CAMERA.<br><span class="s2-hl">UP TO 4 MICS.</span>
+    </div>
+
+    <svg id="s2-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+      <!-- Left: 1 Cobalt Camera Phone (visible immediately at cut!) -->
+      <g transform="translate(232, 740)">
+        <g id="s2-camera">
+          <rect x="-112" y="-194" width="240" height="404" rx="34" fill="#111318" />
+          <rect x="-124" y="-206" width="240" height="404" rx="34" fill="#2563EB" stroke="#111318" stroke-width="6" />
+          <rect x="-102" y="-176" width="196" height="276" rx="20" fill="#DBEAFE" stroke="#111318" stroke-width="5" />
+          <circle cx="-4" cy="-42" r="56" fill="#2563EB" stroke="#111318" stroke-width="6" />
+          <circle cx="-4" cy="-42" r="32" fill="#1E3A8A" stroke="#FFFFFF" stroke-width="5" />
+          <circle cx="-14" cy="-52" r="9" fill="#FFFFFF" />
+          <circle cx="62" cy="-140" r="10" fill="#EF4444" stroke="#111318" stroke-width="3" />
+          <text x="-4" y="150" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#FFFFFF">1 CAMERA</text>
+        </g>
+      </g>
+
+      <!-- Branching Connector Bracket -->
+      <g id="s2-branches" opacity="0">
+        <line x1="364" y1="740" x2="438" y2="740" stroke="#111318" stroke-width="9" stroke-linecap="round" />
+        <line x1="438" y1="588" x2="438" y2="892" stroke="#111318" stroke-width="9" stroke-linecap="round" />
+        <line x1="438" y1="588" x2="486" y2="588" stroke="#10B981" stroke-width="9" stroke-linecap="round" />
+        <line x1="438" y1="892" x2="486" y2="892" stroke="#8B5CF6" stroke-width="9" stroke-linecap="round" />
+      </g>
+
+      <!-- Right 2x2 Grid of 4 Color-Coded Android Mic Phones -->
+      <!-- MIC 1: Emerald -->
+      <g transform="translate(612, 588)">
+        <g id="s2-mic1">
+          <rect x="-98" y="-128" width="212" height="270" rx="28" fill="#111318" />
+          <rect x="-108" y="-138" width="212" height="270" rx="28" fill="#10B981" stroke="#111318" stroke-width="6" />
+          <rect x="-88" y="-116" width="172" height="176" rx="16" fill="#243E26" stroke="#111318" stroke-width="4" />
+          <g transform="translate(-2, -32)">
+            <rect x="-16" y="-36" width="32" height="48" rx="16" fill="#F4F3EA" />
+            <circle cx="14" cy="-24" r="7.5" fill="#EF4444" stroke="#243E26" stroke-width="3" />
+            <path d="M-24,-2 A24,24 0 0,0 24,-2" fill="none" stroke="#F4F3EA" stroke-width="6.5" stroke-linecap="round" />
+            <line x1="0" y1="22" x2="0" y2="36" stroke="#F4F3EA" stroke-width="6.5" stroke-linecap="round" />
+          </g>
+          <text x="-2" y="102" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#111318">MIC 1</text>
+        </g>
+      </g>
+
+      <!-- MIC 2: Amber -->
+      <g transform="translate(868, 588)">
+        <g id="s2-mic2" opacity="0">
+          <rect x="-98" y="-128" width="212" height="270" rx="28" fill="#111318" />
+          <rect x="-108" y="-138" width="212" height="270" rx="28" fill="#F59E0B" stroke="#111318" stroke-width="6" />
+          <rect x="-88" y="-116" width="172" height="176" rx="16" fill="#243E26" stroke="#111318" stroke-width="4" />
+          <g transform="translate(-2, -32)">
+            <rect x="-16" y="-36" width="32" height="48" rx="16" fill="#F4F3EA" />
+            <circle cx="14" cy="-24" r="7.5" fill="#EF4444" stroke="#243E26" stroke-width="3" />
+            <path d="M-24,-2 A24,24 0 0,0 24,-2" fill="none" stroke="#F4F3EA" stroke-width="6.5" stroke-linecap="round" />
+            <line x1="0" y1="22" x2="0" y2="36" stroke="#F4F3EA" stroke-width="6.5" stroke-linecap="round" />
+          </g>
+          <text x="-2" y="102" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#111318">MIC 2</text>
+        </g>
+      </g>
+
+      <!-- MIC 3: Violet -->
+      <g transform="translate(612, 892)">
+        <g id="s2-mic3" opacity="0">
+          <rect x="-98" y="-128" width="212" height="270" rx="28" fill="#111318" />
+          <rect x="-108" y="-138" width="212" height="270" rx="28" fill="#8B5CF6" stroke="#111318" stroke-width="6" />
+          <rect x="-88" y="-116" width="172" height="176" rx="16" fill="#243E26" stroke="#111318" stroke-width="4" />
+          <g transform="translate(-2, -32)">
+            <rect x="-16" y="-36" width="32" height="48" rx="16" fill="#F4F3EA" />
+            <circle cx="14" cy="-24" r="7.5" fill="#EF4444" stroke="#243E26" stroke-width="3" />
+            <path d="M-24,-2 A24,24 0 0,0 24,-2" fill="none" stroke="#F4F3EA" stroke-width="6.5" stroke-linecap="round" />
+            <line x1="0" y1="22" x2="0" y2="36" stroke="#F4F3EA" stroke-width="6.5" stroke-linecap="round" />
+          </g>
+          <text x="-2" y="102" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#FFFFFF">MIC 3</text>
+        </g>
+      </g>
+
+      <!-- MIC 4: Coral -->
+      <g transform="translate(868, 892)">
+        <g id="s2-mic4" opacity="0">
+          <rect x="-98" y="-128" width="212" height="270" rx="28" fill="#111318" />
+          <rect x="-108" y="-138" width="212" height="270" rx="28" fill="#F43F5E" stroke="#111318" stroke-width="6" />
+          <rect x="-88" y="-116" width="172" height="176" rx="16" fill="#243E26" stroke="#111318" stroke-width="4" />
+          <g transform="translate(-2, -32)">
+            <rect x="-16" y="-36" width="32" height="48" rx="16" fill="#F4F3EA" />
+            <circle cx="14" cy="-24" r="7.5" fill="#EF4444" stroke="#243E26" stroke-width="3" />
+            <path d="M-24,-2 A24,24 0 0,0 24,-2" fill="none" stroke="#F4F3EA" stroke-width="6.5" stroke-linecap="round" />
+            <line x1="0" y1="22" x2="0" y2="36" stroke="#F4F3EA" stroke-width="6.5" stroke-linecap="round" />
+          </g>
+          <text x="-2" y="102" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#FFFFFF">MIC 4</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Title, Camera & MIC 1 present immediately at cut (zero blank seam frame!)
+      tl.fromTo("#s2-title", { y: -12, opacity: 1 }, { y: 0, opacity: 1, duration: 0.22, ease: "power4.out" }, 0.0);
+      tl.fromTo("#s2-camera", { x: -30, scale: 0.94 }, { x: 0, scale: 1, duration: 0.34, ease: "back.out(1.35)" }, 0.0);
+      tl.fromTo("#s2-mic1", { scale: 0.88 }, { scale: 1, duration: 0.30, ease: "back.out(1.4)" }, 0.06);
+
+      // Branches draw out as narration says "doesn't mean one microphone."
+      tl.fromTo("#s2-branches", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.28, ease: "power4.out" }, 1.56);
+
+      // Pop 4 mics briskly in sequence (matches SFX sfx-m1..m4!)
+      tl.fromTo("#s2-mic1", { scale: 1 }, { scale: 1.08, duration: 0.14, ease: "power3.out", immediateRender: false }, 1.66);
+      tl.fromTo("#s2-mic1", { scale: 1.08 }, { scale: 1, duration: 0.18, immediateRender: false }, 1.80);
+
+      tl.fromTo("#s2-mic2", { scale: 0.55, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.30, ease: "back.out(1.55)" }, 1.90);
+      tl.fromTo("#s2-mic3", { scale: 0.55, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.30, ease: "back.out(1.55)" }, 2.14);
+      tl.fromTo("#s2-mic4", { scale: 0.55, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.30, ease: "back.out(1.55)" }, 2.38);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-multiply"] = tl;
+    })();
+  </script>
+</template>

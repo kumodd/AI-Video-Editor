@@ -1,0 +1,1072 @@
+{
+  "version": 1,
+  "historyId": "be733a2c-8c71-4ee1-8c96-1d99ceba46d2",
+  "currentRevision": "8c0f8b6f-8d08-4155-97df-e5d36d5a850a",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/97/97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "CLAUDE.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/97/97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "SPEC.md": {
+      "hash": "b4730b65067d35370d11e08ab684baef66f3f58fa5ac8b9ae98edaabf11e70d2",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/b4/b4730b65067d35370d11e08ab684baef66f3f58fa5ac8b9ae98edaabf11e70d2"
+    },
+    "assets/audio/bgm.mp3": {
+      "hash": "6cba79a0a8bdf85eb77e08439841807651b9a65e473ce9e040bf634f65cb3e67",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/6c/6cba79a0a8bdf85eb77e08439841807651b9a65e473ce9e040bf634f65cb3e67"
+    },
+    "assets/audio/script3_raw.mp3": {
+      "hash": "d6adbf84b481af238d671e6e0865a3bb2ecb799542747a7339650ed80eb3347b",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/d6/d6adbf84b481af238d671e6e0865a3bb2ecb799542747a7339650ed80eb3347b"
+    },
+    "assets/audio/transcript.json": {
+      "hash": "19353d294d56733500bca2fb82519e65840803716146c6c845d8f410308eab3b",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/19/19353d294d56733500bca2fb82519e65840803716146c6c845d8f410308eab3b"
+    },
+    "assets/audio/voiceover.mp3": {
+      "hash": "2511d32700331738f6b0fe032806f6e8432eeffebd3201c2777a442d8d6d3105",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/25/2511d32700331738f6b0fe032806f6e8432eeffebd3201c2777a442d8d6d3105"
+    },
+    "assets/audio/words.json": {
+      "hash": "f02e56a1fbe11d6743aaca3ed1da05b544b116a9851b47c5b4ffe2bacc7572e6",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/f0/f02e56a1fbe11d6743aaca3ed1da05b544b116a9851b47c5b4ffe2bacc7572e6"
+    },
+    "assets/images/app-icon.png": {
+      "hash": "9ea7bfedcbe37548d73016bfb9db7b2347a9dba315324753eafbdc39cdf47d92",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/9e/9ea7bfedcbe37548d73016bfb9db7b2347a9dba315324753eafbdc39cdf47d92"
+    },
+    "assets/sfx/camera-shutter.mp3": {
+      "hash": "c2b24b94b43812f4aa02063ad8c46b9d0d5b3d0a4bda1756b0af051c4c53b1c5",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/c2/c2b24b94b43812f4aa02063ad8c46b9d0d5b3d0a4bda1756b0af051c4c53b1c5"
+    },
+    "assets/sfx/click-soft.mp3": {
+      "hash": "6c8f476816d902ff086cef1f93b5793e0905ec2036ae6d1c7c1dcccdf0d0ffb8",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/6c/6c8f476816d902ff086cef1f93b5793e0905ec2036ae6d1c7c1dcccdf0d0ffb8"
+    },
+    "assets/sfx/click.mp3": {
+      "hash": "6c8f476816d902ff086cef1f93b5793e0905ec2036ae6d1c7c1dcccdf0d0ffb8",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/6c/6c8f476816d902ff086cef1f93b5793e0905ec2036ae6d1c7c1dcccdf0d0ffb8"
+    },
+    "assets/sfx/impact-bass-1.mp3": {
+      "hash": "d701e174f11a45773f2871419cdf57124c35f5ae55c720deb1de250219b19653",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/d7/d701e174f11a45773f2871419cdf57124c35f5ae55c720deb1de250219b19653"
+    },
+    "assets/sfx/ping.mp3": {
+      "hash": "f5ddb193f9e9cbfa7b5c5a69e7e8a796ca7ba998bd681976f13eb303ce6cb6ff",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/f5/f5ddb193f9e9cbfa7b5c5a69e7e8a796ca7ba998bd681976f13eb303ce6cb6ff"
+    },
+    "assets/sfx/pop.mp3": {
+      "hash": "a94fcb0ae08cf3402579127b262e3a0f84f604d31e01a690b799efaf312d2336",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/a9/a94fcb0ae08cf3402579127b262e3a0f84f604d31e01a690b799efaf312d2336"
+    },
+    "assets/sfx/typing.mp3": {
+      "hash": "c9bb4504982ca20d24d4d4eca2962454e5db22534c0e1442efee05bdce7e0cb1",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/c9/c9bb4504982ca20d24d4d4eca2962454e5db22534c0e1442efee05bdce7e0cb1"
+    },
+    "assets/sfx/whoosh-short.mp3": {
+      "hash": "039ca1a832a069de41fefd0e56cb2225487e964aa7c514f568a381e768d216e1",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/03/039ca1a832a069de41fefd0e56cb2225487e964aa7c514f568a381e768d216e1"
+    },
+    "assets/sfx/whoosh.mp3": {
+      "hash": "039ca1a832a069de41fefd0e56cb2225487e964aa7c514f568a381e768d216e1",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/03/039ca1a832a069de41fefd0e56cb2225487e964aa7c514f568a381e768d216e1"
+    },
+    "assets/vendor/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "compositions/captions.html": {
+      "hash": "ba99c070535970984c0537ae8c76ae903b8751abfc1df20262357fbe66745b6d",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/ba/ba99c070535970984c0537ae8c76ae903b8751abfc1df20262357fbe66745b6d"
+    },
+    "compositions/scene-endcard.html": {
+      "hash": "32e9c6f7ab04a429af275a31e0a2e61e2c0fe175be4318412c2d71c1f95c3bfb",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/32/32e9c6f7ab04a429af275a31e0a2e61e2c0fe175be4318412c2d71c1f95c3bfb"
+    },
+    "compositions/scene-group.html": {
+      "hash": "f2bb97c66fedec88a9c731c75821f56167c132bdc51decf035c39b3b007eb45b",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/f2/f2bb97c66fedec88a9c731c75821f56167c132bdc51decf035c39b3b007eb45b"
+    },
+    "compositions/scene-mixer.html": {
+      "hash": "5a68beaa099b75ea6227d81b28d570563d349d4207b4e2e21090518ff43c672c",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/5a/5a68beaa099b75ea6227d81b28d570563d349d4207b4e2e21090518ff43c672c"
+    },
+    "compositions/scene-multiply.html": {
+      "hash": "f93d2fd9689ecc920bd7f0bc57d589ef8e073c81d7edbdc91528cd4086b03820",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/f9/f93d2fd9689ecc920bd7f0bc57d589ef8e073c81d7edbdc91528cd4086b03820"
+    },
+    "compositions/scene-usecases.html": {
+      "hash": "2cfbb9f1ff410d06bf2b74adabc7f506d3d93c16bcc4d6a92f617290310aacce",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/2c/2cfbb9f1ff410d06bf2b74adabc7f506d3d93c16bcc4d6a92f617290310aacce"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "3273acb7da1ed41ef8f28383e92825d0da05b9db35a4ceec435c507432581357",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/32/3273acb7da1ed41ef8f28383e92825d0da05b9db35a4ceec435c507432581357"
+    },
+    "meta.json": {
+      "hash": "cdacf1b231d331e2caa9923e48b280bc341aa69253001e840534d35e293319a3",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/cd/cdacf1b231d331e2caa9923e48b280bc341aa69253001e840534d35e293319a3"
+    },
+    "package.json": {
+      "hash": "7f8fb8967332e2fba9abbe710f196bb16577a84ee842c222607848d1cd46d30f",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/7f/7f8fb8967332e2fba9abbe710f196bb16577a84ee842c222607848d1cd46d30f"
+    },
+    "REVIEW.md": {
+      "hash": "c220445e21fc6635bc9f4325dc68f6bdfbd26d33f3f56b496c7ba5a7112bbba4",
+      "content": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/c2/c220445e21fc6635bc9f4325dc68f6bdfbd26d33f3f56b496c7ba5a7112bbba4"
+    }
+  },
+  "revisions": {
+    "52f5ee8f-cbb7-49e1-9e0e-2795b3c176ac": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798179768397,
+      "endedAt": 1798179768399,
+      "files": {
+        "compositions/scene-usecases.html": {
+          "before": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/96/96fb2cda0b8c1d9ba563aa5011c3e6724452ec77c2cb932f71e9888543184754",
+          "after": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/2c/2cfbb9f1ff410d06bf2b74adabc7f506d3d93c16bcc4d6a92f617290310aacce"
+        }
+      }
+    },
+    "8c0f8b6f-8d08-4155-97df-e5d36d5a850a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798179814330,
+      "endedAt": 1798179814334,
+      "files": {
+        "REVIEW.md": {
+          "before": null,
+          "after": "/Users/kumodyadav/.cache/hyperframes/history/be733a2c-8c71-4ee1-8c96-1d99ceba46d2/blobs/c2/c220445e21fc6635bc9f4325dc68f6bdfbd26d33f3f56b496c7ba5a7112bbba4"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "f4883e50-2f49-4e2e-ae9d-e0147e63d892"
+    },
+    "revisions": {
+      "52f5ee8f-cbb7-49e1-9e0e-2795b3c176ac": [
+        {
+          "id": "74cb688a-0e7f-4b70-8371-aa506c24917f",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1798179773609,
+          "contentHash": "405fa76b4923642a2a895f045452ffd2af000f1a6717d561a1a83bcad0d2a857",
+          "revision": "52f5ee8f-cbb7-49e1-9e0e-2795b3c176ac",
+          "inputFingerprint": "2e47ac67c6c2e6c9af1d61514b51f326d7a963e5bbea8cd03171a5c4df8137cb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "9ed73624-ff01-4877-9717-6184fc210345"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "f4883e50-2f49-4e2e-ae9d-e0147e63d892",
+        "scope": "project",
+        "report": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/checks/f4883e50-2f49-4e2e-ae9d-e0147e63d892.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798179710218,
+        "contentHash": "1d7ee85d4d1bb80f2eb4c4d003586e25a5108e9ed06f727c0d63509ae25e55bf",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-22"
+    },
+    "revisions": {
+      "52f5ee8f-cbb7-49e1-9e0e-2795b3c176ac": [
+        {
+          "scope": "full",
+          "id": "92afe9af-5e34-450c-8c55-787e848b3b1a-0",
+          "time": 17.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798179788835,
+          "contentHash": "c5413f6e02ea8f425584aa59ad70dcba11bc7bff67dfe4cc6322b29c01c3d844",
+          "revision": "52f5ee8f-cbb7-49e1-9e0e-2795b3c176ac",
+          "inputFingerprint": "2e47ac67c6c2e6c9af1d61514b51f326d7a963e5bbea8cd03171a5c4df8137cb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "9ed73624-ff01-4877-9717-6184fc210345"
+        },
+        {
+          "scope": "full",
+          "id": "92afe9af-5e34-450c-8c55-787e848b3b1a-1",
+          "time": 19.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798179788836,
+          "contentHash": "0208af3dbf5937dd49edcaab7ba01b3601a99d21d5750533ee6f8633cb53f1ec",
+          "revision": "52f5ee8f-cbb7-49e1-9e0e-2795b3c176ac",
+          "inputFingerprint": "2e47ac67c6c2e6c9af1d61514b51f326d7a963e5bbea8cd03171a5c4df8137cb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "9ed73624-ff01-4877-9717-6184fc210345"
+        },
+        {
+          "scope": "full",
+          "id": "92afe9af-5e34-450c-8c55-787e848b3b1a-2",
+          "time": 23.6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798179788836,
+          "contentHash": "21cd2779f12305289c0cd46a0df953f54e346fae248121c0a933e9426b8b8aa6",
+          "revision": "52f5ee8f-cbb7-49e1-9e0e-2795b3c176ac",
+          "inputFingerprint": "2e47ac67c6c2e6c9af1d61514b51f326d7a963e5bbea8cd03171a5c4df8137cb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "9ed73624-ff01-4877-9717-6184fc210345"
+        },
+        {
+          "scope": "full",
+          "id": "92afe9af-5e34-450c-8c55-787e848b3b1a-3",
+          "time": 25.15,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798179788836,
+          "contentHash": "21cd2779f12305289c0cd46a0df953f54e346fae248121c0a933e9426b8b8aa6",
+          "revision": "52f5ee8f-cbb7-49e1-9e0e-2795b3c176ac",
+          "inputFingerprint": "2e47ac67c6c2e6c9af1d61514b51f326d7a963e5bbea8cd03171a5c4df8137cb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "9ed73624-ff01-4877-9717-6184fc210345"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-0",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/beat-01-at-0.3s.png",
+        "time": 0.3,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "scene-group"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728500,
+        "contentHash": "b11a67823852c5c9994be21ea8d18384074ff0eef84e659131134b7b2adacbd3",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-1",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/beat-02-at-2.19s.png",
+        "time": 2.19,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "scene-group mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728500,
+        "contentHash": "3db8c6c5024d4fce2d462ff90552b82ced3fa0089d4adc351ec9122d97fa11e6",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-2",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/beat-03-at-4.68s.png",
+        "time": 4.68,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "scene-multiply"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728502,
+        "contentHash": "d9ae21a628016a9b8328f797a8e516e3aef9adc6be92bda259c3e66e4f36c831",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-3",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/beat-04-at-6.085s.png",
+        "time": 6.085,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "scene-multiply mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728502,
+        "contentHash": "493a1ca546b0b38a8b32b1edb543f63552e29f8937067d85288de0eea664b03f",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-4",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/beat-05-at-8.09s.png",
+        "time": 8.09,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "scene-mixer"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728502,
+        "contentHash": "37cdc68db98a0345f63935e82da91c466125f99182b69bacf7ede7e1366ed29e",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-5",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/beat-06-at-12.115s.png",
+        "time": 12.115,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "scene-mixer mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728502,
+        "contentHash": "60a4d3fc586ab74c9e0a42f29b7c2bdf90d32d34b1b47cff830a28c6bdc90e8e",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-6",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/beat-07-at-16.74s.png",
+        "time": 16.74,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "scene-usecases"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728502,
+        "contentHash": "f7ae8e78dd39e0baeecb4700428aa298be22bab4cb3d0b480fc6a8f6ba12167d",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-7",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/beat-08-at-18.235s.png",
+        "time": 18.235,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "scene-usecases mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728502,
+        "contentHash": "7bc3f16db5d0abc5fedaac18da565728bad059cf9d5a5a7e2f6e6919484fdcd2",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-8",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/beat-09-at-20.33s.png",
+        "time": 20.33,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "scene-endcard"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728502,
+        "contentHash": "685538b2598d219914ceb21749cdfbc16ed53f0e48cffd1e1cb60ddbb081302f",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-9",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/beat-10-at-22.715s.png",
+        "time": 22.715,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "scene-endcard mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728502,
+        "contentHash": "f43f38443bac9b9bb1f274cfdd25fa4bc3c6a3448f9e900aea0a36f95f36772e",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-10",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-01-1-at-4.18s.png",
+        "time": 4.18,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728502,
+        "contentHash": "7b3ce55b3cf7222c92224324bbfb9f7feaefd46f82fba07d3163137c5137bb55",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-11",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-01-2-at-4.28s.png",
+        "time": 4.28,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728502,
+        "contentHash": "7b3ce55b3cf7222c92224324bbfb9f7feaefd46f82fba07d3163137c5137bb55",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-12",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-01-3-at-4.38s.png",
+        "time": 4.38,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut scene-group -> scene-multiply"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728503,
+        "contentHash": "125b97f3db26a11bb81ee77ee696cdf9a48cbc1d679f69308dac1789790ab81d",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-13",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-01-4-at-4.48s.png",
+        "time": 4.48,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728503,
+        "contentHash": "80b82e1345ed0876e5ea9deead59737c7cb364bbe07bdcf116611ff5d6fcabf7",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-14",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-01-5-at-4.58s.png",
+        "time": 4.58,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728503,
+        "contentHash": "7c7195c8b0f65fd1b526e3af062c68d2e4af6700a9f8160f2afde1dd55428a48",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-15",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-02-1-at-7.59s.png",
+        "time": 7.59,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728503,
+        "contentHash": "a9c0aeec32b3a23871907b3933613829fdbdc5b227a7e2a7bc73e2550da94033",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-16",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-02-2-at-7.69s.png",
+        "time": 7.69,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728503,
+        "contentHash": "a9c0aeec32b3a23871907b3933613829fdbdc5b227a7e2a7bc73e2550da94033",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-17",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-02-3-at-7.79s.png",
+        "time": 7.79,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut scene-multiply -> scene-mixer"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728503,
+        "contentHash": "ad27575ae3775006a8bb70deed843d84f2477d428e34815e8e898e34e45cd012",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-18",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-02-4-at-7.89s.png",
+        "time": 7.89,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728503,
+        "contentHash": "5b827b5ba05ab62bc1e77ee2bc6225c840b0532c57c4ed3e76566b738da19773",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-19",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-02-5-at-7.99s.png",
+        "time": 7.99,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728503,
+        "contentHash": "023d62e5f94b7f3177bcf79e7db2f54f3855edbb4bed8e800520771286c54059",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-20",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-03-1-at-16.24s.png",
+        "time": 16.24,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728503,
+        "contentHash": "b84137f4ef09229afc83cb172cf618620e12c1a557971b3a0d998867c970ce8a",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-21",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-03-2-at-16.34s.png",
+        "time": 16.34,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728503,
+        "contentHash": "b84137f4ef09229afc83cb172cf618620e12c1a557971b3a0d998867c970ce8a",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-22",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-03-3-at-16.44s.png",
+        "time": 16.44,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut scene-mixer -> scene-usecases"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728504,
+        "contentHash": "248603e1bf06df0f8b39dfb44553c47ab1e1fc290109c18466662f21f9fb8068",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-23",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-03-4-at-16.54s.png",
+        "time": 16.54,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728504,
+        "contentHash": "0a23573f05b31363c29f6d068bb2ff82c546d9060cbbbdc1ab539e5d564a4e08",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-24",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-03-5-at-16.64s.png",
+        "time": 16.64,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728504,
+        "contentHash": "42561cce77a3e447592050fa7d9761b76cb2b82a91cafb99002bcf7827997e60",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-25",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-04-1-at-19.83s.png",
+        "time": 19.83,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728504,
+        "contentHash": "05c7faa220269f18a5c2e875eaa471200697c00ad187a45ecbf9c08eb34c917f",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-26",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-04-2-at-19.93s.png",
+        "time": 19.93,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728504,
+        "contentHash": "05c7faa220269f18a5c2e875eaa471200697c00ad187a45ecbf9c08eb34c917f",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-27",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-04-3-at-20.03s.png",
+        "time": 20.03,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut scene-usecases -> scene-endcard"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728504,
+        "contentHash": "641a3a666cb7a00996d0de5d76ae6e6c3e8fe4218c58cb11591c00bc0c7d49bf",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-28",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-04-4-at-20.13s.png",
+        "time": 20.13,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728504,
+        "contentHash": "cd6661766ba24ae9266db2edc0c7010187e69ec394ac024b51673d70a05b72b4",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "3c180cf4-fbaf-438b-83e4-df3484ec098a-29",
+        "image": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/.hyperframes/artifacts/snapshots/a9d958e2-0ccd-4e58-8a88-2a01f823e153/seam-04-5-at-20.23s.png",
+        "time": 20.23,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798179728504,
+        "contentHash": "e66c098313befe9491f598a541b3c5a2cc4d373d0faf3363c71537bdca61a72a",
+        "revision": null,
+        "inputFingerprint": "0f9bc2c72cd511c32484da6e45b9e28114c0ff2a647ae9c8d4ceb399d27675d4",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "9ed73624-ff01-4877-9717-6184fc210345",
+      "completedAt": 1798180291358,
+      "output": "/Users/kumodyadav/Desktop/AI Video Editor/wireless mic recorder/reel_four_mics/renders/wireless_mic_recorder_reel3_four_mics.mp4",
+      "status": "completed",
+      "revision": "8c0f8b6f-8d08-4155-97df-e5d36d5a850a"
+    },
+    "retainedRevisions": [
+      "8c0f8b6f-8d08-4155-97df-e5d36d5a850a"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

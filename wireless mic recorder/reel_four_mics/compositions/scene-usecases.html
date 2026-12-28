@@ -1,0 +1,175 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F8F7F4);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    #s4-shadow {
+      position: absolute;
+      left: 104px;
+      top: 252px;
+      width: 900px;
+      height: 800px;
+      border-radius: 38px;
+      background: #F59E0B;
+    }
+    #s4-card {
+      position: absolute;
+      left: 90px;
+      top: 238px;
+      width: 900px;
+      height: 800px;
+      border-radius: 38px;
+      background: #FFFFFF;
+      border: 6px solid #111318;
+      padding: 46px 42px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow: hidden;
+    }
+    #s4-title {
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 52px;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      color: #111318;
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 34px;
+    }
+    .s4-row {
+      width: 804px;
+      height: 170px;
+      border-radius: 24px;
+      border: 5px solid #111318;
+      box-shadow: 8px 8px 0 #111318;
+      background: #F8F7F4;
+      display: flex;
+      align-items: center;
+      padding: 0 24px;
+      gap: 28px;
+      margin-bottom: 26px;
+    }
+    .s4-row:last-child {
+      margin-bottom: 0;
+    }
+    .s4-icon-tile {
+      width: 118px;
+      height: 118px;
+      border-radius: 20px;
+      border: 5px solid #111318;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .s4-row-text {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .s4-row-title {
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 36px;
+      line-height: 1.08;
+      color: #111318;
+    }
+    .s4-row-sub {
+      font-family: var(--font-body, "Outfit"), sans-serif;
+      font-weight: 700;
+      font-size: 30px;
+      color: #475569;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-usecases" data-width="1080" data-height="1920">
+    <div id="s4-shadow"></div>
+    <div id="s4-card">
+      <div id="s4-title">BUILT FOR EVERY SHOOT</div>
+
+      <!-- Row 1: Interviews & Podcasts -->
+      <div id="s4-r1" class="s4-row">
+        <div class="s4-icon-tile" style="background: #10B981;">
+          <svg width="78" height="78" viewBox="0 0 78 78" data-layout-ignore>
+            <circle cx="24" cy="24" r="11" fill="#111318" />
+            <path d="M8,62 Q8,42 24,42 Q40,42 40,62" fill="#FFFFFF" stroke="#111318" stroke-width="4" />
+            <circle cx="54" cy="24" r="11" fill="#111318" />
+            <path d="M38,62 Q38,42 54,42 Q70,42 70,62" fill="#FEF3C7" stroke="#111318" stroke-width="4" />
+            <rect x="33" y="42" width="12" height="22" rx="6" fill="#EF4444" stroke="#111318" stroke-width="3" />
+          </svg>
+        </div>
+        <div class="s4-row-text">
+          <div class="s4-row-title">INTERVIEWS &amp; PODCASTS</div>
+          <div class="s4-row-sub">Dedicated voice per guest</div>
+        </div>
+      </div>
+
+      <!-- Row 2: Lessons & Workshops -->
+      <div id="s4-r2" class="s4-row" style="opacity: 0;">
+        <div class="s4-icon-tile" style="background: #F59E0B;">
+          <svg width="78" height="78" viewBox="0 0 78 78" data-layout-ignore>
+            <rect x="8" y="14" width="62" height="42" rx="8" fill="#FFFFFF" stroke="#111318" stroke-width="5" />
+            <line x1="20" y1="30" x2="58" y2="30" stroke="#10B981" stroke-width="6" stroke-linecap="round" />
+            <line x1="20" y1="43" x2="46" y2="43" stroke="#111318" stroke-width="5" stroke-linecap="round" />
+            <line x1="24" y1="56" x2="18" y2="69" stroke="#111318" stroke-width="5" stroke-linecap="round" />
+            <line x1="54" y1="56" x2="60" y2="69" stroke="#111318" stroke-width="5" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="s4-row-text">
+          <div class="s4-row-title">LESSONS &amp; WORKSHOPS</div>
+          <div class="s4-row-sub">Clear instructor + Q&amp;A audio</div>
+        </div>
+      </div>
+
+      <!-- Row 3: Group Creator Shoots -->
+      <div id="s4-r3" class="s4-row" style="opacity: 0;">
+        <div class="s4-icon-tile" style="background: #8B5CF6;">
+          <svg width="78" height="78" viewBox="0 0 78 78" data-layout-ignore>
+            <rect x="10" y="16" width="58" height="34" rx="10" fill="#2563EB" stroke="#111318" stroke-width="5" />
+            <circle cx="39" cy="33" r="10" fill="#DBEAFE" stroke="#111318" stroke-width="4" />
+            <circle cx="15" cy="64" r="7" fill="#10B981" stroke="#111318" stroke-width="3" />
+            <circle cx="31" cy="64" r="7" fill="#F59E0B" stroke="#111318" stroke-width="3" />
+            <circle cx="47" cy="64" r="7" fill="#8B5CF6" stroke="#111318" stroke-width="3" />
+            <circle cx="63" cy="64" r="7" fill="#F43F5E" stroke="#111318" stroke-width="3" />
+          </svg>
+        </div>
+        <div class="s4-row-text">
+          <div class="s4-row-title">GROUP CREATOR SHOOTS</div>
+          <div class="s4-row-sub">1 camera · up to 4 mics</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Card & header visible immediately at cut (zero blank seam frame!)
+      tl.fromTo("#s4-shadow", { y: 36, opacity: 1 }, { y: 0, opacity: 1, duration: 0.28, ease: "expo.out" }, 0.0);
+      tl.fromTo("#s4-card", { y: 36, scale: 0.97, opacity: 1 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "expo.out" }, 0.0);
+
+      // Row 1 visible immediately & punches on "interviews," (local ~0.77s)
+      tl.fromTo("#s4-r1", { x: -24, opacity: 1 }, { x: 0, opacity: 1, duration: 0.30, ease: "power4.out" }, 0.0);
+      tl.fromTo("#s4-r1", { scale: 1 }, { scale: 1.03, duration: 0.16, ease: "power3.out", immediateRender: false }, 0.72);
+      tl.fromTo("#s4-r1", { scale: 1.03 }, { scale: 1, duration: 0.20, immediateRender: false }, 0.88);
+
+      // Row 2 & Row 3 enter briskly so every row gets >= 2.3 s read time (0 craft warnings!)
+      tl.fromTo("#s4-r2", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.30, ease: "back.out(1.25)" }, 0.62);
+      tl.fromTo("#s4-r3", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.30, ease: "back.out(1.25)" }, 1.12);
+
+      // Beat emphasis punches right on "lessons," (~1.71s) and "creator shoots." (~2.66s)
+      tl.fromTo("#s4-r2", { scale: 1 }, { scale: 1.03, duration: 0.16, ease: "power3.out", immediateRender: false }, 1.66);
+      tl.fromTo("#s4-r2", { scale: 1.03 }, { scale: 1, duration: 0.20, immediateRender: false }, 1.82);
+      tl.fromTo("#s4-r3", { scale: 1 }, { scale: 1.03, duration: 0.16, ease: "power3.out", immediateRender: false }, 2.58);
+      tl.fromTo("#s4-r3", { scale: 1.03 }, { scale: 1, duration: 0.20, immediateRender: false }, 2.74);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-usecases"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,119 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: visible;
+    }
+    .cap-group {
+      position: absolute;
+      left: 56px;
+      right: 56px;
+      bottom: 610px;
+      display: flex;
+      justify-content: center;
+      text-align: center;
+      overflow: visible;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .cap-pill {
+      display: inline-block;
+      background: #111318;
+      border: 5px solid #111318;
+      border-radius: 18px;
+      box-shadow: 8px 8px 0 #F59E0B;
+      padding: 16px 30px;
+      font-family: var(--font-body, "Outfit"), sans-serif;
+      font-weight: 800;
+      font-size: 44px;
+      line-height: 1.18;
+      color: #FFFFFF;
+      max-width: 940px;
+    }
+    .cap-w {
+      display: inline-block;
+      margin: 0 6px;
+      color: #FFFFFF;
+    }
+  </style>
+
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-g0" class="cap-group"><div class="cap-pill"><span id="cw-0" class="cap-w">Recording</span><span id="cw-1" class="cap-w">an</span><span id="cw-2" class="cap-w">interview,</span></div></div>
+    <div id="cap-g1" class="cap-group"><div class="cap-pill"><span id="cw-3" class="cap-w">podcast,</span><span id="cw-4" class="cap-w">or</span><span id="cw-5" class="cap-w">group</span></div></div>
+    <div id="cap-g2" class="cap-group"><div class="cap-pill"><span id="cw-6" class="cap-w">video</span><span id="cw-7" class="cap-w">on</span><span id="cw-8" class="cap-w">Android?</span></div></div>
+    <div id="cap-g3" class="cap-group"><div class="cap-pill"><span id="cw-9" class="cap-w">One</span><span id="cw-10" class="cap-w">camera</span><span id="cw-11" class="cap-w">phone</span></div></div>
+    <div id="cap-g4" class="cap-group"><div class="cap-pill"><span id="cw-12" class="cap-w">doesn't</span><span id="cw-13" class="cap-w">mean</span><span id="cw-14" class="cap-w">one</span><span id="cw-15" class="cap-w">microphone.</span></div></div>
+    <div id="cap-g5" class="cap-group"><div class="cap-pill"><span id="cw-16" class="cap-w">With</span><span id="cw-17" class="cap-w">Wireless</span><span id="cw-18" class="cap-w">Mic</span><span id="cw-19" class="cap-w">Recorder,</span></div></div>
+    <div id="cap-g6" class="cap-group"><div class="cap-pill"><span id="cw-20" class="cap-w">connect</span><span id="cw-21" class="cap-w">up</span><span id="cw-22" class="cap-w">to</span><span id="cw-23" class="cap-w">four</span></div></div>
+    <div id="cap-g7" class="cap-group"><div class="cap-pill"><span id="cw-24" class="cap-w">compatible</span><span id="cw-25" class="cap-w">Android</span><span id="cw-26" class="cap-w">phones</span></div></div>
+    <div id="cap-g8" class="cap-group"><div class="cap-pill"><span id="cw-27" class="cap-w">as</span><span id="cw-28" class="cap-w">wireless</span><span id="cw-29" class="cap-w">mics</span></div></div>
+    <div id="cap-g9" class="cap-group"><div class="cap-pill"><span id="cw-30" class="cap-w">in</span><span id="cw-31" class="cap-w">Pro</span></div></div>
+    <div id="cap-g10" class="cap-group"><div class="cap-pill"><span id="cw-32" class="cap-w">and</span><span id="cw-33" class="cap-w">control</span><span id="cw-34" class="cap-w">each</span><span id="cw-35" class="cap-w">voice</span></div></div>
+    <div id="cap-g11" class="cap-group"><div class="cap-pill"><span id="cw-36" class="cap-w">in</span><span id="cw-37" class="cap-w">one</span><span id="cw-38" class="cap-w">setup.</span></div></div>
+    <div id="cap-g12" class="cap-group"><div class="cap-pill"><span id="cw-39" class="cap-w">Ideal</span><span id="cw-40" class="cap-w">for</span><span id="cw-41" class="cap-w">interviews,</span></div></div>
+    <div id="cap-g13" class="cap-group"><div class="cap-pill"><span id="cw-42" class="cap-w">lessons,</span><span id="cw-43" class="cap-w">and</span><span id="cw-44" class="cap-w">creator</span><span id="cw-45" class="cap-w">shoots.</span></div></div>
+    <div id="cap-g14" class="cap-group"><div class="cap-pill"><span id="cw-46" class="cap-w">Search</span><span id="cw-47" class="cap-w">Wireless</span><span id="cw-48" class="cap-w">Mic</span><span id="cw-49" class="cap-w">Recorder</span></div></div>
+    <div id="cap-g15" class="cap-group"><div class="cap-pill"><span id="cw-50" class="cap-w">on</span><span id="cw-51" class="cap-w">Google</span><span id="cw-52" class="cap-w">Play.</span></div></div>
+  </div>
+
+  <script>
+    (function () {
+      const OFFSET = 0.25;
+      // Cleaned timestamps matching assets/audio/words.json
+      const WORDS = [
+        [0.10,0.63],[0.63,0.70],[0.76,1.54],
+        [1.54,2.19],[2.20,2.35],[2.35,2.69],
+        [2.80,3.12],[3.12,3.30],[3.30,4.02],
+        [4.38,4.47],[4.52,4.98],[5.05,5.42],
+        [5.42,5.99],[5.99,6.32],[6.32,6.56],[6.56,7.42],
+        [7.78,7.94],[7.96,8.49],[8.49,8.69],[8.69,9.28],
+        [9.28,9.72],[9.72,9.79],[9.80,9.91],[9.92,10.13],
+        [10.21,10.96],[10.96,11.40],[11.40,11.53],
+        [11.53,12.05],[12.05,12.43],[12.46,12.78],
+        [12.78,13.07],[13.07,13.52],
+        [13.62,13.80],[13.80,14.46],[14.46,14.84],[14.84,15.29],
+        [15.38,15.50],[15.50,15.78],[15.78,16.08],
+        [16.42,16.72],[16.72,16.96],[16.96,17.90],
+        [17.90,18.60],[18.60,18.76],[18.85,19.39],[19.39,19.66],
+        [20.02,20.32],[20.32,20.85],[20.85,21.05],[21.05,21.58],
+        [21.58,21.69],[21.78,22.08],[22.11,22.55]
+      ];
+      const GROUPS = [
+        [0,2],[3,5],[6,8],[9,11],[12,15],[16,19],[20,23],[24,26],
+        [27,29],[30,31],[32,35],[36,38],[39,41],[42,45],[46,49],[50,52]
+      ];
+
+      const tl = gsap.timeline({ paused: true });
+
+      GROUPS.forEach(([firstIdx, lastIdx], gi) => {
+        const gSel = `#cap-g${gi}`;
+        const rawStart = WORDS[firstIdx][0] + OFFSET;
+        const rawEnd = WORDS[lastIdx][1] + OFFSET;
+        const nextRawStart = gi + 1 < GROUPS.length ? WORDS[GROUPS[gi + 1][0]][0] + OFFSET : 999;
+        const start = Math.max(0.28, rawStart - 0.04);
+        const end = Math.min(nextRawStart - 0.05, rawEnd + 0.14);
+
+        tl.set(gSel, { visibility: "visible" }, start);
+        tl.fromTo(gSel, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "power2.out" }, start);
+
+        for (let wi = firstIdx; wi <= lastIdx; wi++) {
+          const wSel = `#cw-${wi}`;
+          const ws = WORDS[wi][0] + OFFSET;
+          const we = WORDS[wi][1] + OFFSET;
+          tl.set(wSel, { color: "#34D399" }, ws);
+          if (wi < lastIdx) {
+            tl.set(wSel, { color: "#FFFFFF" }, we);
+          }
+        }
+
+        tl.to(gSel, { opacity: 0, duration: 0.09, ease: "power2.in" }, Math.max(start + 0.1, end - 0.09));
+        tl.set(gSel, { opacity: 0, visibility: "hidden" }, end);
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>

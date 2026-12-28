@@ -1,0 +1,204 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F8F7F4);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    #s3-shadow {
+      position: absolute;
+      left: 96px;
+      top: 236px;
+      width: 920px;
+      height: 856px;
+      border-radius: 38px;
+      background: #10B981;
+    }
+    #s3-console {
+      position: absolute;
+      left: 80px;
+      top: 220px;
+      width: 920px;
+      height: 856px;
+      border-radius: 38px;
+      background: #111318;
+      border: 6px solid #111318;
+      overflow: hidden;
+    }
+    #s3-svg {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 908px;
+      height: 844px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-mixer" data-width="1080" data-height="1920">
+    <div id="s3-shadow"></div>
+    <div id="s3-console">
+      <svg id="s3-svg" viewBox="0 0 908 844" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+        <!-- Receiver Header Bar (y=36..136) -->
+        <rect x="38" y="38" width="382" height="92" rx="20" fill="#2563EB" stroke="#FFFFFF" stroke-width="5" />
+        <circle cx="88" cy="84" r="22" fill="#1E3A8A" stroke="#FFFFFF" stroke-width="4" />
+        <circle cx="82" cy="78" r="6" fill="#FFFFFF" />
+        <text x="128" y="95" font-family="Archivo Black, sans-serif" font-size="30" fill="#FFFFFF">CAMERA PHONE</text>
+
+        <!-- Linked Status Badge -->
+        <rect x="478" y="38" width="392" height="92" rx="20" fill="#1E293B" stroke="#10B981" stroke-width="5" />
+        <circle id="s3-link-dot" cx="526" cy="84" r="14" fill="#10B981" />
+        <text id="s3-link-txt" x="556" y="94" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#34D399">4 / 4 LINKED</text>
+
+        <!-- 4 Vertical Dashed Wireless Feed Arrows (y=130..212) -->
+        <g id="s3-feeds">
+          <line x1="138" y1="208" x2="138" y2="138" stroke="#10B981" stroke-width="7" stroke-dasharray="10 10" stroke-linecap="round" />
+          <line x1="342" y1="208" x2="342" y2="138" stroke="#F59E0B" stroke-width="7" stroke-dasharray="10 10" stroke-linecap="round" />
+          <line x1="546" y1="208" x2="546" y2="138" stroke="#8B5CF6" stroke-width="7" stroke-dasharray="10 10" stroke-linecap="round" />
+          <line x1="750" y1="208" x2="750" y2="138" stroke="#F43F5E" stroke-width="7" stroke-dasharray="10 10" stroke-linecap="round" />
+        </g>
+
+        <!-- 4 CHANNEL STRIPS (width 186 each, clean 18px gutters: x=45, 249, 453, 657) -->
+        <!-- CH 1: Emerald -->
+        <g transform="translate(45, 214)">
+          <g id="s3-ch1">
+            <rect x="0" y="0" width="186" height="516" rx="22" fill="#1E293B" stroke="#334155" stroke-width="4" />
+            <rect x="0" y="0" width="186" height="66" rx="20" fill="#10B981" />
+            <rect x="0" y="42" width="186" height="24" fill="#10B981" />
+            <text x="93" y="44" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#111318">CH 1</text>
+            <!-- Fader track -->
+            <rect x="44" y="108" width="22" height="316" rx="11" fill="#0F172A" stroke="#475569" stroke-width="3" />
+            <g transform="translate(55, 360)"><g id="s3-f1"><rect x="-26" y="-22" width="52" height="44" rx="10" fill="#10B981" stroke="#FFFFFF" stroke-width="4" /><line x1="-12" y1="0" x2="12" y2="0" stroke="#111318" stroke-width="5" stroke-linecap="round" /></g></g>
+            <!-- 6-Segment LED Meter -->
+            <g transform="translate(114, 108)">
+              <rect id="s3-m1-6" x="0" y="0" width="38" height="42" rx="8" fill="#334155" />
+              <rect id="s3-m1-5" x="0" y="54" width="38" height="42" rx="8" fill="#10B981" />
+              <rect id="s3-m1-4" x="0" y="108" width="38" height="42" rx="8" fill="#10B981" />
+              <rect id="s3-m1-3" x="0" y="162" width="38" height="42" rx="8" fill="#10B981" />
+              <rect id="s3-m1-2" x="0" y="216" width="38" height="42" rx="8" fill="#34D399" />
+              <rect id="s3-m1-1" x="0" y="270" width="38" height="42" rx="8" fill="#34D399" />
+            </g>
+            <text x="93" y="478" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="24" fill="#34D399">ON</text>
+          </g>
+        </g>
+
+        <!-- CH 2: Amber -->
+        <g transform="translate(249, 214)">
+          <g id="s3-ch2">
+            <rect x="0" y="0" width="186" height="516" rx="22" fill="#1E293B" stroke="#334155" stroke-width="4" />
+            <rect x="0" y="0" width="186" height="66" rx="20" fill="#F59E0B" />
+            <rect x="0" y="42" width="186" height="24" fill="#F59E0B" />
+            <text x="93" y="44" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#111318">CH 2</text>
+            <rect x="44" y="108" width="22" height="316" rx="11" fill="#0F172A" stroke="#475569" stroke-width="3" />
+            <g transform="translate(55, 360)"><g id="s3-f2"><rect x="-26" y="-22" width="52" height="44" rx="10" fill="#F59E0B" stroke="#FFFFFF" stroke-width="4" /><line x1="-12" y1="0" x2="12" y2="0" stroke="#111318" stroke-width="5" stroke-linecap="round" /></g></g>
+            <g transform="translate(114, 108)">
+              <rect id="s3-m2-6" x="0" y="0" width="38" height="42" rx="8" fill="#334155" />
+              <rect id="s3-m2-5" x="0" y="54" width="38" height="42" rx="8" fill="#334155" />
+              <rect id="s3-m2-4" x="0" y="108" width="38" height="42" rx="8" fill="#F59E0B" />
+              <rect id="s3-m2-3" x="0" y="162" width="38" height="42" rx="8" fill="#F59E0B" />
+              <rect id="s3-m2-2" x="0" y="216" width="38" height="42" rx="8" fill="#FBBF24" />
+              <rect id="s3-m2-1" x="0" y="270" width="38" height="42" rx="8" fill="#FBBF24" />
+            </g>
+            <text x="93" y="478" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="24" fill="#FBBF24">ON</text>
+          </g>
+        </g>
+
+        <!-- CH 3: Violet -->
+        <g transform="translate(453, 214)">
+          <g id="s3-ch3">
+            <rect x="0" y="0" width="186" height="516" rx="22" fill="#1E293B" stroke="#334155" stroke-width="4" />
+            <rect x="0" y="0" width="186" height="66" rx="20" fill="#8B5CF6" />
+            <rect x="0" y="42" width="186" height="24" fill="#8B5CF6" />
+            <text x="93" y="44" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#FFFFFF">CH 3</text>
+            <rect x="44" y="108" width="22" height="316" rx="11" fill="#0F172A" stroke="#475569" stroke-width="3" />
+            <g transform="translate(55, 360)"><g id="s3-f3"><rect x="-26" y="-22" width="52" height="44" rx="10" fill="#8B5CF6" stroke="#FFFFFF" stroke-width="4" /><line x1="-12" y1="0" x2="12" y2="0" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" /></g></g>
+            <g transform="translate(114, 108)">
+              <rect id="s3-m3-6" x="0" y="0" width="38" height="42" rx="8" fill="#334155" />
+              <rect id="s3-m3-5" x="0" y="54" width="38" height="42" rx="8" fill="#8B5CF6" />
+              <rect id="s3-m3-4" x="0" y="108" width="38" height="42" rx="8" fill="#8B5CF6" />
+              <rect id="s3-m3-3" x="0" y="162" width="38" height="42" rx="8" fill="#8B5CF6" />
+              <rect id="s3-m3-2" x="0" y="216" width="38" height="42" rx="8" fill="#A78BFA" />
+              <rect id="s3-m3-1" x="0" y="270" width="38" height="42" rx="8" fill="#A78BFA" />
+            </g>
+            <text x="93" y="478" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="24" fill="#C4B5FD">ON</text>
+          </g>
+        </g>
+
+        <!-- CH 4: Coral -->
+        <g transform="translate(657, 214)">
+          <g id="s3-ch4">
+            <rect x="0" y="0" width="186" height="516" rx="22" fill="#1E293B" stroke="#334155" stroke-width="4" />
+            <rect x="0" y="0" width="186" height="66" rx="20" fill="#F43F5E" />
+            <rect x="0" y="42" width="186" height="24" fill="#F43F5E" />
+            <text x="93" y="44" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="30" fill="#FFFFFF">CH 4</text>
+            <rect x="44" y="108" width="22" height="316" rx="11" fill="#0F172A" stroke="#475569" stroke-width="3" />
+            <g transform="translate(55, 360)"><g id="s3-f4"><rect x="-26" y="-22" width="52" height="44" rx="10" fill="#F43F5E" stroke="#FFFFFF" stroke-width="4" /><line x1="-12" y1="0" x2="12" y2="0" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" /></g></g>
+            <g transform="translate(114, 108)">
+              <rect id="s3-m4-6" x="0" y="0" width="38" height="42" rx="8" fill="#334155" />
+              <rect id="s3-m4-5" x="0" y="54" width="38" height="42" rx="8" fill="#334155" />
+              <rect id="s3-m4-4" x="0" y="108" width="38" height="42" rx="8" fill="#F43F5E" />
+              <rect id="s3-m4-3" x="0" y="162" width="38" height="42" rx="8" fill="#F43F5E" />
+              <rect id="s3-m4-2" x="0" y="216" width="38" height="42" rx="8" fill="#FB7185" />
+              <rect id="s3-m4-1" x="0" y="270" width="38" height="42" rx="8" fill="#FB7185" />
+            </g>
+            <text x="93" y="478" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="24" fill="#FDA4AF">ON</text>
+          </g>
+        </g>
+
+        <!-- Console Footer Label (matches spoken "in Pro") -->
+        <rect x="210" y="756" width="488" height="58" rx="16" fill="#0F172A" stroke="#475569" stroke-width="4" />
+        <text x="454" y="794" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="26" fill="#F8FAFC">PRO · MULTI-MIC MIXER</text>
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Console visible immediately at cut (zero blank seam frame!)
+      tl.fromTo("#s3-shadow", { y: 40, opacity: 1 }, { y: 0, opacity: 1, duration: 0.28, ease: "expo.out" }, 0.0);
+      tl.fromTo("#s3-console", { y: 40, scale: 0.97, opacity: 1 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "expo.out" }, 0.0);
+
+      // Channel strips light up gently sequentially as "connect up to four compatible Android phones" plays (~1.7..3.4s local)
+      tl.fromTo("#s3-ch1", { opacity: 0.55 }, { opacity: 1, duration: 0.22 }, 0.5);
+      tl.fromTo("#s3-ch2", { opacity: 0.45 }, { opacity: 1, duration: 0.22 }, 1.1);
+      tl.fromTo("#s3-ch3", { opacity: 0.45 }, { opacity: 1, duration: 0.22 }, 1.7);
+      tl.fromTo("#s3-ch4", { opacity: 0.45 }, { opacity: 1, duration: 0.22 }, 2.25);
+
+      // Initial faders rise cleanly when mics connect (~2.2..3.0s)
+      tl.fromTo("#s3-f1", { y: 0 }, { y: -165, duration: 0.55, ease: "back.out(1.2)" }, 1.6);
+      tl.fromTo("#s3-f2", { y: 0 }, { y: -120, duration: 0.55, ease: "back.out(1.2)" }, 1.85);
+      tl.fromTo("#s3-f3", { y: 0 }, { y: -185, duration: 0.55, ease: "back.out(1.2)" }, 2.1);
+      tl.fromTo("#s3-f4", { y: 0 }, { y: -100, duration: 0.55, ease: "back.out(1.2)" }, 2.35);
+
+      // Re-balance faders dynamically right on "and control each voice in one setup." (~6.0..7.5s local)
+      tl.fromTo("#s3-f1", { y: -165 }, { y: -135, duration: 0.55, ease: "power2.inOut", immediateRender: false }, 6.05);
+      tl.fromTo("#s3-f2", { y: -120 }, { y: -195, duration: 0.55, ease: "power2.inOut", immediateRender: false }, 6.15);
+      tl.fromTo("#s3-f3", { y: -185 }, { y: -115, duration: 0.55, ease: "power2.inOut", immediateRender: false }, 6.25);
+      tl.fromTo("#s3-f4", { y: -100 }, { y: -175, duration: 0.55, ease: "power2.inOut", immediateRender: false }, 6.35);
+
+      // Dashed feeds animate upward deterministically
+      tl.fromTo("#s3-feeds line", { strokeDashoffset: 0 }, { strokeDashoffset: -160, duration: 6.2, ease: "none" }, 2.2);
+
+      // Deterministic top VU segment pulses across 2.8..8.3s (zero repeat:-1)
+      const chColors = [
+        ["#s3-m1-5", "#s3-m1-6", "#10B981"],
+        ["#s3-m2-5", "#s3-m2-6", "#F59E0B"],
+        ["#s3-m3-5", "#s3-m3-6", "#8B5CF6"],
+        ["#s3-m4-5", "#s3-m4-6", "#F43F5E"]
+      ];
+      [2.8, 3.6, 4.4, 5.2, 6.1, 6.9, 7.6].forEach((t, step) => {
+        chColors.forEach(([s5, s6, col], ci) => {
+          const hot = (step + ci) % 2 === 0;
+          tl.fromTo(s5, { opacity: hot ? 0.35 : 1 }, { opacity: hot ? 1 : 0.35, duration: 0.38, immediateRender: step === 0 }, t);
+          tl.fromTo(s6, { fill: hot ? "#334155" : col }, { fill: hot ? col : "#334155", duration: 0.38, immediateRender: step === 0 }, t + 0.12);
+        });
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-mixer"] = tl;
+    })();
+  </script>
+</template>

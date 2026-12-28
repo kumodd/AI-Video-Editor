@@ -1,0 +1,157 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground, #F8F7F4);
+      font-family: var(--font-body, "Outfit"), sans-serif;
+    }
+    .s1-headline {
+      position: absolute;
+      left: 60px;
+      right: 60px;
+      top: 198px;
+      text-align: center;
+      font-family: var(--font-display, "Archivo Black"), sans-serif;
+      font-size: 60px;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--color-ink, #111318);
+      text-transform: uppercase;
+      z-index: 3;
+    }
+    .s1-hl {
+      display: inline-block;
+      background: var(--color-ch2, #F59E0B);
+      color: #111318;
+      padding: 4px 18px 8px 18px;
+      border: 5px solid #111318;
+      border-radius: 14px;
+      box-shadow: 7px 7px 0 #111318;
+      margin-top: 8px;
+    }
+    #s1-svg {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      z-index: 2;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-group" data-width="1080" data-height="1920">
+    <div id="s1-title" class="s1-headline">
+      GROUP SHOOT<br><span class="s1-hl">ON ANDROID?</span>
+    </div>
+
+    <svg id="s1-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore>
+      <!-- Studio Stage Card (y=415..1045) -->
+      <rect x="92" y="427" width="912" height="626" rx="32" fill="#111318" />
+      <rect x="80" y="415" width="912" height="626" rx="32" fill="#FFFFFF" stroke="#111318" stroke-width="6" />
+
+      <!-- Top-left clear status badge -->
+      <rect x="116" y="448" width="320" height="54" rx="14" fill="#FEF3C7" stroke="#111318" stroke-width="4.5" />
+      <text x="276" y="484" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="24" fill="#111318">4 VOICES · 1 PHONE?</text>
+
+      <!-- 4 Color-Coded Speakers Seated Behind Studio Table -->
+      <!-- Speaker 1 (Emerald) -->
+      <g transform="translate(226, 682)">
+        <g id="s1-sp1">
+          <rect x="-46" y="-26" width="92" height="106" rx="30" fill="#10B981" stroke="#111318" stroke-width="6" />
+          <circle cx="0" cy="-68" r="38" fill="#FDE68A" stroke="#111318" stroke-width="6" />
+          <circle cx="10" cy="-74" r="5" fill="#111318" />
+          <circle cx="-10" cy="-74" r="5" fill="#111318" />
+          <path d="M-8,-54 Q0,-46 8,-54" fill="none" stroke="#111318" stroke-width="4.5" stroke-linecap="round" />
+          <!-- Speech arc badge -->
+          <path id="s1-arc1" d="M-24,-122 Q0,-142 24,-122" fill="none" stroke="#10B981" stroke-width="8" stroke-linecap="round" />
+        </g>
+      </g>
+
+      <!-- Speaker 2 (Amber) -->
+      <g transform="translate(432, 668)">
+        <g id="s1-sp2">
+          <rect x="-46" y="-26" width="92" height="120" rx="30" fill="#F59E0B" stroke="#111318" stroke-width="6" />
+          <circle cx="0" cy="-68" r="38" fill="#FED7AA" stroke="#111318" stroke-width="6" />
+          <circle cx="10" cy="-74" r="5" fill="#111318" />
+          <circle cx="-10" cy="-74" r="5" fill="#111318" />
+          <path d="M-8,-54 Q0,-46 8,-54" fill="none" stroke="#111318" stroke-width="4.5" stroke-linecap="round" />
+          <path id="s1-arc2" d="M-24,-122 Q0,-142 24,-122" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linecap="round" opacity="0.35" />
+        </g>
+      </g>
+
+      <!-- Speaker 3 (Violet) -->
+      <g transform="translate(640, 668)">
+        <g id="s1-sp3">
+          <rect x="-46" y="-26" width="92" height="120" rx="30" fill="#8B5CF6" stroke="#111318" stroke-width="6" />
+          <circle cx="0" cy="-68" r="38" fill="#FDE68A" stroke="#111318" stroke-width="6" />
+          <circle cx="10" cy="-74" r="5" fill="#111318" />
+          <circle cx="-10" cy="-74" r="5" fill="#111318" />
+          <path d="M-8,-54 Q0,-46 8,-54" fill="none" stroke="#111318" stroke-width="4.5" stroke-linecap="round" />
+          <path id="s1-arc3" d="M-24,-122 Q0,-142 24,-122" fill="none" stroke="#8B5CF6" stroke-width="8" stroke-linecap="round" opacity="0.35" />
+        </g>
+      </g>
+
+      <!-- Speaker 4 (Coral) -->
+      <g transform="translate(846, 682)">
+        <g id="s1-sp4">
+          <rect x="-46" y="-26" width="92" height="106" rx="30" fill="#F43F5E" stroke="#111318" stroke-width="6" />
+          <circle cx="0" cy="-68" r="38" fill="#FED7AA" stroke="#111318" stroke-width="6" />
+          <circle cx="10" cy="-74" r="5" fill="#111318" />
+          <circle cx="-10" cy="-74" r="5" fill="#111318" />
+          <path d="M-8,-54 Q0,-46 8,-54" fill="none" stroke="#111318" stroke-width="4.5" stroke-linecap="round" />
+          <path id="s1-arc4" d="M-24,-122 Q0,-142 24,-122" fill="none" stroke="#F43F5E" stroke-width="8" stroke-linecap="round" opacity="0.35" />
+        </g>
+      </g>
+
+      <!-- Studio Podcast Table -->
+      <rect x="134" y="754" width="804" height="58" rx="18" fill="#E2E8F0" stroke="#111318" stroke-width="6" />
+      <rect x="184" y="812" width="26" height="90" fill="#111318" />
+      <rect x="862" y="812" width="26" height="90" fill="#111318" />
+
+      <!-- Single Tripod Camera Phone in front facing table -->
+      <g transform="translate(536, 902)">
+        <g id="s1-cam">
+          <line x1="-14" y1="36" x2="-74" y2="108" stroke="#111318" stroke-width="14" stroke-linecap="round" />
+          <line x1="14" y1="36" x2="74" y2="108" stroke="#111318" stroke-width="14" stroke-linecap="round" />
+          <rect x="-86" y="-44" width="172" height="94" rx="20" fill="#2563EB" stroke="#111318" stroke-width="6" />
+          <circle cx="0" cy="3" r="24" fill="#1E3A8A" stroke="#FFFFFF" stroke-width="5" />
+          <circle cx="-62" cy="-20" r="8" fill="#EF4444" />
+          <!-- 1 CAMERA Tag right beside tripod -->
+          <rect x="108" y="-22" width="166" height="46" rx="12" fill="#2563EB" stroke="#111318" stroke-width="4.5" />
+          <text x="191" y="11" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="26" fill="#FFFFFF">1 CAMERA</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // Frame 0 completely crisp & legible
+      tl.fromTo("#s1-title", { y: -12, opacity: 1 }, { y: 0, opacity: 1, duration: 0.24, ease: "power4.out" }, 0.0);
+
+      // Speakers bounce subtly in sequence matching "interview, podcast, or group video"
+      const spks = [
+        { sp: "#s1-sp1", arc: "#s1-arc1", t: 0.65 },
+        { sp: "#s1-sp2", arc: "#s1-arc2", t: 1.50 },
+        { sp: "#s1-sp3", arc: "#s1-arc3", t: 2.30 },
+        { sp: "#s1-sp4", arc: "#s1-arc4", t: 2.95 }
+      ];
+      spks.forEach((s, i) => {
+        tl.fromTo(s.sp, { y: 0 }, { y: -14, duration: 0.22, ease: "power2.out", immediateRender: i === 0 }, s.t);
+        tl.fromTo(s.sp, { y: -14 }, { y: 0, duration: 0.26, ease: "power2.inOut", immediateRender: false }, s.t + 0.22);
+        tl.fromTo(s.arc, { opacity: 0.3, scale: 0.85, svgOrigin: "0 -122" }, { opacity: 1, scale: 1.15, svgOrigin: "0 -122", duration: 0.26, ease: "power3.out", immediateRender: i === 0 }, s.t);
+        tl.fromTo(s.arc, { opacity: 1, scale: 1.15, svgOrigin: "0 -122" }, { opacity: 0.45, scale: 1, svgOrigin: "0 -122", duration: 0.3, immediateRender: false }, s.t + 0.32);
+      });
+
+      // Camera phone pops lightly on "on Android?"
+      tl.fromTo("#s1-cam", { scale: 1, svgOrigin: "0 0" }, { scale: 1.07, svgOrigin: "0 0", duration: 0.22, ease: "back.out(1.4)" }, 3.40);
+      tl.fromTo("#s1-cam", { scale: 1.07, svgOrigin: "0 0" }, { scale: 1, svgOrigin: "0 0", duration: 0.24, immediateRender: false }, 3.62);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-group"] = tl;
+    })();
+  </script>
+</template>
